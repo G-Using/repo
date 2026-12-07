@@ -3495,23 +3495,6 @@ MD5sum: e91f85d6bdbbc1935353dd63d6500c1e
 SHA1: 28efee7dd0ca595d676e8291e2fdee8e2c0cab7d
 SHA256: 3b0aeb4f465e13dc077ca06c5c04ee5437b3a1cbbd048b3fede84183bb40fa71
 
-Package: com.be-huge.floating-view
-Name: floatingView
-Description: 分屏，不必太复杂，一切从简即可。
-Maintainer: be-huge
-Author: be-huge
-Section: Tweaks
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Architecture: iphoneos-arm64e
-Version: 1.6.0-6
-Installed-Size: 3360
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
-Size: 1771730
-MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
-SHA1: 0036b0f68922138498230c48df959572383a651a
-SHA256: 7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4
-
 Package: com.binglan.kongzhidiy
 Name: CCPrimeX
 Section: Tweaks
@@ -3775,6 +3758,39 @@ Size: 322824
 MD5sum: 1ab6b8de8ab0594747d82e11a9ef512a
 SHA1: 56909983448bc2c2f2b30198232814dec8fb9d1e
 SHA256: 6fab0a47ad51b80b4a338b133ac4c3af67222cebcc14b62811089117a29314ff
+
+Package: com.gusing.dockpager
+Name: Dock多页
+Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: G-Using-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+Architecture: iphoneos-arm64
+Version: 1.7.36
+Installed-Size: 1020
+Filename: debs/com.gusing.dockpager_1.7.36_iphoneos-arm64.deb
+Size: 191758
+MD5sum: 62d6235715fcf54873a8e4c2f3925920
+SHA1: 3c56744c1281e4d01e0b988cec20531c9f3d9420
+SHA256: ef2353c10b3fd0c16ce8a041fc4b244e75d0dddf908f81a0c4e3aea6415019ec
+
+Package: com.gusing.dockpager
+Name: Dock多页
+Version: 1.7.36
+Architecture: iphoneos-arm64e
+Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: G-Using-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+Filename: debs/com.gusing.dockpager_1.7.36_iphoneos-arm64e.deb
+Size: 330272
+MD5sum: c87cc3f4a0549a64507e33310b32aae8
+SHA1: 925563ed010187903f9b65c7ec6f7e4c72eec6f1
+SHA256: 8e3c5bd238573fc18ae25fe595d9f3ffd06f69a8b1b53b30ed1c8dcc4967bdb3
 
 Package: com.gusing.ivglassplayer.arm64e
 Name: 相册文件视频进度条 (arm64e)
