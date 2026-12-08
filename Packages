@@ -442,6 +442,24 @@ MD5sum: f72fdcce625cf246bd1c798a61705787
 SHA1: c80c1b2452e5e12898bc51ddf94eeaa085a7b57f
 SHA256: f71296dfb83a2bf3247217765ba01b3d222b3949a1c5982b1ddcaf87941b67ce
 
+Package: com.Axs.appsession
+Name: AppDemo 演示
+Author: Erik
+Maintainer: Axs
+Depends: firmware (>= 14.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), uikittools
+Section: Tweaks
+Installed-Size: 1726
+Version: 0.8.11
+Architecture: iphoneos-arm64
+Description: 单应用演示与可选录屏 / App demos with optional recording将设备保持在指定 App，适合直播、游戏、产品演示和临时借用。APP演示(App Demo)可在打开指定应用时进入演示模式，限制返回桌面、切换应用、打开控制中心和通知中心、唤起 Siri 以及跨应用跳转，让操作集中在当前 App。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appdemoDp
+Icon: file:///var/jb/Applications/AppSessionLauncher.app/AppIcon60x60@2x.png
+Filename: debs/com.Axs.appsession_0.8.11_iphoneos-arm64.deb
+Size: 688864
+MD5sum: 41582151e6692743d1ca0580b8c4b18d
+SHA1: 6cdfa7cc195e8e878bc8a8a210fcca98dfd32a18
+SHA256: 3fdd0e06164d15d7b077d41e4af3e4aacd3070aeea756c02538269e957d1e5f5
+
 Package: com.Axs.arizona
 Section: 插件
 Installed-Size: 796
@@ -843,6 +861,24 @@ Size: 5924
 MD5sum: e68221862914e326d9816fc5d4fd5caa
 SHA1: 2520e389f911ea92f03dcc38ba055b99a754eb43
 SHA256: 10036d27c41ab2934d463e16060f3c8780107739541998332346761c2ca5c4d2
+
+Package: com.Axs.dynamicfx
+Name: DynamicFX
+Section: 灵动岛
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 视频岛纯净无授权版
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Installed-Size: 676
+Icon: https://axs66.github.io/pro/icon/dynamicfx.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
+Filename: debs/com.Axs.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107800
+MD5sum: 5470fd2cca1f8fc899add9b88cdc7cde
+SHA1: 66fa4e7ddf006055701f547f18d34bb33205620a
+SHA256: 602da800aded3e49dc9261bfca4262ac009ab2781f6c6cc6b14e5f80ceddeafb
 
 Package: com.Axs.dyurl
 Name: 获取抖音音频URL
@@ -1280,6 +1316,24 @@ Size: 48932
 MD5sum: d8ced407fabed82ac0c2cefb0226d029
 SHA1: d4f9a9251006f07fa1a54e6948cb93582053b4a0
 SHA256: 8b9e65bb8ade1641b249910070a228900cc42d87da22302f300b16e6ca9a07e4
+
+Package: com.Axs.keyboardport
+Name: KeyboardPort
+Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 908
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardport/js.json
+Filename: debs/com.Axs.keyboardport_1.1.1_iphoneos-arm64.deb
+Size: 249596
+MD5sum: 1b3338d3ff2aa08e3e544f973a2b4cdd
+SHA1: 1b166d985f1ddd85418ef0a2ab46eb43f5a5ba59
+SHA256: 610d9d60ac6baff2ddee5576b3be454e190276200b443e2c118a673447f83d74
 
 Package: com.Axs.kongzhidiy
 Name: 控制中心美化
@@ -1778,6 +1832,25 @@ Size: 58004
 MD5sum: 47edb5946c12e8d38a49679d78030e1c
 SHA1: a754e8d0ef8ce43c2aea3d8d1ea5cf52b90005cf
 SHA256: d33be8094e927825c8d5dc719d5a485faf5090591408ff4c64db3bd0ee38f34a
+
+Package: com.Axs.qjsy
+Name: SnapFrame
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 2392
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.Axs.qjsy_1.0.0_iphoneos-arm64.deb
+Size: 464196
+MD5sum: 0e00cca83b4cae1ee45e63a5ed4474c0
+SHA1: d5962983d523f761850dc4a99b6c77cca7afbbdc
+SHA256: 773441ea853a85f7828ba783ae90e7ad7dcc64cb19f3e53aa3279bc49e338d51
 
 Package: com.Axs.qjsy
 Name: 全局水印Pro
@@ -4380,6 +4453,38 @@ MD5sum: b6a9cdd8930c63f19d45dedcec145933
 SHA1: 0a0511e6c8c5eca99fd28260ce60a8c4ff23d547
 SHA256: e5056b30687424c529d23d2d06757959b74e7fe4478421fbc0124034da5da8a8
 
+Package: com.qingye.dock
+Name: 多页 Dock
+Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
+ .
+ 多页 Dock 把 iPhone 底部 Dock 扩展为可分页的托盘，所有项目仍由 SpringBoard 原生管理：拖入的文件夹会从主屏幕真正移出并保存，点击即可在 Dock 内打开。
+ .
+ · 页面与布局：每页图标数可调（自动 4 个，最多 6 个），最多 10 页、按需自动新增；左右滑动切页，页码小圆点可隐藏；图标对齐主屏幕列宽，保持原生 Dock 观感。
+ .
+ · 文件夹与拖放：抖动编辑模式下把主屏幕文件夹拖到 Dock 的任意一页，拖入后从桌面移除、真正进入 Dock 并由系统保存；支持拖动到边缘时翻页，最后一页满后自动出现空白页。
+ .
+ · 文件夹显示首个图标：开启后 Dock 里的文件夹直接显示其中第一个 App 的图标，替代九宫格预览；文件夹移回桌面会自动恢复原来的九宫格样式。
+ .
+ · 动画与交互：七种切页动画（滚动、滑动、立方体、翻转、卡片、淡入淡出、缩放）；可开启拖动时边缘翻页；可设置按 Home 键或启动 App 后回到第一页。
+ .
+ · 设置与维护：设置 → 多页 Dock 提供总开关、每页图标数、切页动画、隐藏页码点、浮动 Dock 每页数量与恢复 Dock；内置诊断报告与重启桌面按钮，重启后自动恢复多出来的 Dock 图标。
+ .
+ · 兼容与安全：iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
+Maintainer: 清野
+Author: 清野
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.riffle, com.alienjax.dockpages
+Replaces: com.alienjax.riffle, com.alienjax.dockpages
+Architecture: iphoneos-arm64e
+Version: 4.9.1.2
+Installed-Size: 788
+Filename: debs/com.qingye.dock_4.9.1.2_iphoneos-arm64e.deb
+Size: 119806
+MD5sum: 25aadd0c53c53c3efaf620b3aa8d12b1
+SHA1: aeada6a6e1b6443a90f176f349c4fe7f38e1a6f2
+SHA256: d9b7f6288dd1f87ae6bf1de7219053782579a9e9893a782a68e67fa49587a026
+
 Package: com.qq391160.pulloverplus
 Name: PullOver Plus
 Version: 1.0.566
@@ -4707,6 +4812,148 @@ Size: 420624
 MD5sum: 232031bb570fb6c0453f696f2d2e8210
 SHA1: fdbe36a8eafe681efe0c2eb4fe4e3a6bf0b94ee0
 SHA256: 881d1f3545d663133ba3724d898e2f5a1dc38cc7734e5c2267dd1fb69339578b
+
+Package: com.wkk.copylogx
+Name: CopylogX
+Description: cool
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.2-7
+Installed-Size: 2740
+Icon: https://axs66.github.io/pro/icon/copylog.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.copylogx_1.2-7_iphoneos-arm64.deb
+Size: 877008
+MD5sum: 3da9da6f59a2e5e6851aac366364bea5
+SHA1: 39b830ba72e84c2a1ea4c5be396d396d6f085fd4
+SHA256: a7e99500d6045364320d543a6dfa0b19dafd39a9edeac647bec51262c2a58152
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64
+Version: 1.0-8
+Installed-Size: 1668
+Icon: https://axs66.github.io/pro/icon/call.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.dialguardx_1.0-8_iphoneos-arm64.deb
+Size: 247440
+MD5sum: 444c94135f80e0b1c135707e50e80b54
+SHA1: 28b71dc942c68e166b73a21a4c824a59a6196a4f
+SHA256: 67645d09f3eb696dbf7cdbccafcf981e83764dc2f1ff0ec8653115a314fb2a80
+
+Package: com.wkk.kunicondance
+Name: KunIconDance
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Installed-Size: 352
+Icon: https://axs66.github.io/pro/icon/kunicondance.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64.deb
+Size: 63556
+MD5sum: 93014c726884555c9f4cbf7bdab6379d
+SHA1: 2c25dab2e710d232da32286b737cb04277a6e8ff
+SHA256: 9e64d6dae8c43b09499367d8fd52e4f13d75a571e6f35a4cd88ada860d2914bb
+
+Package: com.wkk.lyricislandx
+Name: LyricIslandX
+Description: 歌词上岛，精致细节。
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.0-4
+Installed-Size: 548
+Icon: https://axs66.github.io/pro/icon/lyricislandx.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.lyricislandx_1.0-4_iphoneos-arm64.deb
+Size: 74320
+MD5sum: 720844c2ced6559edaf7b1b069cdc479
+SHA1: 91f44731a072ce6422f867fcb25fa1d648f4c7e1
+SHA256: fe280813eb4604abae89e8dd49ce9a6b524ff0fe9e395e3572b5755700ac3692
+
+Package: com.wkk.recordeyex
+Name: RecordEyeX
+Description: cool
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.1-0
+Installed-Size: 720
+Icon: https://axs66.github.io/pro/icon/recordeyex.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.recordeyex_1.1-0_iphoneos-arm64.deb
+Size: 114116
+MD5sum: e7be1d6e50a668bcd88b44ae5c0be979
+SHA1: c1971e49e0415e15d98112ba94c8392b2c6cd6e4
+SHA256: 9ad545f3f2ff5784ea344db6123c68d7769e649492afaf3f75021d8791f135e5
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: 军刀。
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0-2
+Installed-Size: 2428
+Icon: https://axs66.github.io/pro/icon/systembox.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
+Size: 444160
+MD5sum: e18cf14111b765a0310be86b78edbf75
+SHA1: 93ef173b5d5f3c0e86eead8e8d89b15a6ccc172c
+SHA256: a6c5fd3cb241d1a7ba1d34984a66dfa173e2de4a6b4495d1dd60a3922add8b10
+
+Package: com.wkk.wechatglassbridge
+Name: WeChatGlassBridge
+Description: cool
+Maintainer: 🐶陈庆
+Author: 🐶陈庆
+Section: 微信插件
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0-4
+Installed-Size: 372
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+Filename: debs/com.wkk.wechatglassbridge_1.0-4_iphoneos-arm64.deb
+Size: 64176
+MD5sum: 755fa304983f34d53122b929c4c6724e
+SHA1: bac7efa177dd167f0e23994f19b01e95e91e6169
+SHA256: 28caede4a72f3d94cf6b36574e91b489140464a49086193a28fe94f5219df82b
+
+Package: com.yechen.ccplayer
+Section: Tweaks
+Installed-Size: 2048
+Maintainer: 夜辰
+Architecture: iphoneos-arm64
+Version: 1.7.599
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
+Name: cc播放器
+Author: 夜辰
+Filename: debs/com.yechen.ccplayer_1.7.599_iphoneos-arm64.deb
+Size: 4309152
+MD5sum: 710af11f531e5b38cc84943992e2dc3a
+SHA1: 5081b9493cf9419f2e336f3322b422e71fefa2e0
+SHA256: 74096bebe60cb3dadc42f3ceb710238a8870bd6e01d219638af82f36c0b8f1bc
 
 Package: eg.anubistweaks.translux
 Name: TransLux 翻译
