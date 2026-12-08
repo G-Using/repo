@@ -8065,39 +8065,6 @@ Section: G-Using-Tweaks
 Depends: mobilesubstrate, preferenceloader
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 Architecture: iphoneos-arm64
-Version: 1.7.36
-Installed-Size: 1020
-Filename: debs/com.gusing.dockpager_1.7.36_iphoneos-arm64.deb
-Size: 191758
-MD5sum: 62d6235715fcf54873a8e4c2f3925920
-SHA1: 3c56744c1281e4d01e0b988cec20531c9f3d9420
-SHA256: ef2353c10b3fd0c16ce8a041fc4b244e75d0dddf908f81a0c4e3aea6415019ec
-
-Package: com.gusing.dockpager
-Name: Dock多页
-Version: 1.7.36
-Architecture: iphoneos-arm64e
-Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
-Maintainer: G-Using
-Author: G-Using
-Section: G-Using-Tweaks
-Depends: mobilesubstrate, preferenceloader
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-Filename: debs/com.gusing.dockpager_1.7.36_iphoneos-arm64e.deb
-Size: 330272
-MD5sum: c87cc3f4a0549a64507e33310b32aae8
-SHA1: 925563ed010187903f9b65c7ec6f7e4c72eec6f1
-SHA256: 8e3c5bd238573fc18ae25fe595d9f3ffd06f69a8b1b53b30ed1c8dcc4967bdb3
-
-Package: com.gusing.dockpager
-Name: Dock多页
-Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
-Maintainer: G-Using
-Author: G-Using
-Section: G-Using-Tweaks
-Depends: mobilesubstrate, preferenceloader
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-Architecture: iphoneos-arm64
 Version: 1.7.37
 Installed-Size: 1020
 Filename: debs/com.gusing.dockpager_1.7.37_iphoneos-arm64.deb
