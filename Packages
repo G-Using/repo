@@ -4903,24 +4903,6 @@ MD5sum: e7be1d6e50a668bcd88b44ae5c0be979
 SHA1: c1971e49e0415e15d98112ba94c8392b2c6cd6e4
 SHA256: 9ad545f3f2ff5784ea344db6123c68d7769e649492afaf3f75021d8791f135e5
 
-Package: com.wkk.systembox
-Name: SystemX
-Description: 军刀。
-Maintainer: 🐶陈庆
-Author: 🐶陈庆
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64
-Version: 2.0-2
-Installed-Size: 2428
-Icon: https://axs66.github.io/pro/icon/systembox.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
-Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
-Size: 444160
-MD5sum: e18cf14111b765a0310be86b78edbf75
-SHA1: 93ef173b5d5f3c0e86eead8e8d89b15a6ccc172c
-SHA256: a6c5fd3cb241d1a7ba1d34984a66dfa173e2de4a6b4495d1dd60a3922add8b10
-
 Package: com.wkk.wechatglassbridge
 Name: WeChatGlassBridge
 Description: cool
