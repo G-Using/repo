@@ -8145,6 +8145,7 @@ MD5sum: e188dbcf160e5f29f4c7dc96a121a5df
 SHA1: 786f03005347feb3b569d0b322cd240943c52887
 SHA256: 58d98cd393ad07220b5e84ae2f294a3801b4f6a8601ebb26ff56ce965afdc3d6
 Icon: https://g-using.github.io/repo/icons/com.gusing.tgsaveanywhere.rootful.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.tgsaveanywhere.rootful/index.json
 
 Package: com.gusing.tgsaveanywhere
 Name: telegram视频下载 (rootless, iOS15+)
