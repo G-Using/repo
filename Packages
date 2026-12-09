@@ -8064,7 +8064,6 @@ Maintainer: G-Using
 Author: G-Using
 Section: ② 我的出品
 Depends: mobilesubstrate, preferenceloader
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 Architecture: iphoneos-arm64
 Version: 1.7.37
 Installed-Size: 1020
@@ -8073,6 +8072,7 @@ Size: 190890
 MD5sum: d29ae428155049c0a087f2cb149de3e0
 SHA1: e8be29fa717639cf1f07b00bb140f7ac6bc3cc8d
 SHA256: 4911834c8685ba53aafbb87e0a7c0b5cb995db1e3c79430def0bb1ccafb74086
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
 Package: com.gusing.dockpager
@@ -8084,12 +8084,12 @@ Maintainer: G-Using
 Author: G-Using
 Section: ② 我的出品
 Depends: mobilesubstrate, preferenceloader
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 Filename: debs/com.gusing.dockpager_1.7.37_iphoneos-arm64e.deb
 Size: 329814
 MD5sum: c697879f15cca2e0642db58fb9fd05c7
 SHA1: 9ce4bda776a7dd926f937c88ccd24c739df8cdad
 SHA256: 95e43eb73ef06a049fd9901bbbb55992a6ac9398c39b56dcfb4f7199847b064c
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
 Package: com.gusing.ivglassplayer.arm64e
