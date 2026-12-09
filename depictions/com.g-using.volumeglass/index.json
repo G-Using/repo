@@ -1,0 +1,37 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "**控制中心音量与亮度圆角**：把系统音量 HUD 的方角，以及控制中心里展开后的音量 / 亮度滑条，统一改成圆角，和系统的玻璃质感对齐。"
+        },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionHeaderView", "title": "改动范围" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 系统音量 HUD：音量条外框改为圆角\n- 控制中心：展开后的音量 / 亮度滑条改为圆角\n- 只改外观，不碰音量与亮度的实际逻辑"
+        },
+        { "class": "DepictionHeaderView", "title": "安装说明" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "安装后注销或重启一次生效。想还原就把插件关掉。"
+        },
+        { "class": "DepictionSpacerView", "spacing": 8 },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}
