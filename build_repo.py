@@ -36,6 +36,12 @@ SECTION_OVERRIDES = {
     "com.opa334.altlist":   "越狱必装五个插件",
     "com.opa334.libsandy":  "越狱必装五个插件",
     "com.opa334.ccsupport": "越狱必装五个插件",
+    # 自家包统一归到「我的出品」（control 里写着 Tweaks 的老包也拉回来）
+    "com.gusing.ivglassplayer":        "G-Using-Tweaks",
+    "com.gusing.ivglassplayer.arm64e": "G-Using-Tweaks",
+    "com.gusing.tgsaveanywhere":       "G-Using-Tweaks",
+    "com.gusing.tgsaveanywhere.rootful": "G-Using-Tweaks",
+    "com.g-using.volumeglass":         "G-Using-Tweaks",
 }
 # 搬来的包，其 deb 内control 自带icon: 字段指向别人的源。
 # 这里配 "<Package>": "<icons/ 下的实际文件名>"，重建索引时改写成自己域名的副本，
