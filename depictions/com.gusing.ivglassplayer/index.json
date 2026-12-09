@@ -1,0 +1,37 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "透明风格的视频控制层：底部一条透明细进度线 + 播放 / 静音图标，中央是深色半透明的圆形按钮组（后退 15 秒 / 暂停 / 前进 15 秒），拖动时在进度条正上方显示**当前时长 / 总时长**。"
+        },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionHeaderView", "title": "用在哪儿" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 「照片」App 全屏播放视频\n- 「文件」App 全屏播放视频\n\n原生控制条会被这层透明控件替换，不会遮挡画面本身。"
+        },
+        { "class": "DepictionHeaderView", "title": "说明" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "只替换播放时的控件层，不动解码与播放逻辑。装了没变化的话，先确认播放的是「照片 / 文件」里的本地视频，再注销一次。"
+        },
+        { "class": "DepictionSpacerView", "spacing": 8 },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

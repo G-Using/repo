@@ -6,7 +6,7 @@
 纯 Python，无需 dpkg。支持 control.tar.{gz,xz,zst}。
 用法:  python build_repo.py
 """
-import os, io, gzip, bz2, hashlib, tarfile, time, email.utils, sys
+import os, io, gzip, bz2, hashlib, tarfile, time, email.utils, sys, json
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 DEBS_DIR = os.path.join(REPO_ROOT, "debs")
@@ -36,6 +36,12 @@ SECTION_OVERRIDES = {
     "com.opa334.altlist":   "越狱必装五个插件",
     "com.opa334.libsandy":  "越狱必装五个插件",
     "com.opa334.ccsupport": "越狱必装五个插件",
+    # 自家包统一归到「我的出品」（control 里写着 Tweaks 的老包也拉回来）
+    "com.gusing.ivglassplayer":        "G-Using-Tweaks",
+    "com.gusing.ivglassplayer.arm64e": "G-Using-Tweaks",
+    "com.gusing.tgsaveanywhere":       "G-Using-Tweaks",
+    "com.gusing.tgsaveanywhere.rootful": "G-Using-Tweaks",
+    "com.g-using.volumeglass":         "G-Using-Tweaks",
 }
 # 搬来的包，其 deb 内control 自带icon: 字段指向别人的源。
 # 这里配 "<Package>": "<icons/ 下的实际文件名>"，重建索引时改写成自己域名的副本，
@@ -44,6 +50,82 @@ ICON_REWRITES = {
     "cn.llld.biaoji":       "cn.llld.biaoji.png",
     "com.bvn.copyvault.rl": "com.bvn.copyvault.rl.png",
 }
+# 分类显示名 + 排序（索引层面改 Section 文案，不动 deb）。
+# 原理：Sileo 的分类列表按分类名的码点排序（CategoryViewController: str1.compare(str2)），
+# 所以顺序只能靠名字前缀来定。①②③… 的码点都小于汉字，天然排在最前面。
+# 左边 = deb control 里的原始 Section，右边 = Sileo 里看到的名字。
+SECTION_DISPLAY = {
+    "越狱必装五个插件":   "① 越狱必备",
+    "G-Using-Tweaks":    "② 我的出品",
+    "系统增强":           "③ 系统增强",
+    "控制中心":           "④ 控制中心",
+    "灵动岛":             "⑤ 灵动岛",
+    "分屏插件":           "⑥ 分屏多任务",
+    "微信插件":           "⑦ 微信增强",
+    "录屏轨迹":           "⑧ 触摸录屏",
+    "滑雪板":             "⑨ 主题美化",
+    "Axs-Tweaks":        "⑩ Axs 精选",
+    "破解插件":           "⑪ 破解解锁",
+    "Tweaks":            "⑫ 其他插件",
+    "插件":               "⑫ 其他插件",
+    "应用程序":           "⑬ 应用与工具",
+    "Applications":      "⑬ 应用与工具",
+    "Utilities":         "⑬ 应用与工具",
+    "Terminal Support":  "⑬ 应用与工具",
+}
+# 包详情页的富文本介绍：depictions/<Package>/index.json 存在，就自动在这条包上写
+# Depiction: 字段（Sileo 原生 depiction，支持标题 / Markdown / 截图表 / 按钮）。
+# 同样是索引层注入，deb 本体不动。
+DEPICTIONS_DIR = "depictions"
+# 包详情页顶部大图：headers/<Package>.jpg 存在，就自动写 header: 字段
+# （Sileo 会在包页顶部铺一张 200pt 高的横幅）。
+HEADERS_DIR = "headers"
+# =======================================================
+
+# 可视化配置：仓库根目录的 _manager.json（由「源管理器.app」写入）。
+# 结构：
+#   {
+#     "version": 1,
+#     "sections": [ {"id":"s1","label":"越狱必备"}, ... ],   // 顺序即显示顺序
+#     "packages": { "包ID": "s1", ... },                     // 每个包归哪个分组
+#     "banners":  [ {"file":"banners/b1.jpg","title":"...","package":"包ID"}, ... ]
+#   }
+# 它一旦存在，就覆盖上面的 SECTION_OVERRIDES / SECTION_DISPLAY：
+# 分组名自动加 ①②③ 前缀（顺序由 sections 数组决定），banner 列表用来生成
+# sileo-featured.json。没这个文件时仍按老逻辑跑，行为不变。
+MANAGER_FILE = "_manager.json"
+
+def _circled(n):
+    # ①..⑳，超出 20 个退回 "21 " 这种两位数字前缀（码点同样小于汉字）
+    if 1 <= n <= 20:
+        return chr(0x245F + n)
+    return f"{n:02d}"
+
+def load_manager():
+    path = os.path.join(REPO_ROOT, MANAGER_FILE)
+    if not os.path.isfile(path):
+        return None
+    with open(path, "rb") as f:
+        cfg = json.loads(f.read().decode("utf-8"))
+    return cfg
+
+MGR = load_manager()
+MGR_SECTION_NAME = {}   # section id -> 显示名
+MGR_PKG_SECTION = {}    # 包ID -> 显示名
+MGR_BANNERS = []
+if MGR:
+    for i, sec in enumerate(MGR.get("sections", [])):
+        sid = sec.get("id") or f"s{i+1}"
+        label = (sec.get("label") or "").strip() or "未命名分组"
+        MGR_SECTION_NAME[sid] = _circled(i + 1) + " " + label
+    for pkg, sid in (MGR.get("packages") or {}).items():
+        name = MGR_SECTION_NAME.get(sid)
+        if name:
+            MGR_PKG_SECTION[pkg] = name
+    MGR_BANNERS = MGR.get("banners") or []
+    print(f"[manager] {MANAGER_FILE}: {len(MGR_SECTION_NAME)} 个分组 / "
+          f"{len(MGR_PKG_SECTION)} 个包已分配 / {len(MGR_BANNERS)} 张 banner")
+
 # =======================================================
 
 
@@ -315,6 +397,49 @@ def main():
             if "Section" not in order:
                 order.append("Section")
             print("      [分类]", pkg_id, ":", old_sec, "->", new_sec)
+        # 分类显示名 + 排序前缀（在逐包覆盖之后再套一层，两者可叠加）
+        raw_sec = fields.get("Section", "").strip()
+        if raw_sec and raw_sec in SECTION_DISPLAY:
+            shown = SECTION_DISPLAY[raw_sec]
+            if shown != raw_sec:
+                fields["Section"] = shown
+                if "Section" not in order:
+                    order.append("Section")
+        # 可视化配置优先：_manager.json 里给这个包分了组，就按它来
+        if pkg_id and pkg_id in MGR_PKG_SECTION:
+            want = MGR_PKG_SECTION[pkg_id]
+            if fields.get("Section", "") != want:
+                fields["Section"] = want
+                if "Section" not in order:
+                    order.append("Section")
+        # 包页富文本介绍：depictions/<Package>/index.json -> SileoDepiction: 字段
+        # 注意字段名：Sileo 2.x 里 depiction(小写) 会被当成「旧版 WebView depiction」，
+        # 只有 sileodepiction / SileoDepiction 才会走原生 JSON depiction 渲染。
+        if pkg_id and DEPICTIONS_DIR:
+            depo_rel = DEPICTIONS_DIR + "/" + pkg_id + "/index.json"
+            if os.path.isfile(os.path.join(REPO_ROOT, depo_rel)):
+                for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
+                    fields.pop(k)
+                    if k in order:
+                        order.remove(k)
+                fields["SileoDepiction"] = REPO_BASE_URL + depo_rel
+                if "SileoDepiction" not in order:
+                    order.append("SileoDepiction")
+                print("      [介绍页]", pkg_id, "->", fields["SileoDepiction"])
+        # 包页顶部大图：headers/<Package>.jpg -> header: 字段
+        if pkg_id and HEADERS_DIR:
+            for ext in ("jpg", "png"):
+                hdr_rel = HEADERS_DIR + "/" + pkg_id + "." + ext
+                if os.path.isfile(os.path.join(REPO_ROOT, hdr_rel)):
+                    for k in [k for k in fields if k.lower() == "header"]:
+                        fields.pop(k)
+                        if k in order:
+                            order.remove(k)
+                    fields["header"] = REPO_BASE_URL + hdr_rel
+                    if "header" not in order:
+                        order.append("header")
+                    print("      [头图]", pkg_id, "->", fields["header"])
+                    break
         stanzas.append((fields, order))
         print("  [OK]", fn, "->", fields.get("Name", fields.get("Package")), fields.get("Version"))
 
@@ -339,6 +464,36 @@ def main():
     packages = "\n\n".join(out_blocks)
     if packages and not packages.endswith("\n"):
         packages += "\n"
+
+    # banner 配置 -> sileo-featured.json（Sileo 用它渲染源页顶部横幅 + 「精选」tab）
+    if MGR is not None:
+        banners_json = []
+        for b in MGR_BANNERS:
+            f = (b.get("file") or "").strip().lstrip("/")
+            if not f:
+                continue
+            item = {
+                "url": REPO_BASE_URL + f,
+                "title": b.get("title") or REPO_NAME,
+                "package": b.get("package") or "",
+                "hideShadow": bool(b.get("hideShadow", False)),
+            }
+            if not item["package"]:
+                item.pop("package")
+            banners_json.append(item)
+        featured = {
+            "class": "FeaturedBannersView",
+            "itemSize": "{263, 148}",
+            "itemCornerRadius": 12,
+            "banners": banners_json,
+        }
+        feat_path = os.path.join(REPO_ROOT, "sileo-featured.json")
+        new_feat = (json.dumps(featured, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        old_feat = open(feat_path, "rb").read() if os.path.exists(feat_path) else b""
+        if new_feat != old_feat:
+            with open(feat_path, "wb") as f:
+                f.write(new_feat)
+            print(f"[banner] sileo-featured.json 已更新（{len(banners_json)} 张）")
 
     # 头部字段（不含 Date，Date 每次都会变，不能拿它判断）
     header_lines = [
