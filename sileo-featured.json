@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://g-using.github.io/repo/banner.jpg",
+      "title": "光A`guang",
+      "package": "com.gusing.dockpager",
+      "hideShadow": false
+    }
+  ]
+}
