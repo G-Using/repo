@@ -8109,6 +8109,7 @@ Size: 43104
 MD5sum: 2110da29ec5b0f9aee92c3b32cf70baf
 SHA1: 7cc74e296a3c541949c5cec999dce421978fec84
 SHA256: fb9284f82476f3213e4b3d6f0a0fe41a50068b6d15fae54c8a197f5e17d847e0
+Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.arm64e.png
 
 Package: com.gusing.ivglassplayer
 Name: 相册文件视频进度条
@@ -8125,6 +8126,7 @@ Size: 45898
 MD5sum: beba0f7eec49e3b0cebe346e1e31d7e5
 SHA1: e44709d86f69c060b09afc0ecafd0bb052064d6f
 SHA256: 7e204ef28aaaf511db331847212f4a11630f7a439876dc093e51345b60d35eba
+Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.ivglassplayer/index.json
 
 Package: com.gusing.tgsaveanywhere.rootful
@@ -8141,6 +8143,7 @@ Size: 56636
 MD5sum: e188dbcf160e5f29f4c7dc96a121a5df
 SHA1: 786f03005347feb3b569d0b322cd240943c52887
 SHA256: 58d98cd393ad07220b5e84ae2f294a3801b4f6a8601ebb26ff56ce965afdc3d6
+Icon: https://g-using.github.io/repo/icons/com.gusing.tgsaveanywhere.rootful.png
 
 Package: com.gusing.tgsaveanywhere
 Name: telegram视频下载 (rootless, iOS15+)
@@ -8156,6 +8159,7 @@ Size: 56510
 MD5sum: 55a9f999d835d778517979b6569b96ff
 SHA1: 191cde3159d5a2a230a57247e31d9106df228b25
 SHA256: 7e54558d3eb7bc5dcd025f0f9588f5d2c99681b27e4c0dd623c848ef7bb0da14
+Icon: https://g-using.github.io/repo/icons/com.gusing.tgsaveanywhere.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.tgsaveanywhere/index.json
 
 Package: com.hk.rootless.cc
@@ -10235,6 +10239,7 @@ Size: 95254
 MD5sum: 9f2bffa8ddd615c0cfe342b43c1a8824
 SHA1: 2ab2df70126ea533ffddf22c10a804a7009954f2
 SHA256: 52947703d0de85801a047da75c7e0e391f9e8331ec52ddc0aa7ec5d62b36c807
+Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.ivglassplayer/index.json
 
 Package: com.kalert.tweak
@@ -10267,4 +10272,5 @@ Size: 95178
 MD5sum: 3ecb60877d5144a60da8da4bc14fe57c
 SHA1: 026ceea9535325a7b747aa8f5bb1a4ca222ba4a2
 SHA256: 3e5f6e7011635d637a84de3de8d2c81e6335a3d7b6e176e89a9da6eac2eee2d1
+Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.ivglassplayer/index.json
