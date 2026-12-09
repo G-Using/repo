@@ -1,0 +1,43 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "**Dock 多页** 让 iPhone 的 Dock 不再卡在第 4 个 App：一页可以摆 4 / 5 / 6 个，超出的自动进第 2、3 页，在 Dock 上左右滑动就能翻页。"
+        },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionHeaderView", "title": "主要功能" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 一页 4 / 5 / 6 个 App，按屏幕宽度自动撑开\n- 超出一页的 App 自动进第 2、3 页，Dock 上左右滑动翻页\n- 图标大小可单独微调，不影响桌面图标"
+        },
+        { "class": "DepictionHeaderView", "title": "怎么加、怎么删" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "**加 App**：长按桌面图标，直接拖进 Dock 松手 —— 和系统原生一样，插件不插手。\n\n**减 App**：长按 Dock 里的图标 →「移除 App」→「从 Dock 移除」。"
+        },
+        { "class": "DepictionHeaderView", "title": "设置" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "路径：**设置 → Dock多页**。里面有总开关、「Dock 显示个数」（4 / 5 / 6）、翻页开关和图标大小。"
+        },
+        { "class": "DepictionSpacerView", "spacing": 8 },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}
