@@ -6234,7 +6234,7 @@ Description: 系统音量 HUD 与控制中心展开滑条圆角
  面向 iOS 15 - 16，Rootless 构建。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.4.15
@@ -8097,7 +8097,7 @@ Name: 相册文件视频进度条 (arm64e)
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Depends: firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 0.9.0
@@ -8116,7 +8116,7 @@ Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Depends: firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 0.9.0
@@ -8134,7 +8134,7 @@ Name: telegram视频下载 (rootful)
 Description: 支持telegram视频保存到文件或者相册，支持禁止保存的频道，仅测试12.9.3版本，仅在ios16.5测试有效，无效请删除！
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Architecture: iphoneos-arm
 Version: 0.2.6
 Installed-Size: 360
@@ -8150,7 +8150,7 @@ Name: telegram视频下载 (rootless, iOS15+)
 Description: 支持telegram视频保存到文件或者相册，支持禁止保存的频道，仅测试12.9.3版本，仅在ios16.5测试有效，无效请删除！
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Architecture: iphoneos-arm64
 Version: 0.2.6
 Installed-Size: 360
@@ -10229,7 +10229,7 @@ Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标 + 当前时长/总时长（拖动时显示在进度条正上方），中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Depends: firmware (>= 15.0), ellekit
 Architecture: iphoneos-arm64
 Version: 0.10.3
@@ -10262,7 +10262,7 @@ Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标 + 当前时长/总时长（拖动时显示在进度条正上方），中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑫ 其他插件
+Section: ② 我的出品
 Depends: firmware (>= 15.0), ellekit
 Architecture: iphoneos-arm64e
 Version: 0.10.3
