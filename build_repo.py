@@ -6,7 +6,7 @@
 纯 Python，无需 dpkg。支持 control.tar.{gz,xz,zst}。
 用法:  python build_repo.py
 """
-import os, io, gzip, bz2, hashlib, tarfile, time, email.utils, sys
+import os, io, gzip, bz2, hashlib, tarfile, time, email.utils, sys, json
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 DEBS_DIR = os.path.join(REPO_ROOT, "debs")
@@ -80,6 +80,52 @@ DEPICTIONS_DIR = "depictions"
 # 包详情页顶部大图：headers/<Package>.jpg 存在，就自动写 header: 字段
 # （Sileo 会在包页顶部铺一张 200pt 高的横幅）。
 HEADERS_DIR = "headers"
+# =======================================================
+
+# 可视化配置：仓库根目录的 _manager.json（由「源管理器.app」写入）。
+# 结构：
+#   {
+#     "version": 1,
+#     "sections": [ {"id":"s1","label":"越狱必备"}, ... ],   // 顺序即显示顺序
+#     "packages": { "包ID": "s1", ... },                     // 每个包归哪个分组
+#     "banners":  [ {"file":"banners/b1.jpg","title":"...","package":"包ID"}, ... ]
+#   }
+# 它一旦存在，就覆盖上面的 SECTION_OVERRIDES / SECTION_DISPLAY：
+# 分组名自动加 ①②③ 前缀（顺序由 sections 数组决定），banner 列表用来生成
+# sileo-featured.json。没这个文件时仍按老逻辑跑，行为不变。
+MANAGER_FILE = "_manager.json"
+
+def _circled(n):
+    # ①..⑳，超出 20 个退回 "21 " 这种两位数字前缀（码点同样小于汉字）
+    if 1 <= n <= 20:
+        return chr(0x245F + n)
+    return f"{n:02d}"
+
+def load_manager():
+    path = os.path.join(REPO_ROOT, MANAGER_FILE)
+    if not os.path.isfile(path):
+        return None
+    with open(path, "rb") as f:
+        cfg = json.loads(f.read().decode("utf-8"))
+    return cfg
+
+MGR = load_manager()
+MGR_SECTION_NAME = {}   # section id -> 显示名
+MGR_PKG_SECTION = {}    # 包ID -> 显示名
+MGR_BANNERS = []
+if MGR:
+    for i, sec in enumerate(MGR.get("sections", [])):
+        sid = sec.get("id") or f"s{i+1}"
+        label = (sec.get("label") or "").strip() or "未命名分组"
+        MGR_SECTION_NAME[sid] = _circled(i + 1) + " " + label
+    for pkg, sid in (MGR.get("packages") or {}).items():
+        name = MGR_SECTION_NAME.get(sid)
+        if name:
+            MGR_PKG_SECTION[pkg] = name
+    MGR_BANNERS = MGR.get("banners") or []
+    print(f"[manager] {MANAGER_FILE}: {len(MGR_SECTION_NAME)} 个分组 / "
+          f"{len(MGR_PKG_SECTION)} 个包已分配 / {len(MGR_BANNERS)} 张 banner")
+
 # =======================================================
 
 
@@ -359,6 +405,13 @@ def main():
                 fields["Section"] = shown
                 if "Section" not in order:
                     order.append("Section")
+        # 可视化配置优先：_manager.json 里给这个包分了组，就按它来
+        if pkg_id and pkg_id in MGR_PKG_SECTION:
+            want = MGR_PKG_SECTION[pkg_id]
+            if fields.get("Section", "") != want:
+                fields["Section"] = want
+                if "Section" not in order:
+                    order.append("Section")
         # 包页富文本介绍：depictions/<Package>/index.json -> SileoDepiction: 字段
         # 注意字段名：Sileo 2.x 里 depiction(小写) 会被当成「旧版 WebView depiction」，
         # 只有 sileodepiction / SileoDepiction 才会走原生 JSON depiction 渲染。
@@ -411,6 +464,36 @@ def main():
     packages = "\n\n".join(out_blocks)
     if packages and not packages.endswith("\n"):
         packages += "\n"
+
+    # banner 配置 -> sileo-featured.json（Sileo 用它渲染源页顶部横幅 + 「精选」tab）
+    if MGR is not None:
+        banners_json = []
+        for b in MGR_BANNERS:
+            f = (b.get("file") or "").strip().lstrip("/")
+            if not f:
+                continue
+            item = {
+                "url": REPO_BASE_URL + f,
+                "title": b.get("title") or REPO_NAME,
+                "package": b.get("package") or "",
+                "hideShadow": bool(b.get("hideShadow", False)),
+            }
+            if not item["package"]:
+                item.pop("package")
+            banners_json.append(item)
+        featured = {
+            "class": "FeaturedBannersView",
+            "itemSize": "{263, 148}",
+            "itemCornerRadius": 12,
+            "banners": banners_json,
+        }
+        feat_path = os.path.join(REPO_ROOT, "sileo-featured.json")
+        new_feat = (json.dumps(featured, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        old_feat = open(feat_path, "rb").read() if os.path.exists(feat_path) else b""
+        if new_feat != old_feat:
+            with open(feat_path, "wb") as f:
+                f.write(new_feat)
+            print(f"[banner] sileo-featured.json 已更新（{len(banners_json)} 张）")
 
     # 头部字段（不含 Date，Date 每次都会变，不能拿它判断）
     header_lines = [
