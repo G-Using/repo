@@ -8092,6 +8092,41 @@ SHA256: 95e43eb73ef06a049fd9901bbbb55992a6ac9398c39b56dcfb4f7199847b064c
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
+Package: com.gusing.dockpager
+Name: Dock多页
+Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.7.49
+Installed-Size: 1084
+Filename: debs/com.gusing.dockpager_1.7.49_iphoneos-arm64.deb
+Size: 201732
+MD5sum: 597971cc0b287f59cbc774bf24601819
+SHA1: 0f257d97a85ccc1b4687c15b205837103969d949
+SHA256: 54060febc4e5937aae5e28b52e9b71f649060acea3e83fe354407332da4e6d39
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
+
+Package: com.gusing.dockpager
+Name: Dock多页
+Version: 1.7.49
+Architecture: iphoneos-arm64e
+Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.gusing.dockpager_1.7.49_iphoneos-arm64e.deb
+Size: 355830
+MD5sum: 5fa763263395bffc2c38cc93240882a0
+SHA1: 46cc0af78913e364d89695153c43afdfef77c401
+SHA256: 60442e47de307ce6c7768c76ce9555e439153406d662dfc8cab7d647472ffbdc
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
+
 Package: com.gusing.ivglassplayer.arm64e
 Name: 相册文件视频进度条 (arm64e)
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
@@ -9590,20 +9625,18 @@ SHA256: 908798ef89841a489a0d63b9c87b5a011adcbe4d8e41e47bccf4c1ff9da5f4f8
 Package: com.wkk.copylogx
 Name: CopylogX
 Description: cool
-Maintainer: 🐶陈庆
-Author: 🐶陈庆
+Maintainer: wkk
+Author: wkk
 Section: ⑫ 其他插件
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.2-7
 Installed-Size: 2740
-Icon: https://axs66.github.io/pro/icon/copylog.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.wkk.copylogx_1.2-7_iphoneos-arm64.deb
-Size: 877008
-MD5sum: 3da9da6f59a2e5e6851aac366364bea5
-SHA1: 39b830ba72e84c2a1ea4c5be396d396d6f085fd4
-SHA256: a7e99500d6045364320d543a6dfa0b19dafd39a9edeac647bec51262c2a58152
+Size: 875436
+MD5sum: 5ca49ea0e44d82c470742c68a1e5ca4f
+SHA1: 597504ae2a8734d9de74c80b64a4eee70d160d46
+SHA256: 3f51e5de1ba5a39e6edde216856256e327748a22f3ebbbd6fc053e503ddd7572
 
 Package: com.wkk.dialguardx
 Name: DialGuardX
@@ -9676,6 +9709,22 @@ Size: 114116
 MD5sum: e7be1d6e50a668bcd88b44ae5c0be979
 SHA1: c1971e49e0415e15d98112ba94c8392b2c6cd6e4
 SHA256: 9ad545f3f2ff5784ea344db6123c68d7769e649492afaf3f75021d8791f135e5
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: 军刀。
+Maintainer: wkk
+Author: wkk
+Section: ⑫ 其他插件
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0-2
+Installed-Size: 2428
+Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
+Size: 445248
+MD5sum: bd897f8768bddc1b3c591af240b83bb1
+SHA1: c716bbcc550836e2db03f00f8837a83af46dc8c7
+SHA256: aa08ebb3c397de7996618d2e10465c272ba56032145cb4252791b741154ea45d
 
 Package: com.wkk.wechatglassbridge
 Name: WeChatGlassBridge
