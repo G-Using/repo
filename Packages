@@ -8110,6 +8110,7 @@ MD5sum: 2110da29ec5b0f9aee92c3b32cf70baf
 SHA1: 7cc74e296a3c541949c5cec999dce421978fec84
 SHA256: fb9284f82476f3213e4b3d6f0a0fe41a50068b6d15fae54c8a197f5e17d847e0
 Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.arm64e.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.ivglassplayer.arm64e/index.json
 
 Package: com.gusing.ivglassplayer
 Name: 相册文件视频进度条
