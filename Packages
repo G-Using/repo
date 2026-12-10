@@ -6584,28 +6584,6 @@ MD5sum: b3c891571509daf7d043f09402c4b3ab
 SHA1: 8479afae57ca0c738585a0662c30402f5fc1fb1b
 SHA256: faded307a2786b88f26edbe004400ca70aa87dde9a34dac3d025a2fd5e998e5c
 
-Package: com.axs.ios16dao
-Name: ios16~17动态岛
-Description: 一款市面上最优秀、功能最完整、最稳定的灵动岛插件。付费插件，150缘，授权校验联系:VCR66T
- * 1. 动态岛自定义背景，支持 PNG/JPG/GIF/MP4。
- * 2. 录屏的时候，可以隐藏原生岛黑色区域，让效果更美观。
- * 3. 内置纯代码灵动光圈（如彩虹环、彩虹流星、舞台灯、跑马灯、纯色线框）、漂亮的七彩随机光圈阴影等特效。
- * 4. 灵动岛左右两侧自定义png图片帧率动画（如写轮眼、跳舞等玩法）。
- * 5. 本插件无需任何依赖、支持手势录屏触发，已经达到极致水平。
-Maintainer: Axs
-Author: Axs
-Section: ⑩ Axs 精选
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
-Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
-Architecture: iphoneos-arm64
-Version: 5.2.0-244
-Installed-Size: 704
-Filename: debs/com.axs.ios16dao_5.2.0-244_iphoneos-arm64.deb
-Size: 123892
-MD5sum: 17f0b87eff49517833396f2fa10a1903
-SHA1: 04ede7ffbe6875dbbd209f92d49fd696b0437170
-SHA256: b72db26bc9e0820c48ee1be58482759adfb163b9c5655089e506e7d5a88acf71
-
 Package: com.axs.ipslog
 Name: IPSLog
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
