@@ -9,6 +9,54 @@
       "tabname": "描述",
       "views": [
         {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.axs.classicfolders"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "5.2.0-31"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Axs"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate, preferenceloader, firmware(>=15.0)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑩ Axs 精选"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "75.7 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "让 iOS 15+ 的桌面文件夹按经典 macOS 风格原位展开。<br>1.点开文件夹时在图标原位弹出半透明玻璃面板，桌面图标随面板重排、淡出；<br>2.支持重命名、轻点空白关闭、启动应用自动收起；<br>3.支持自定义背景(图片、gif、视频)格式。",
           "useRawFormat": true
@@ -67,6 +115,39 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
         }
       ]
     },

@@ -9,6 +9,54 @@
       "tabname": "描述",
       "views": [
         {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.axs.tweakshub"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "5.2.0-88"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Axs <qiaozhani000@163.com>"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate, preferenceloader"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑩ Axs 精选"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "67.1 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "集中收纳统一管理越狱插件与第三方 App 设置，支持插件排序、自定义名称和图标。<br>1.设置首页同组并排两个入口：越狱插件 + 应用软件；<br>2.自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置；<br>3.越狱插件面板递归聚合所有已装插件设置；<br>4.支持深链直达： Prefs:root=TWEAKS_CELL 或者 Prefs:root=TWEAKS_APPS_CELL <br>5.支持屏蔽部件与维修记录；<br>6.支持屏蔽系统更新提示。",
           "useRawFormat": true
@@ -63,6 +111,39 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
         }
       ]
     },

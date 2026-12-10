@@ -7,29 +7,116 @@
       "class": "DepictionStackView",
       "views": [
         {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.gusing.tgsaveanywhere.rootful"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.2.6"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "G-Using"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "② 我的出品"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "55.3 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
           "markdown": "给 Telegram 加一个「另存为」：视频可以直接保存到**「文件」**或**「相册」**，连频道里限制保存的内容也能存下来。"
         },
-        { "class": "DepictionSeparatorView" },
-        { "class": "DepictionHeaderView", "title": "能力" },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "能力"
+        },
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
           "markdown": "- 视频保存到「文件」或「相册」二选一\n- 频道开启了「禁止保存」也能保存\n- 只加保存入口，不改 TG 其它行为"
         },
-        { "class": "DepictionHeaderView", "title": "适用条件（重要）" },
+        {
+          "class": "DepictionHeaderView",
+          "title": "适用条件（重要）"
+        },
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
           "markdown": "只在 **Telegram 12.9.3 + iOS 16.5** 实测有效，其它版本可能无效。\n\n- **rootless 版**：无根越狱，iOS 15 及以上\n- **rootful 版**：有根越狱\n\n无效就把它删掉，不要硬留着。"
         },
-        { "class": "DepictionSpacerView", "spacing": 8 },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
         {
           "class": "DepictionTableButtonView",
           "title": "访问我的源主页",
           "action": "https://g-using.github.io/repo/",
           "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
         }
       ]
     }
