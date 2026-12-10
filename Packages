@@ -9325,7 +9325,7 @@ Name: SystemX
 Description: 军刀。
 Maintainer: wkk
 Author: wkk
-Section: ⑫ 其他插件
+Section: ⑭ 破解插件
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 2.0-2
