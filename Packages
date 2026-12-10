@@ -1356,22 +1356,6 @@ MD5sum: 0e6c69440db2b8095b1b402a9bdb24bf
 SHA1: 34fff5d87da8a21534c638b76babf7c3d8ca6839
 SHA256: f90c8d4575bfb2b82e21f4cfa8a42600c68fd1de199d12104cbded91ed4701ad
 
-Package: com.Axs.callassist16
-Name: 电话助手iOS16-正式版 (Rootless)
-Version: 2.3.9
-Section: ⑫ 其他插件
-Maintainer: Axs
-Description: 电话助手授权版本,此版本仅限ios16系统，无根设备安装，仅用于个人备份。
-Depends: firmware (>= 15.0), preferenceloader, com.opa334.libsandy
-Architecture: iphoneos-arm64
-Author: xybp888
-Icon: https://axs66.github.io/pro/icon/callassist.png
-Filename: debs/com.Axs.callassist16_2.3.9_iphoneos-arm64.deb
-Size: 3104644
-MD5sum: 3cfb7e64b8679a2da7fbe4f1504c0770
-SHA1: 7db4f2ded2d237be791973422ce2b2ed1892a4ca
-SHA256: c07f8e60884b25620ee671be1b8a0b73177e0c42c0356bac55d87ce02928edcb
-
 Package: com.Axs.cc18
 Section: ④ 控制中心
 Installed-Size: 376
@@ -5930,22 +5914,6 @@ MD5sum: 616827e8e81aa013fb2b09abfd6c207a
 SHA1: 65845af7037873b842eb6c6f85adacab8f3ab2c6
 SHA256: 5032c04f66ab0969af8993f55ad00a91f306e8111c734d86db0799982aa972cb
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.zxbsp/index.json
-
-Package: com.CBZ.82crack
-Maintainer: CBZ
-Depiction: https://t.me/wxfx8
-Name: 82Crack
-Description: ColorfulWallPaperX, Touch-Viz,Write.
-Author: CBZ
-Section: ⑪ 破解解锁
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64
-Version: 0.0.2
-Filename: debs/com.CBZ.82crack_0.0.2_iphoneos-arm64.deb
-Size: 31024
-MD5sum: 8471a773d6d8b53bad6431e67bb867f9
-SHA1: 01b3b898cc4be16914a843b5df78b23198ad6a71
-SHA256: 31fba4105ac063d479ec1c797ad46d1ccd4d41263cca44863da61726cc7e2d53
 
 Package: com.Doki.kbstyle
 Name: 键盘DIY颜色
