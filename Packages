@@ -111,6 +111,21 @@ SHA1: 76ca44d3d207ae97d1e09154951d657886a495b8
 SHA256: 196952356175289e0cee776d80c486bc7f88c6f32fd876c0813926031db01ce0
 SileoDepiction: https://g-using.github.io/repo/depictions/cn.octoforce.squidextender/index.json
 
+Package: com.huami.WCPulse
+Name: WCPulse
+Version: 1.8-1
+Description: WCPulse
+Maintainer: huami
+Author: huami
+Section: ⑦ 微信增强
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Filename: debs/WCPulse_1.8-1-arm64.deb
+Size: 3313406
+MD5sum: 2680e6be895a458f5079657555a7e778
+SHA1: b4d21de92e825b9649a965d7e7641063dd6bb100
+SHA256: 77966a3da144eab9236bf041687c25beb52f27575277766cada07023d1fe951b
+
 Package: com.huamidev.xhsnative.roothide
 Name: XHSNative (Roothide)
 Description: 为小红书提供悬浮液态玻璃底栏、顶栏、笔记与视频控件玻璃效果，支持底栏标签排序、隐藏及玻璃不透明度调节。
@@ -7924,22 +7939,6 @@ Size: 15172
 MD5sum: 2529d7f041fd62c5eccd9e90460cf14f
 SHA1: 5078cbfa8d844407ca6172dcdaa0715477651d79
 SHA256: c686f85d0e4280377fc63b4a5a5d0533fd3e7f7801e8a68fa1c7f84bfb54d1ec
-
-Package: com.huami.WCPulse
-Name: WCPulse
-Version: 1.7-5
-Description: WCPulse
-Maintainer: huami
-Author: 小学生
-Section: ⑦ 微信增强
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64
-Icon: https://axs66.github.io/pro/icon/wechat.png
-Filename: debs/com.huami.WCPulse_1.7-5_iphoneos-arm64.deb
-Size: 3572352
-MD5sum: a133d21d88d82baffa6020b1a9f27751
-SHA1: 9f4dcaaffc0e8b42a822e84f1a589ee29a742149
-SHA256: fc674c3a9b48ece2fc40af53552e913e095f13f1d0f143db078b91625b33978c
 
 Package: com.huami.dyyy
 Name: DYYY
