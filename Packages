@@ -67,13 +67,13 @@ Depends: mobilesubstrate
 Description: MisakaHelper
 Name: MisakaHelper
 Author: Misaka
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/Misaka/js.json
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/MisakaHelper_2.1-0-END_iphoneos-arm64.deb
 Size: 13177904
 MD5sum: d97aa19cc32176f6a82f5b6cc791a48b
 SHA1: e6b202e8c0314d089c47dad3b815ae19c8195dda
 SHA256: 656c8afaef93243beff999291a9c9060d9f40abb85296b1d480f69898c54aabc
+SileoDepiction: https://g-using.github.io/repo/depictions/MisakaHelper/index.json
 
 Package: cn.octoforce.squidextender
 Name: SquidExtender (RootHide Offline Recovery Test) (无根转换版)
@@ -248,12 +248,12 @@ Author: Mao
 Maintainer: admin@25mao.com
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/doutu/js.json
 Filename: debs/com.25mao.doutu.rootless_3.1-8_iphoneos-arm64.deb
 Size: 786588
 MD5sum: b3b9fd55e9900a80ad81525a792aa0c9
 SHA1: 1af07194eb91b7fb3f69c176feca5a038cd1e0c3
 SHA256: 2a4308eac6ded00dabc6021c7f8095e27370dcfb378cff146b0bbcdd95368b92
+SileoDepiction: https://g-using.github.io/repo/depictions/com.25mao.doutu.rootless/index.json
 
 Package: com.25mao.leftpan.rootless
 Description: 左滑返回上一页面
@@ -266,12 +266,12 @@ Architecture: iphoneos-arm64
 Name: 左滑返回
 Author: Mao
 Icon: https://axs66.github.io/pro/icon/zuohua.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.25mao.leftpan.rootless_2.0_iphoneos-arm64.deb
 Size: 32548
 MD5sum: 319da982768fb515598f0232e39663ce
 SHA1: dc8d745b1f4272f23fbe0c3d6571c759d312ea73
 SHA256: 3abadaa0417d110444698c50ca2643338894cfa37ad3845a2e15a9026014db5f
+SileoDepiction: https://g-using.github.io/repo/depictions/com.25mao.leftpan.rootless/index.json
 
 Package: com.25mao.miyou.rootless
 Name: 微信助手
@@ -284,12 +284,12 @@ Architecture: iphoneos-arm64
 Author: Mao
 Maintainer: Axs
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/miyou/js.json
 Filename: debs/com.25mao.miyou.rootless_3.9-5_iphoneos-arm64.deb
 Size: 5108912
 MD5sum: 88c90ed4c0082fbed5e1fc829826c6ce
 SHA1: 875425b60ec58218c6e6e0c84730e845e6ec63df
 SHA256: 00f8bdcd3b7624e565684d695fde575ffb307b488413691c03161bc75c852643
+SileoDepiction: https://g-using.github.io/repo/depictions/com.25mao.miyou.rootless/index.json
 
 Package: com.82flex.amlyrics
 Name: AMLyrics苹果音乐歌词
@@ -338,12 +338,12 @@ Architecture: iphoneos-arm64
 Version: 1.7
 Installed-Size: 444
 Icon: https://axs66.github.io/pro/icon/iconrestore.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.82flex.iconrestore_1.7_iphoneos-arm64.deb
 Size: 32040
 MD5sum: 578926da4d37baf9b851ff263b529382
 SHA1: 133d30534636fb8efba3d913d9c75d97457ab8b7
 SHA256: 17d188260f0015e45fa9db8c1344af5d07e8a0cae45e3fabb1aadeeb98369959
+SileoDepiction: https://g-using.github.io/repo/depictions/com.82flex.iconrestore/index.json
 
 Package: com.82flex.noredirect
 Name: No Redirect
@@ -356,12 +356,12 @@ Architecture: iphoneos-arm64
 Version: 1.9
 Installed-Size: 576
 Icon: https://axs66.github.io/pro/icon/noredirect.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.82flex.noredirect_1.9_iphoneos-arm64.deb
 Size: 54008
 MD5sum: fbb7e8b331e8a295d2dd5fcfb9550b33
 SHA1: 9fa9b65692a978a7cccf70e5ee26969a178f30f6
 SHA256: 99fcd01eb6c91aea0703bf60cddc50926dfed4cc97e697894a9e410f89f6f8ab
+SileoDepiction: https://g-using.github.io/repo/depictions/com.82flex.noredirect/index.json
 
 Package: com.82flex.ohmyinsetss
 Name: Oh My Insets 控制中心五列
@@ -394,12 +394,12 @@ Architecture: iphoneos-arm64
 Version: 1.7
 Installed-Size: 384
 Icon: https://axs66.github.io/pro/icon/ycxzjbj.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.82flex.removewidgetbg_1.7_iphoneos-arm64.deb
 Size: 29792
 MD5sum: 6ac9f7f607e572a1147e801567274eee
 SHA1: 409f87e4571c1964933e25a63facaed6a8498d5c
 SHA256: c0efe0f0975ec801628045625621952ec40f0fee0d7160baf55ea4d89d7e65d2
+SileoDepiction: https://g-using.github.io/repo/depictions/com.82flex.removewidgetbg/index.json
 
 Package: com.82flex.singlevpn
 Name: Single VPN
@@ -412,12 +412,12 @@ Architecture: iphoneos-arm64
 Version: 1.6
 Installed-Size: 384
 Icon: https://axs66.github.io/pro/icon/singlevpn.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.82flex.singlevpn_1.6_iphoneos-arm64.deb
 Size: 28972
 MD5sum: 73d7a6f7698c0cbf1f8240b1e8804946
 SHA1: 9979997f4e4a447efe76043ce30c06e4fdd1994a
 SHA256: 496c3adfe52f138ac7e6b5e9f9c09efb707c0c0a689558900911dfb965dd6680
+SileoDepiction: https://g-using.github.io/repo/depictions/com.82flex.singlevpn/index.json
 
 Package: com.82flex.touchvis
 Name: Touch-Viz
@@ -481,12 +481,12 @@ Architecture: iphoneos-arm64
 Version: 2.1.1
 Installed-Size: 408
 Icon: https://axs66.github.io/pro/icon/3dappversionspoofer.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.3dappversionspoofer_2.1.1_iphoneos-arm64.deb
 Size: 60196
 MD5sum: 082c7dbaeb6263d2e66330a370ddfaa5
 SHA1: 7aa0198c57eb8fb490f6cac854e7e6aa06b0ce7f
 SHA256: b1d3d9d7b1c729d25388cb1f683197765b05814f06bde330ecc7cf669101ae33
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.3dappversionspoofer/index.json
 
 Author: Axs
 Architecture: iphoneos-arm64
@@ -610,12 +610,12 @@ Author: 傻网友
 Maintainer: Axs
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.WCRefine_2.1-5_iphoneos-arm64.deb
 Size: 9311420
 MD5sum: fa0168e9ac6e8b792c0939557f9e090c
 SHA1: d309684a05c1650248155df59a7ba5c9a1b10466
 SHA256: 0a1de7777ec555ce8db8d187d2eaffcf97ddf69f1946d4e7aa32cb5216799ad8
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.WCRefine/index.json
 
 Package: com.Axs.WCToolGesture
 Name: WCToolGesture输入框内嵌
@@ -698,12 +698,12 @@ Name: ActionBar Reborn 键盘底部工具
 Author: Netskao
 Description: 键盘底部显示[撤销] [选择] [粘贴]按钮。Undo, redo, select all, copy, cut and paste actions on bottom of keyboard. ActionBar Free Reborn Edition
 Icon: https://axs66.github.io/pro/icon/actionbar.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.actionbar_1.1-2_iphoneos-arm64.deb
 Size: 162392
 MD5sum: 0279baaf20cf387a48655627c679db65
 SHA1: 8c7fd3daa1019dbadf07aa07efec1f77a9548e08
 SHA256: 9ce067bd913657385f4815cf449075aa1c1cc99c93e01dfb9b7bd5b65d7f8c8f
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.actionbar/index.json
 
 Package: com.Axs.adguard
 Name: AdGuard 解锁会员
@@ -795,7 +795,6 @@ SHA256: ecc83c7594e1bb312c437c30a3366f85a48980bd6f95545b9dc61f94fb3c1b9f
 
 Package: com.Axs.aimpro
 Maintainer: Axs
-Depiction: https://pan.ios999.vip/
 Name: AIM Pro
 Description: iOS 16 Style Time & Date Lockscreen。iOS16样式的时间和日期锁屏。
 Author: alimaulana
@@ -805,12 +804,12 @@ Conflicts: com.laughingquoll.watermelon, com.laughingquoll.watermelon.beta, moe.
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Icon: https://axs66.github.io/pro/icon/aimpro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.aimpro_1.1.2_iphoneos-arm64.deb
 Size: 2324284
 MD5sum: c73aa217995567ee0f6dbc81d239c211
 SHA1: 9bbd7bd3afb04b1e4b3602ddd8304bf0eb58c5e5
 SHA256: 2c08c1190b3cd10429b83bed85f33ba0b374a01e5834a2d872e0dad79aa994ad
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.aimpro/index.json
 
 Package: com.Axs.alwaysdark
 Maintainer: Axs
@@ -832,7 +831,6 @@ SHA256: 92c97dc1073c6d21d372759927ba983d060df05f6a1f320c3e4d941c14af057f
 
 Package: com.Axs.analytics
 Maintainer: Axs
-Depiction: Axs
 Name: OSAnalytics
 Description: Enables various enhancements within stock iOS crashlogs，在库存iOS CrashLogs中启用各种增强功能。
 Author: daniel & PoomSmart
@@ -842,12 +840,12 @@ Architecture: iphoneos-arm64
 Version: 0.0.4
 Installed-Size: 136
 Icon: https://axs66.github.io/pro/icon/analytics.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.analytics_0.0.4_iphoneos-arm64.deb
 Size: 3112
 MD5sum: d910bf012d041b21e1391cca753fbf5a
 SHA1: a99c59b29e1b0b024b7f3f0160ed447131df8d15
 SHA256: 9015643bb4ad112ec8dec35747d7b95e672bb520f0dfe56123849d59b2c368ea
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.analytics/index.json
 
 Package: com.Axs.anthocrack2
 Architecture: iphoneos-arm64
@@ -868,7 +866,6 @@ SHA256: 34121eb05c842594f5624817c43f79222a22b234bc15484429e89dc238b0c847
 
 Package: com.Axs.anuisance
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: Anuisance
 Description: An awesome tool of some sort!!
 Author: ZBC & CBZ
@@ -878,12 +875,12 @@ Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 716
 Icon: https://axs66.github.io/pro/icon/anuisance.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.anuisance_0.0.1_iphoneos-arm64.deb
 Size: 111344
 MD5sum: 1fc0cebd7b749a0ed825663fbb81bf64
 SHA1: 779f9e6bb3c8070cb3a52283cb18c2c774f0cc27
 SHA256: eea0e3011f45db5439800bd2a6cdae52743ad25df1e5f0abd27433581066f841
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.anuisance/index.json
 
 Package: com.Axs.applock
 Name: AppLock 应用锁
@@ -985,13 +982,13 @@ Name: Aria控制中心背景图
 Author: Luki
 Sponsor: Axs
 Description: 修改控制中心背景图，用第二个Stock就行了
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/aria/js.json
 Icon: https://axs66.github.io/pro/icon/Aria.png
 Filename: debs/com.Axs.aria_0.9.8~RC_iphoneos-arm64.deb
 Size: 93276
 MD5sum: 3f8f284c26bcb1fa19daafdaf8f1586c
 SHA1: d3962bd0388fabaa2079fdcccbe36d2d2f66cb68
 SHA256: 898c751945294ea065af3ca298852126c0e5b762920c838e5317dd417d59523e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.aria/index.json
 
 Package: com.Axs.arizona
 Section: ⑫ 其他插件
@@ -1113,13 +1110,13 @@ Author: Phuc Do <qiaozhani000@163.com>
 Section: ③ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/badge.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Maintainer: Axs <qiaozhani000@163.com>
 Filename: debs/com.Axs.badge_0.0.1_iphoneos-arm64.deb
 Size: 4284
 MD5sum: 50c348a78b0583e3761fc660b06cc603
 SHA1: cd0a182b6717c7d9becd7e4a1de99ca7e464f43a
 SHA256: 69150ac668b4a2b9f7d80b81c504c8cf85a0d29255c1031758c95d4d35c5321f
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.badge/index.json
 
 Package: com.Axs.betterbili
 Architecture: iphoneos-arm64
@@ -1185,12 +1182,12 @@ Author: Axs
 Sponsor: Axs
 Description: 注意：此插件需要购买正版Snapper3。支持Snapper3调用，安装以后呼出Snapper3会有一个长截图按钮，已汉化提示。也支持通过控制中心添加BigShot模块使用。
 Icon: https://axs66.github.io/pro/icon/bigshot.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigshot/js.json
 Filename: debs/com.Axs.bigshot_1.1_iphoneos-arm64.deb
 Size: 19260
 MD5sum: 4cd3562d4ef6fe55c6e0501d15a04807
 SHA1: 673ac9df93649901ccb96a6a4ed704aa03afe296
 SHA256: ef565e82fd0368aff47323576a3fd88fe6b23e30ee325b0061a9304c8b7d93a2
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.bigshot/index.json
 
 Package: com.Axs.bizhi
 Name: 壁纸vip
@@ -1257,12 +1254,12 @@ Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
 Conflicts: org.thebigboss.blurrybadges, com.spicat.blurrybadges
 Maintainer: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/blurrybadges.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.blurrybadges_1.5.3_iphoneos-arm64.deb
 Size: 42376
 MD5sum: 2c7b8df35ef240f3b1a6b3d462b38603
 SHA1: dc89979bbbf46a237f64d7a94ffa848b33a8e1bd
 SHA256: 12c498ad079a87e2c828d044ca6832011e5ceea08aba2633ac035b0d0794f43f
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.blurrybadges/index.json
 
 Package: com.Axs.boardswipe
 Name: BoardSwipe 滑动键盘
@@ -1494,12 +1491,12 @@ Sponsor: Axs
 Installed-Size: 404
 Package: com.Axs.ccborder
 Icon: https://axs66.github.io/pro/icon/ccborder.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/ccborder/js.json
 Filename: debs/com.Axs.ccborder_1.1.1_iphoneos-arm64.deb
 Size: 28360
 MD5sum: 431dca615a84c65c4d3edbc120ffa86a
 SHA1: e1cbf908d60bc368838ff7b797913dbe6749d527
 SHA256: b7e1d391d41a88acae87c2c21dc06b81e823b7f295de7511f3e492fa94ea3046
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.ccborder/index.json
 
 Package: com.Axs.ccglow
 Name: 控制中心发光
@@ -1584,12 +1581,12 @@ Architecture: iphoneos-arm64
 Version: 1.0.4
 Installed-Size: 356
 Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.ccweathermodule_1.0.4_iphoneos-arm64.deb
 Size: 92732
 MD5sum: 09e4c1533416a2636626b2ff6d8eaa0a
 SHA1: 2b2429cbc3cc0aa84479a6193fdd973840bbb290
 SHA256: 7c927994f103e4bfd8b9285d20e6bc5e60b593b85c9230deaf834bf5892a7e7e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.ccweathermodule/index.json
 
 Package: com.Axs.cellbadge
 Name: CellBadge 系统设置前缀图标
@@ -1879,12 +1876,12 @@ Author: NoisyFlake
 Sponsor: Axs
 Description: 彩色角标通知，显示在APP下！
 Icon: https://axs66.github.io/pro/icon/cozybadges.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.cozybadges_2.1_iphoneos-arm64.deb
 Size: 59652
 MD5sum: 5ac317fd76b11e658fb651f7e9f9920a
 SHA1: 5d59d8fa146189e4bcc45eef6844334ebb0251d6
 SHA256: 47ba59bd616abb5892e473c547411ac00737338a44d98e42672fc8b8c20f4d07
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.cozybadges/index.json
 
 Package: com.Axs.cr4shed
 Name: Cr4shed 崩溃日志
@@ -1969,16 +1966,15 @@ Section: ③ 系统增强
 Depends: mobilesubstrate, firmware (>= 10.0), preferenceloader
 Maintainer: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/denyphotoalbums.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/denyphotoalbums/js.json
 Filename: debs/com.Axs.denyphotoalbums_1.2.1_iphoneos-arm64.deb
 Size: 72828
 MD5sum: afc8bb4fba9f05770ec1d9ff8eae7bb6
 SHA1: 9b2cd0f17e0eaba541d4a12cf1b5bee2e1f3c6b6
 SHA256: 194f330dfacbc646bace05a301ad5ac742a4389e7a990cb5e813773e6eff0f2e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.denyphotoalbums/index.json
 
 Package: com.Axs.designer
 Maintainer: Axs
-Depiction: https://t.me/wxfx8
 Name: Designer 锁屏美化
 Depends: mobilesubstrate, preferenceloader
 Description: Design layouts for lockscreen and homescreen
@@ -1988,12 +1984,12 @@ Architecture: iphoneos-arm64
 Version: 1.5.5
 Installed-Size: 20612
 Icon: https://axs66.github.io/pro/icon/designer.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/designer/js.json
 Filename: debs/com.Axs.designer_1.5.5_iphoneos-arm64.deb
 Size: 5797500
 MD5sum: ee1e94cdac93e3ef3c909ef3fa640828
 SHA1: 570728627d35fe142d0f78af321127f8f612c8a7
 SHA256: 1305be6563b953511ba4ef4f52e6130306f7e7fb1f5552aea19f4ff47be2412a
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.designer/index.json
 
 Package: com.Axs.designertheme
 Name: Designer 锁屏大字时间
@@ -2040,7 +2036,6 @@ Author: udevs
 Section: ⑫ 其他插件
 Conflicts: com.restiveconch.actionbar
 Icon: https://axs66.github.io/pro/icon/dockx.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/dockx/js.json
 Architecture: iphoneos-arm64
 Version: 2.6.2
 Installed-Size: 2068
@@ -2049,6 +2044,7 @@ Size: 421276
 MD5sum: fc9ea4f1de6f31794d5e3d8ef08fe431
 SHA1: 00f5a14fe7267992c306f16f3da8745e7809abd2
 SHA256: 385c5c20563903ca2174f7a4f30a9283f37645d63792cdb081c6692e7a51323b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.dockx/index.json
 
 Package: com.Axs.dontstopmusic
 Name: 请别暂停音乐 PleaseDontStopTheMusic
@@ -2080,12 +2076,12 @@ Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 204
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.dtzst_1.0.0_iphoneos-arm64.deb
 Size: 19292
 MD5sum: 83af8a13c33e1e6bfd5c32e5ea6b8701
 SHA1: 7ca25a268e405d910f9e718c92bc41c95d47eb44
 SHA256: 9b6c4e7437d7f1ceb3ca845aed9a3136f5ed5899964e30dc98e25bd08044917f
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.dtzst/index.json
 
 Package: com.Axs.duodock
 Name: DuoDock
@@ -2316,12 +2312,12 @@ Author: SGWC
 Sponsor: Axs
 Description: 在锁屏界面上，显示将来几天的节日，效果看截图！
 Icon: https://axs66.github.io/pro/icon/events.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/events/js.json
 Filename: debs/com.Axs.events_1.0_iphoneos-arm64.deb
 Size: 77368
 MD5sum: 3d1105b1d270b0dadfdc4a1205d7ad1f
 SHA1: f1bf1862709296a775c6ce96f7e446c4fbf8b773
 SHA256: 743cf6040e3d577dee589ab2ec53a0e5a96f607013f454e8c11cc67fd10710cb
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.events/index.json
 
 Package: com.Axs.ezswipe
 Version: 1.1.1
@@ -2790,12 +2786,12 @@ Description: 删除图层时间限制，屏蔽服务器闪退。去你妈的图�
 Name: 图层破解插件1aaa3
 Author: 1aaa3
 Icon: https://axs66.github.io/pro/icon/dy.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.hooktcs_1.0_iphoneos-arm64.deb
 Size: 89796
 MD5sum: 0bf04a2ee469971b3a826f86d882f6c2
 SHA1: 8288bf99bd24b5518241be68e2168323fa6cfb49
 SHA256: 9201107d57f5b388b0ac9a7417e6bcf332a4f44d9bdb3b0bbe509539d11e344b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.hooktcs/index.json
 
 Package: com.Axs.horizontalsliders
 Name: HorizontalSliders控制中心水平滑动
@@ -3026,12 +3022,12 @@ Conflicts: lym.keyboardhook
 Installed-Size: 524
 Depends: mobilesubstrate, firmware (>= 15.0)
 Icon: https://axs66.github.io/pro/icon/keyboardhook.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardhook/js.json
 Filename: debs/com.Axs.keyboardhook_2.1-3+debug_iphoneos-arm64.deb
 Size: 48932
 MD5sum: d8ced407fabed82ac0c2cefb0226d029
 SHA1: d4f9a9251006f07fa1a54e6948cb93582053b4a0
 SHA256: 8b9e65bb8ade1641b249910070a228900cc42d87da22302f300b16e6ca9a07e4
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.keyboardhook/index.json
 
 Package: com.Axs.keyboardport
 Name: KeyboardPort
@@ -3064,12 +3060,12 @@ Name: 强制使用第三方键盘
 Author: Axs
 Sponsor: Axs
 Icon: https://axs66.github.io/pro/icon/keyboards.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.keyboards_3.0_iphoneos-arm64.deb
 Size: 4164
 MD5sum: dd37bc6bd8b5a511130fc0f6468156f8
 SHA1: a8e6e705c91f6f18b3d04203f4dc736ca988a35c
 SHA256: 30d5c779effc620564a47d46e5307a9afc01fa751ebfb15e1df20c390731bde5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.keyboards/index.json
 
 Package: com.Axs.kongzhidiy
 Name: 控制中心美化
@@ -3116,13 +3112,13 @@ Author: Mao <qiaozhani000@163.com>
 Section: ⑦ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Maintainer: Axs <qiaozhani000@163.com>
 Filename: debs/com.Axs.kuaidou_0.1-1_iphoneos-arm64.deb
 Size: 14196
 MD5sum: 875ed0e235e08562a504a86064ef6ef7
 SHA1: c7b493788ff5cf7a4714ae123e382dd8d1e4f9fd
 SHA256: 15871c559cf09e4433b3367020f04e0427ccb1e32e1b92294ff552da23e276b6
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.kuaidou/index.json
 
 Package: com.Axs.kuropet
 Name: KuroCat
@@ -3206,12 +3202,12 @@ Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 356
 Icon: https://axs66.github.io/pro/icon/lddgifbg.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/lddgifbg/js.json
 Filename: debs/com.Axs.lddgifbg_1.0.0_iphoneos-arm64.deb
 Size: 15968
 MD5sum: 95b99ead60af1a843136076788e97ea3
 SHA1: 8554a97e27c06ac2f021e8b7a58b087953ba8738
 SHA256: a476cba2e274a33ed71025c709d998e88d24897720916565336139911fbd2188
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.lddgifbg/index.json
 
 Package: com.Axs.lddxz
 Version: 1.3.7
@@ -3222,12 +3218,12 @@ Name: 灵动岛旋转
 Author: lddxz
 Description: 一键安装挂载音乐岛录屏岛，需配合真皮多巴胺。</br>⚠️仅限懒人挂载使用，挂载大牛勿下，会替换你原有的挂载目录！</br>一键挂载音乐岛录屏岛，需配合真皮多巴胺（仅限无根真皮2.2及以上版本，其他自行挪到对应路径）。
 Icon: https://axs66.github.io/pro/icon/lddxz.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/lddxz/js.json
 Filename: debs/com.Axs.lddxz_1.3.7_iphoneos-arm64.deb
 Size: 95876
 MD5sum: 68cf1c9bdff6c7d19d171ef720a27347
 SHA1: e6efa88c52461786b7764bcc4d3b71a94765e1d5
 SHA256: 2eb125ec36d69776d2835b77313a02f8c5ec31f9579deedccaa0d5db7919eca0
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.lddxz/index.json
 
 Name: libnotifications
 Package: com.Axs.libnotifications
@@ -3293,17 +3289,16 @@ Description: 给灵动岛的外框内框添加自定义颜色，通知背景颜�
 Maintainer: MrShi
 Author: MrShi
 Section: ⑤ 灵动岛
-Depiction: https://axs66.github.io/pro
 Architecture: iphoneos-arm64
 Version: 1.0.0.2-235
 Installed-Size: 2352
 Icon: https://axs66.github.io/pro/icon/lingdongdao.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/lingdongdao/js.json
 Filename: debs/com.Axs.lingdongdao_1.0.0.2-235_iphoneos-arm64.deb
 Size: 545792
 MD5sum: 2da79937bd37c797896cd2d24f364523
 SHA1: f8fffc0128695f48cef22e43221aea6457972670
 SHA256: 7732f04386b4b26da43c720124cc89cb7bf7908d293c1ae0879439051fd7813c
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.lingdongdao/index.json
 
 Package: com.Axs.liquidass
 Name: Liquidass iOS 26 玻璃特效
@@ -3456,12 +3451,12 @@ Section: ⑫ 其他插件
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/lyric.png
 Maintainer: Mika <qiaozhani000@163.com>
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.lyric_3.0_iphoneos-arm64.deb
 Size: 116056
 MD5sum: 972eaedf6bc2553948163a2be5479172
 SHA1: 3fdf94fc0960ced0df05291e2c00e7c6ba83f76a
 SHA256: eaf7b10beb5770a787d47f1876ecc46b72678429e8d56d9174b33d6fbf7533a5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.lyric/index.json
 
 Package: com.Axs.memorystatus
 Name: Hello Memory Status
@@ -3496,12 +3491,12 @@ Description: Misaka
 Name: MikotoHelper
 Author: Misaka
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/MikotoHelper/js.json
 Filename: debs/com.Axs.mikotohelper_1.3.6-10_iphoneos-arm64.deb
 Size: 20123036
 MD5sum: c26bab8640373ef26b7dbb519d277492
 SHA1: e29ace2dbf42702738148fae497537b73f7149b9
 SHA256: a1316a6829bc89f2d3ec479368c6c2b821f24721215faa0470ccb62787859538
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.mikotohelper/index.json
 
 Package: com.Axs.milkyway
 Name: MilkyWay 分屏插件
@@ -3585,12 +3580,12 @@ Version: 0.1-1+debug
 Installed-Size: 76
 Section: ⑦ 微信增强
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.misaka_0.1-1+debug_iphoneos-arm64.deb
 Size: 5532
 MD5sum: 43c71e34ab3b57a109416ade83e31af2
 SHA1: 57d0790b7303677ebc334c5289254df9728c1a13
 SHA256: 3514f796e1752f60fda24a2edd7f9392f39fd7bd11ffa7617cf4f32803b2b093
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.misaka/index.json
 
 Package: com.Axs.mokeygg
 Name: 微信语音跑马灯
@@ -3631,7 +3626,6 @@ SHA256: e53c17e263e30ee714ed8020bcd138f988eee512ea3b71ecee15c5dcf4373bae
 
 Package: com.Axs.movenotification16
 Maintainer: Axs
-Depiction: Axs
 Name: MoveNotification16
 Depends: mobilesubstrate, preferenceloader
 Description: iOS16上的移动通知。
@@ -3640,12 +3634,12 @@ Section: ③ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.0
 Icon: https://axs66.github.io/pro/icon/movenotification16.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.movenotification16_1.0_iphoneos-arm64.deb
 Size: 17376
 MD5sum: d76384ab3a98356d383f0ecae1415459
 SHA1: 93631a67e81b15cfa62f054522fa8078dff5ead4
 SHA256: 4c05c076e55e84f481a409b6d600ecf3e23fe3ba0ae51854a2c2400fcd2de630
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.movenotification16/index.json
 
 Package: com.Axs.msgfilt.rootless
 Description: 消息屏蔽助手
@@ -3659,12 +3653,12 @@ Name: 消息屏蔽助手
 Author: Mao
 Sponsor: Axs
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/msgfilt/js.json
 Filename: debs/com.Axs.msgfilt.rootless_1.0-7_iphoneos-arm64.deb
 Size: 144848
 MD5sum: 59cdd4a2497e40427aa954fb23100f75
 SHA1: 250b8c44ade9e27d9e383152320ec47804836430
 SHA256: 0aafd468ecba74974cc041905c64cc51c36bd2b78a91597bd5ccf383943e3fa3
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.msgfilt.rootless/index.json
 
 Package: com.Axs.mshfplayer
 Version: 0.0.1
@@ -3893,13 +3887,13 @@ Author: M哥 <qiaozhani000@163.com>
 Section: ③ 系统增强
 Depends: firmware (>= 9.0), mobilesubstrate (>= 0.9.5000), preferenceloader
 Icon: https://axs66.github.io/pro/icon/passby.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Maintainer: Axs <qiaozhani000@163.com>
 Filename: debs/com.Axs.passby_1.9.1_iphoneos-arm64.deb
 Size: 77568
 MD5sum: bcc2999eb9589cc2416c0148baee9dd0
 SHA1: 86f7cee0bd35990165f06298897ee09191e04189
 SHA256: 05072eaa7435a230e1f9fc957ed99bc71b4b11eef2d37b5e45152329c049bf99
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.passby/index.json
 
 Package: com.Axs.photonoautoalbums
 Name: PhotoNoAutoAlbums
@@ -3929,12 +3923,12 @@ Section: ③ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/picsew.png
 Maintainer: axs <qiaozhani000@163.com>
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.picsewvip_1.0.0_iphoneos-arm64.deb
 Size: 25292
 MD5sum: 39a79fa921978c435bc9be1cd26533a6
 SHA1: af6663e6ad19e715a011e734fab5c387d4c83525
 SHA256: fe39049133c9bceb6d815acdb3eac6a5cb48aa1397c9ec2e216a441d5321c112
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.picsewvip/index.json
 
 Package: com.Axs.picturemodule
 Maintainer: Axs
@@ -4175,12 +4169,12 @@ Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 2392
 Icon: https://axs66.github.io/pro/icon/screenshellpro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.qjsy_1.0.0_iphoneos-arm64.deb
 Size: 464196
 MD5sum: 0e00cca83b4cae1ee45e63a5ed4474c0
 SHA1: d5962983d523f761850dc4a99b6c77cca7afbbdc
 SHA256: 773441ea853a85f7828ba783ae90e7ad7dcc64cb19f3e53aa3279bc49e338d51
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.qjsy/index.json
 
 Package: com.Axs.qjsy
 Name: 全局水印Pro
@@ -4193,12 +4187,12 @@ Architecture: iphoneos-arm64
 Version: 4.1.6-end
 Installed-Size: 2496
 Icon: https://axs66.github.io/pro/icon/screenshellpro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.qjsy_4.1.6-end_iphoneos-arm64.deb
 Size: 336972
 MD5sum: 5c2dcf8897397584a70429899235348b
 SHA1: 31a0e16e29867856c33c34b79eb9d60dc93aa870
 SHA256: 997ddca7feea124e2d9571ad45acb392bc5bb7aa5c7b4d5108b8797a240b1200
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.qjsy/index.json
 
 Package: com.Axs.qnsmw
 Name: 扫描全能王vip
@@ -4229,12 +4223,12 @@ Architecture: iphoneos-arm64
 Version: 1.2-2
 Installed-Size: 204
 Icon: https://axs66.github.io/pro/icon/qq.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.qqnotiavatar_1.2-2_iphoneos-arm64.deb
 Size: 25664
 MD5sum: 22c6c67cfdc5adb71d3ece55fe388a7b
 SHA1: f1f0186c526aa21079b5e2ffa4d6fcb33fb5542f
 SHA256: c43ce4cb31b766c2f9b78ac507a6882e9aef692a8d10dd339718eb8b6a383e2a
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.qqnotiavatar/index.json
 
 Package: com.Axs.qsyy
 Name: 汽水音乐
@@ -4287,12 +4281,12 @@ Architecture: iphoneos-arm64
 Version: 2.6
 Installed-Size: 3636
 Icon: https://axs66.github.io/pro/icon/reachplayer.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/reachplayer/js.json
 Filename: debs/com.Axs.reachplayer_2.6_iphoneos-arm64.deb
 Size: 1141636
 MD5sum: 2f5494ec20ff823092aa09c2cf63d2b4
 SHA1: e633f57bb426e46690d6ff8c557a5b623324c2c5
 SHA256: f9c510a122c2bf8efd0af2e421457808c2ea3911e3c1aadfe01e1e6bc85733b5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.reachplayer/index.json
 
 Package: com.Axs.recordanywhere
 Architecture: iphoneos-arm64
@@ -4339,13 +4333,13 @@ Section: ③ 系统增强
 Depends: mobilesubstrate, firmware (>= 13.0), firmware (<< 18.0)
 Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
 Icon: https://axs66.github.io/pro/icon/camera.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Maintainer: Axs <qiaozhani000@163.com>
 Filename: debs/com.Axs.recordpause_2.0.5_iphoneos-arm64.deb
 Size: 10236
 MD5sum: d8e08213e9919d42d17b843ab22bfebf
 SHA1: 3a2486f0667d57519f0ef61007d49cbe67e5d24c
 SHA256: b87155d626c31d4bf60fdba1837223a7f42acc2c96646fc9dc76b6e46b3e7e22
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.recordpause/index.json
 
 Package: com.Axs.redbookpure
 Name: RedBookpure
@@ -4403,7 +4397,6 @@ SHA256: 37918de742195a42a714fb53308eba2d0522524e5ce0cf3a3e9281a16c93f72f
 
 Package: com.Axs.satella
 Maintainer: Axs
-Depiction: 破解应用内购，不是100%能行。
 Name: Satella
 Description: Modern in-app purchase cracker
 Author: Paisseon
@@ -4413,12 +4406,12 @@ Architecture: iphoneos-arm64
 Version: 1.9.0
 Installed-Size: 456
 Icon: https://paisseon.github.io/icons/Satella.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.satella_1.9.0_iphoneos-arm64.deb
 Size: 69640
 MD5sum: b18cd88f32b50423151ea257d4fe949b
 SHA1: 6bc5b05d98e0c67515f7d96fe8b54c90e3671d6c
 SHA256: 72701049fce5a754ad67de78078d143bdacd8ee9fe63814d6d2da0639fa61a90
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.satella/index.json
 
 Package: com.Axs.screencore
 Name: ScreenCore
@@ -4463,17 +4456,16 @@ Author: SOPPPra
 Section: ⑫ 其他插件
 Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
 Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, xyz.cypwn.settingswidgets, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, zb.preferenceloader
-Depiction: Axs
 Architecture: iphoneos-arm64
 Version: 3.0.1
 Installed-Size: 888
 Icon: https://axs66.github.io/pro/icon/SettingsRevamp.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/settingsrevamp/js.json
 Filename: debs/com.Axs.settingsrevamp_3.0.1_iphoneos-arm64.deb
 Size: 206448
 MD5sum: 840b26e28781f67edf0985e6dfc6ab28
 SHA1: f65fc15d9ac602e9e43389ef753ac78f97426cf4
 SHA256: 45f00e4f0d709f1e5c4678deaa2e7f5bca82c977f3a9f3aa3b64296bac8bc7b4
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.settingsrevamp/index.json
 
 Package: com.Axs.settingswidgetss
 Name: SettingsWidgets设置小部件
@@ -4486,13 +4478,13 @@ Architecture: iphoneos-arm64
 Version: 1.2.3
 Installed-Size: 512
 icon: https://axs66.github.io/pro/icon/settingswidgetss.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Conflicts: com.shepgoba.settingswidgets
 Filename: debs/com.Axs.settingswidgetss_1.2.3_iphoneos-arm64.deb
 Size: 73268
 MD5sum: c229dfc6b7bd222fb31610a0b25a81e9
 SHA1: 79b9a22169a7950fbc5cf6001fab4cce6e689319
 SHA256: 57308994f6b294222aaebd5db260b7991736682bbe580fcea713b04c8588cae9
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.settingswidgetss/index.json
 
 Package: com.Axs.shortlook
 Architecture: iphoneos-arm64
@@ -4522,12 +4514,12 @@ Architecture: iphoneos-arm64
 Version: 1.2.1
 Installed-Size: 492
 Icon: https://axs66.github.io/pro/icon/ShowMyTouches.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.showmytouches_1.2.1_iphoneos-arm64.deb
 Size: 82672
 MD5sum: 04f5f9e7552c3b76371cb1510237f765
 SHA1: 26ec94f25b8d44cfd127f0ee2c6d3e15ba4126ed
 SHA256: f48e673e8d20fe4825187e66f315996e6dd3f09b5a6eca217a207f889d82f893
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.showmytouches/index.json
 
 Package: com.Axs.sileotranslate
 Name: Sileo 翻译
@@ -4598,12 +4590,12 @@ Architecture: iphoneos-arm64
 Version: 1.2-8
 Installed-Size: 900
 Icon: https://axs66.github.io/pro/icon/SmallBanners.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.smallbanners_1.2-8_iphoneos-arm64.deb
 Size: 201844
 MD5sum: f41697c1a727a7152d63ea3c2ea04a2b
 SHA1: 54f7019478e1b4cab09e6860475bfe2aedc6a8dd
 SHA256: 2634d1b325a18e91a0db89daba17c6c2e6b0103e1f1059cd9efff7ddc08de9a9
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.smallbanners/index.json
 
 Package: com.Axs.smallboards
 Name: SmallBoard 键盘下沉
@@ -4711,12 +4703,12 @@ Architecture: iphoneos-arm64
 Version: 1.14
 Installed-Size: 596
 Icon: https://axs66.github.io/pro/icon/eliofeghali.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.souvenir_1.14_iphoneos-arm64.deb
 Size: 95924
 MD5sum: 3f3d3e62d77bd287e6d11c1116d77de6
 SHA1: f319f66b12cb74131cc9a994a49136ad53c1cf74
 SHA256: e496a8b71ea7ae80af26d34933cfb23f7651464fb45e3c84200979ed5ad7fa4e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.souvenir/index.json
 
 Package: com.Axs.spectrums
 Name: spectrums
@@ -4748,12 +4740,12 @@ Name: Svp分屏独立版 依赖
 Author: sunshinesong
 TS: sp-sss
 Icon: https://axs66.github.io/pro/icon/svp.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.split-view-pro-helper_999.1_iphoneos-arm64.deb
 Size: 1456
 MD5sum: ec5a43e0d6a74c68a238a5121d00cc2f
 SHA1: 03ba96abfff77636ea93a6411d6ad9e463c4b560
 SHA256: de7011162f17e7aa20b81ede6878870c36ae814202824ba5c19155cbd2bac086
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.split-view-pro-helper/index.json
 
 Author: A
 TS: sp-sss
@@ -4767,12 +4759,12 @@ Section: ⑥ 分屏多任务
 Installed-Size: 5624
 Package: com.Axs.split-view-pro
 Icon: https://axs66.github.io/pro/icon/svp.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
 Filename: debs/com.Axs.split-view-pro_1.4.1_iphoneos-arm64.deb
 Size: 1528096
 MD5sum: 3d6918fd8738675febd8a966c21d790e
 SHA1: 635598a2f551c9f1dd92e0f57b66493bd9340f7f
 SHA256: e830c9ba79f0fdc9e8f8d4c2c5c71806d578c2c2da87b85233651847c5c393ab
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.split-view-pro/index.json
 
 Package: com.Axs.springanimations
 Architecture: iphoneos-arm64
@@ -4930,12 +4922,12 @@ Name: StoreSwitcher2 苹果商店账号切换
 Architecture: iphoneos-arm64
 Section: ⑫ 其他插件
 Icon: https://axs66.github.io/pro/icon/appstore.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.storeswitcher2_1.0.4_iphoneos-arm64.deb
 Size: 14388
 MD5sum: 6d05783460dd75f18ead00fce02cb644
 SHA1: e17eaf4013df53b893c129ed54d1a954b71c8d4b
 SHA256: efda7180d60aabde8353b544f3714f33183cdfdb124e96ea8d71fc8ff94c9170
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.storeswitcher2/index.json
 
 Package: com.Axs.strongerfi12
 Maintainer: Axs
@@ -4986,12 +4978,12 @@ Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
 Name: SwipeExtenderX
 Description: 通过传奇的 SwipeExpander 调整的完全重制，重塑您的键盘，专为现代 iOS 设计！
 Icon: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/icon.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/js.json
 Filename: debs/com.Axs.swipeextender_1.6.1~2_iphoneos-arm64.deb
 Size: 85400
 MD5sum: 937a68f5c0f6acfd928f2ce0bfb683c8
 SHA1: 82c784b0cf83a792f0be83bb5fd96be3c04e16c4
 SHA256: f304697a61ef53acf92977759ba5bc957821273613915ad1e30e6a442b78e886
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.swipeextender/index.json
 
 Package: com.Axs.swipeextenderx
 Name: SwipeExtenderX汉化
@@ -5004,12 +4996,12 @@ Architecture: iphoneos-arm64
 Version: 0.0.2
 Installed-Size: 168
 Icon: https://axs66.github.io/pro/icon/swipeextender.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/js.json
 Filename: debs/com.Axs.swipeextenderx_0.0.2_iphoneos-arm64.deb
 Size: 10356
 MD5sum: 2750fba7091cf55149b90c2f2c45edab
 SHA1: 6c7ec93daab5b7f1c5ebb5de8378e4f5d9b50d3e
 SHA256: 903324fb83387b6e1b5ff65dbf568572843b0d2d46322a97c6e2598d6b7e7e32
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.swipeextenderx/index.json
 
 Package: com.Axs.switchart
 Name: 骚强动态开关
@@ -5092,13 +5084,13 @@ Author: P2KDev <qiaozhani000@163.com>
 Section: ③ 系统增强
 Depends: mobilesubstrate,firmware (>= 13.0)
 Icon: https://axs66.github.io/pro/icon/tapticboard.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Maintainer: Axs <qiaozhani000@163.com>
 Filename: debs/com.Axs.tapticboard_1.2_iphoneos-arm64.deb
 Size: 23528
 MD5sum: c5efb0ba09165c3c4c2a4a0cb02b1704
 SHA1: e7181a0f7fab72c64842357beb84ad95b1f7dcce
 SHA256: 5394220cbd163facc0285bad66e855cb909398c2cdc7f1e615d48b9f59577ac7
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.tapticboard/index.json
 
 Package: com.Axs.textyle3
 Maintainer: Axs
@@ -5216,7 +5208,6 @@ SHA256: 4ffbaeff9879f14367144f91db5545f3f95299e0c7079b09d660037a6b747a02
 
 Package: com.Axs.touchvis
 Maintainer: Axs
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/touchvis/js.json
 Icon: https://axs66.github.io/pro/icon/TVZ.png
 Name: Touch-Viz触摸轨迹
 Description: Displays your touch interactions! 显示触摸屏幕的轨迹；很酷炫，很丝滑的一个插件，并附带拖尾效果。主要作用:做教程时候让别人知道你点的哪里。
@@ -5230,6 +5221,7 @@ Size: 708640
 MD5sum: 3f9da7789cfc6c543d7ac5593fb87b0e
 SHA1: d05940b05cbba364efd5a2e54877550b8ab7e6a6
 SHA256: e144835f3588f6e758d377b4bc2892f7e7b50c5223473f63af0c8504863d2b74
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.touchvis/index.json
 
 Package: com.Axs.touxiang
 Name: 微信头像圆角
@@ -5274,17 +5266,16 @@ Description: Control flashlight LEDs with eases.
 Maintainer: PoomSmart
 Author: PoomSmart
 Section: ③ 系统增强
-Depiction: Axs
 Architecture: iphoneos-arm64
 Version: 1.8.1
 Installed-Size: 224
 Icon: https://axs66.github.io/pro/icon/trollleds.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.trollleds_1.8.1_iphoneos-arm64.deb
 Size: 68096
 MD5sum: e4980a296715304f0dd20458c97ceb40
 SHA1: fb4ce4d90874d1c6ffc6e77d029c65501b8d95f6
 SHA256: a72d40e3637931cd7f31fe84b3ff19259c33f4bff9f7464d8141e34d8c34cab5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.trollleds/index.json
 
 Package: com.Axs.trollopenextension
 Name: TrollOpen扩展
@@ -5336,12 +5327,12 @@ Architecture: iphoneos-arm64
 Version: 2.0
 Installed-Size: 5320
 Icon: https://axs66.github.io/pro/icon/trollvnc.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/trollvnc/js.json
 Filename: debs/com.Axs.trollvnc_2.0_iphoneos-arm64.deb
 Size: 1451216
 MD5sum: 725ef9e150d4832450a8208e1d52b327
 SHA1: 11abc133a7d451b5a1effda0718e97eb7b239126
 SHA256: 6a0bc57cb6007deb417ccd8f1665d28753d8426d09c570c681252521b6773516
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.trollvnc/index.json
 
 Package: com.Axs.turdusmerula
 Name: turdus merula 系统降级
@@ -5391,12 +5382,12 @@ Tag: role::hacker
 Version: 0.0.1-9
 Installed-Size: 132
 Icon: https://axs66.github.io/pro/icon/TweakIcon.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.uncar_0.0.1-9_iphoneos-arm64.deb
 Size: 7352
 MD5sum: 495498290aac8a086901c3a81a24647f
 SHA1: 6bbf19d2dc5a06ac3f8c898f006f7e55c43350bd
 SHA256: fe723d4ff8c7619dc1995d648ce934980bf623adf2a93c7497aaa2a24c184a0a
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.uncar/index.json
 
 Package: com.Axs.videos
 Architecture: iphoneos-arm64
@@ -5515,12 +5506,12 @@ Architecture: iphoneos-arm64
 Version: 2.0
 Installed-Size: 168
 Icon: https://axs66.github.io/pro/icon/watched.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.watched_2.0_iphoneos-arm64.deb
 Size: 5788
 MD5sum: 343a73c279b8d4441e0b649bdb25869c
 SHA1: 96f35bc2cd7f50fa6b8eb0ebda57f521b8c5794d
 SHA256: 590b6b6e14a764cf28d160f7abb3b55e961dd155532d055d974005189dc83499
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.watched/index.json
 
 Package: com.Axs.watchpairingcompat
 Name: Watch 配对
@@ -5608,12 +5599,12 @@ Architecture: iphoneos-arm64
 Version: 1.5
 Installed-Size: 160
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/wctextcolor/js.json
 Filename: debs/com.Axs.wctextcolor_1.5_iphoneos-arm64.deb
 Size: 21932
 MD5sum: da0b26899b906aa7a5bbf8d2bccb2bcf
 SHA1: 709e7677cd2acf5129114ff110efa27a8f059e27
 SHA256: 8352336f3c2039fe4c4700028f737350413cbf3ffa818f079b3c013122ccdf48
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wctextcolor/index.json
 
 Package: com.Axs.wcvoice
 Name: WCVoice
@@ -5662,12 +5653,12 @@ Architecture: iphoneos-arm64
 Version: 0.0.5
 Installed-Size: 232
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/wechat-push-msg-page/js.json
 Filename: debs/com.Axs.wechat-push-msg-page_0.0.5_iphoneos-arm64.deb
 Size: 23328
 MD5sum: 6cef512289d69f4b833de4d12876013a
 SHA1: 584f647fc55a1c56632f919326f14a432287a93c
 SHA256: 88103e754f3c29ec68e703a15848c9b212d5a63e6bbf1a4e5449fa671c2d9098
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wechat-push-msg-page/index.json
 
 Package: com.Axs.wechat
 Name: WeChat
@@ -5697,7 +5688,6 @@ Maintainer: Axs
 Author: Axs
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/wechat.png
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/wechatinputbox/js.json
 Architecture: iphoneos-arm64
 Version: 1.0+debug
 Installed-Size: 396
@@ -5706,6 +5696,7 @@ Size: 47728
 MD5sum: 3098c7f052e2356dbee5fc2357905f84
 SHA1: f1a845512829bad7704f3a05c6d549d414297328
 SHA256: 17b7a30f2662234ba51f7644fab2e3465fdedb4484374181006b2ea828127856
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wechatinputbox/index.json
 
 Package: com.Axs.wechatnotiavatar
 Name: 微信通知头像
@@ -5735,12 +5726,12 @@ Author: A
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
 Section: ⑦ 微信增强
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/wechatsong/js.json
 Filename: debs/com.Axs.wechatsong_2.5.6_iphoneos-arm64.deb
 Size: 71424
 MD5sum: 72216a2654cf06089586f5c6e0e09fb8
 SHA1: 779cd0de0ee8536cd3591bf6a8ca9929a3d50f28
 SHA256: d5de015dc6d9c25d4a1429c90307c7376333d26a31cd2c68bd051475de7ba75b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wechatsong/index.json
 
 Package: com.Axs.wechatxkeyboard
 Name: 微信键盘自定义
@@ -5753,12 +5744,12 @@ Architecture: iphoneos-arm64
 Version: 1.6
 Installed-Size: 348
 Icon: https://axs66.github.io/pro/icon/wechatxkeyboard.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.wechatxkeyboard_1.6_iphoneos-arm64.deb
 Size: 60892
 MD5sum: 0a897b4d0192fbd8dc962b3d3e1c84dd
 SHA1: c560f84b7fd7004f5d0632969cd651a8a83daebd
 SHA256: bffa49191be2079f9c0762062de4b45aca66c251e114d49792f80fdc2529090c
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wechatxkeyboard/index.json
 
 Package: com.Axs.weifeng
 Version: 1.0
@@ -5850,12 +5841,12 @@ Architecture: iphoneos-arm64
 Version: 1.1
 Installed-Size: 404
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.wtvrbglauncher_1.1_iphoneos-arm64.deb
 Size: 23156
 MD5sum: 4dbb3c2c0d96c7f3da6158f2d2f3f3d1
 SHA1: 4354a6043e9b74a7c70693fd1bfe0956e0e21ccd
 SHA256: 1f11e53d92eb96d28f9b4b46ac3d8b15545c577383e0b5d88aacc4cd6b43e075
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wtvrbglauncher/index.json
 
 Package: com.Axs.wxcallmute
 Name: 微信通话助手
@@ -5904,12 +5895,12 @@ Name: 微信URL扩展-Rootless
 Author: Mao
 Sponsor: Axs
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Axs.wxurlexpand_0.2-0_iphoneos-arm64.deb
 Size: 34032
 MD5sum: 70637ee69f63ff8829341979e9c6a88d
 SHA1: dfbaccd7c6bc8136280ea6585472f40fc11817b5
 SHA256: 791714d98f3c7dd3c5f03baaf3a423f70ad37ab078dce8a29b329f3771fe9925
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wxurlexpand/index.json
 
 Package: com.Axs.wzry
 Name: wzry
@@ -6043,12 +6034,12 @@ Author: Axs
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
 Section: ⑩ Axs 精选
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/yuanjiao/js.json
 Filename: debs/com.Axs.yuanjiao_1.8.6-END_iphoneos-arm64.deb
 Size: 643040
 MD5sum: 835e6688fa01e49e1bfe01b64e9c93f1
 SHA1: caf67db59c96ef1c9caa898e03d72957d6a96116
 SHA256: 7d2a97c2597f800322e572a47c991a6f38b1e34dd5591dd0c0ca451888d5b50a
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.yuanjiao/index.json
 
 Package: com.Axs.zaire
 Maintainer: Axs
@@ -6165,13 +6156,13 @@ Author: Brend0n <qiaozhani000@163.com>
 Section: ③ 系统增强
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/settings.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Maintainer: Brend0n <qiaozhani000@163.com>
 Filename: debs/com.Axs.zxbsp_0.0.3_iphoneos-arm64.deb
 Size: 3396
 MD5sum: 616827e8e81aa013fb2b09abfd6c207a
 SHA1: 65845af7037873b842eb6c6f85adacab8f3ab2c6
 SHA256: 5032c04f66ab0969af8993f55ad00a91f306e8111c734d86db0799982aa972cb
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.zxbsp/index.json
 
 Package: com.CBZ.82crack
 Maintainer: CBZ
@@ -6200,12 +6191,12 @@ Architecture: iphoneos-arm64
 Version: 1.1
 Installed-Size: 372
 Icon: https://axs66.github.io/pro/icon/kbstyle.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Doki.kbstyle_1.1_iphoneos-arm64.deb
 Size: 33116
 MD5sum: a86ac8171b56ebfb011eb5b9334663c9
 SHA1: 1f00d9c721c78a1079b53ccad36cbe11237ef1bf
 SHA256: 665136d25b5fcd8311dae5a8de43f15dd53052aff78451d79ee5fd7e26cd5ef1
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Doki.kbstyle/index.json
 
 Package: com.Doki.wxkeyboarduihook
 Name: 微信输入法自定义
@@ -6218,12 +6209,12 @@ Architecture: iphoneos-arm64
 Version: 1.8
 Installed-Size: 416
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.Doki.wxkeyboarduihook_1.8_iphoneos-arm64.deb
 Size: 81216
 MD5sum: 0fd8ef44b3840bb88870dd662c89346e
 SHA1: 2191e14b8090537940d7d9b76e36e8e2bba46144
 SHA256: efcd8451c853515e3e341c8ab11dca4b24dca04b988e9e06552564b693931610
+SileoDepiction: https://g-using.github.io/repo/depictions/com.Doki.wxkeyboarduihook/index.json
 
 Package: com.g-using.volumeglass
 Name: 控制中心音量与亮度圆角
@@ -6260,12 +6251,12 @@ Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控
 Name: 黄白助手
 Author: HuangBai <QQ:1343309363@qq.com>
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/HBWechat/js.json
 Filename: debs/com.HBWechatHelper.ailun_2.1.7_iphoneos-arm64.deb
 Size: 5876520
 MD5sum: 3f51b24c34d4f8cad5b15fa6ea857983
 SHA1: 5b28bba56c89420901aa0b6f542616227118ebb3
 SHA256: e1b04bef6826f5fa5a85503a787949a46a9264dbacc8b43ce4204beb934712b9
+SileoDepiction: https://g-using.github.io/repo/depictions/com.HBWechatHelper.ailun/index.json
 
 Package: com.anthopak.quickprefs-rootless
 Maintainer: Axs
@@ -6295,13 +6286,13 @@ Author: appku
 Section: ⑦ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Version: 1.6-3
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/appku/js.json
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.appku.wechat_1.6-3_iphoneos-arm64.deb
 Size: 1672740
 MD5sum: 0b25fd7ecf9fd73886638d83ae300c45
 SHA1: f9f8e4633e853c5b88587dc8d8dc4d70fe5f62ce
 SHA256: b2cce48b7e8983b669307d5beafbb91c156fac0e6c413d633fd4ae5c82d11a16
+SileoDepiction: https://g-using.github.io/repo/depictions/com.appku.wechat/index.json
 
 Package: com.axs.ahsfilter
 Name: AhsFilter
@@ -6351,7 +6342,6 @@ Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Author: Axs
 Maintainer: Axs
 Icon: https://axs66.github.io/pro/icon/appdata.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/appdata/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-107
 Installed-Size: 1088
@@ -6360,6 +6350,7 @@ Size: 175290
 MD5sum: c28eb2de5b6f2044fd3002586b9e7114
 SHA1: 91a7f362728ded45411df79ed315d7bb832c086e
 SHA256: 921c5f87e10db9d6cc9c9c105df0cdbbfa038ca7e73ec5ee8a9daa12ca9f0ee5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.appdata/index.json
 
 Package: com.axs.appdowngrade
 Name: Appdowngrade
@@ -6448,7 +6439,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi
 Icon: https://axs66.github.io/pro/icon/axon.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/axon/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-61
 Installed-Size: 588
@@ -6457,6 +6447,7 @@ Size: 70404
 MD5sum: 4bde7ef5432145a6b82db33fbb3a01a7
 SHA1: f1e51b577e04c7ecc6a3db8051ff9cb4e9428e21
 SHA256: 2c3c40a6ecd5cccbf6490aec85933fdd26410758e84707fb6cb8aedb471824e2
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.axon/index.json
 
 Package: com.axs.axsfont
 Name: AxsFont
@@ -6466,7 +6457,6 @@ Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
 Section: ⑩ Axs 精选
 Icon: https://axs66.github.io/pro/icon/a-font.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/axsfont/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-30
 Installed-Size: 436
@@ -6475,6 +6465,7 @@ Size: 32990
 MD5sum: 5ca87ee6b6e549921d79c113c23dc408
 SHA1: 3cb2c5610a14d9fe58d79013c6be351a55761fcd
 SHA256: f900dfdc9d81720f1adea22c702c1b9abf9d984e4a796f18b39ff0b44ebe72d5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.axsfont/index.json
 
 Package: com.axs.axswidget
 Name: AxsWidget
@@ -6508,7 +6499,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
 Icon: https://axs66.github.io/pro/icon/bigtime.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 Architecture: iphoneos-arm
 Version: 5.2.0-81
 Installed-Size: 1032
@@ -6517,6 +6507,7 @@ Size: 145016
 MD5sum: 468272e7c218a941eb44c520a4c373f5
 SHA1: 48e5d662fbcd9b09cb365b69d98a799b21d9a9dc
 SHA256: 74e2d16047a341d9ab560c99bde5dec43c6e6c8f526ef6efca1ac5572c596531
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.bigtime/index.json
 
 Package: com.axs.bigtime
 Name: BigTime
@@ -6532,7 +6523,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
 Icon: https://axs66.github.io/pro/icon/bigtime.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-81
 Installed-Size: 1032
@@ -6541,6 +6531,7 @@ Size: 145266
 MD5sum: 2e801d6673ae817e40a7df129d4bcb91
 SHA1: 77bb66b460ab2e41ff52a43f1aa9f9afaa967fba
 SHA256: bebe2e20ec4312ec3aa43fcb9cc4e1a50c376bc5aaab15bf8db3b41e40b7d688
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.bigtime/index.json
 
 Package: com.axs.bigtime
 Name: BigTime
@@ -6556,7 +6547,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
 Icon: https://axs66.github.io/pro/icon/bigtime.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 Architecture: iphoneos-arm64e
 Version: 5.2.0-81
 Installed-Size: 1032
@@ -6565,6 +6555,7 @@ Size: 144500
 MD5sum: bcccf90e5b5852551b21807f1c75089a
 SHA1: 4ac80d151025d2a451c23461369b2aa636d46b00
 SHA256: 9fdc2194804ab4c7de25e6387e92ac993405eb38c45cdf017da041b8d61dee86
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.bigtime/index.json
 
 Package: com.axs.classicfolders
 Name: ClassicFolders
@@ -6577,7 +6568,6 @@ Author: Axs
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader, firmware(>=15.0)
 Icon: https://axs66.github.io/pro/icon/ClassicFolders3.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/classicfolders/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-31
 Installed-Size: 608
@@ -6586,6 +6576,7 @@ Size: 77566
 MD5sum: db4c09f15c308e5f1181dba384aac2b4
 SHA1: 2cf2b66ecee65604eb3e27c81bd9157c16032bf9
 SHA256: 1d22be4b38b40ed59b56593e8d481d1149fc8e33730c85dba3172988f80d3e82
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.classicfolders/index.json
 
 Package: com.axs.clean
 Name: AxsClean
@@ -6595,7 +6586,6 @@ Author: Axs & kanuo
 Section: ⑩ Axs 精选
 Depends: firmware (>= 15.0)
 Icon: https://axs66.github.io/pro/icon/clean.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-14
 Installed-Size: 356
@@ -6604,6 +6594,7 @@ Size: 54426
 MD5sum: db72cafd4d9907082b37e7ff7ab70571
 SHA1: 2430887dce89ca6754566215449081a1e136f36b
 SHA256: 9a5ca48a9a9a6e3423ab54aef9ffe83a44201007aa7fc5c25e0b3663336417d8
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.clean/index.json
 
 Package: com.axs.clipboard
 Name: Clipboard
@@ -6640,7 +6631,6 @@ Author: A
 Section: ⑫ 其他插件
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/contactsfs.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/contactsfs/js.json
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 236
@@ -6649,6 +6639,7 @@ Size: 32588
 MD5sum: a40434207c0ee2da59b352abbfb11890
 SHA1: 4d86ff3a1304f1d5122d12741e6edd87dc609487
 SHA256: dd57846480d21fe3082a351171aa5a49f5e0d71a891409c2ee2dff7c66d1f294
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.contactsfs/index.json
 
 Package: com.axs.cpufree
 Name: CPU Free
@@ -6678,7 +6669,6 @@ Author: Axs<qiaozhani000@163.com>
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
 Icon: https://axs66.github.io/pro/icon/cpufree.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-72
 Installed-Size: 1492
@@ -6687,6 +6677,7 @@ Size: 117642
 MD5sum: aefd8477d9f2d2430e11e09f3316c5d6
 SHA1: 24b4f9eb3f054fc040ea65605a79c61a11252523
 SHA256: 4375c912e981c2c0aea2fbab01980503b69737c96dde209b5d1237d37d94f637
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.cpufree/index.json
 
 Package: com.axs.debpush
 Name: DebPush
@@ -6738,7 +6729,6 @@ Author: Axs <qiaozhani000@163.com>
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/duostatus.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-119
 Installed-Size: 552
@@ -6747,6 +6737,7 @@ Size: 67248
 MD5sum: 8fcf2dbd8eb670937fa25853132c28ba
 SHA1: e743a1e41a2fe28c9c7b0a3dcd3ec1ca73fd6588
 SHA256: 97977ac6a3d2396f0a35997bcc8862c93abda3795efe8f0de36b610f72aa28d1
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.duostatus/index.json
 
 Package: com.axs.flex
 Name: AxsFlex
@@ -6877,7 +6868,6 @@ Author: Axs <qiaozhani000@163.com>
 Section: ⑩ Axs 精选
 Depends: preferenceloader
 Icon: https://axs66.github.io/pro/icon/ips.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-31
 Installed-Size: 512
@@ -6886,6 +6876,7 @@ Size: 87630
 MD5sum: fba662bc47c8159b3fbe82076e7f3d73
 SHA1: 2f77e56fb8f4804ef64d9efd141ff0e71e49977d
 SHA256: 0d899012456e9acc3542ec4385a9e0a956e1beaea7153f74aafe080be57542a3
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.ipslog/index.json
 
 Package: com.axs.ipslog
 Name: IPSLog
@@ -6898,7 +6889,6 @@ Author: Axs <qiaozhani000@163.com>
 Section: ⑩ Axs 精选
 Depends: preferenceloader
 Icon: https://axs66.github.io/pro/icon/ips.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 Architecture: iphoneos-arm64e
 Version: 5.2.0-31
 Installed-Size: 512
@@ -6907,6 +6897,7 @@ Size: 87864
 MD5sum: 127031f60618f90c275312aad0899841
 SHA1: 80a1684c6c34a57438d39a03a62b3b1558be6836
 SHA256: 3ce1c25f9a5dcb8eb3e3b2d5ede15a5af641638f8871b053018c7d504000aa18
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.ipslog/index.json
 
 Package: com.axs.keyboardcat
 Name: KeyboardCat
@@ -6920,7 +6911,6 @@ Author: Axs
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/keyboardcat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-19
 Installed-Size: 588
@@ -6929,6 +6919,7 @@ Size: 76360
 MD5sum: 4dd3059ed1006068a305b42185d68d96
 SHA1: d74a7ab98ee05dc3fd1483e557fe4691c18406d6
 SHA256: 31877bdf788ed1acb79dbb7e2f8a69ac08af57909ad04d07bdffc4504771623c
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.keyboardcat/index.json
 
 Package: com.axs.keyboardtools
 Name: KeyboardTools
@@ -6944,7 +6935,6 @@ Section: ⑩ Axs 精选
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.axs.colorfulkeyboard
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-191
 Installed-Size: 980
@@ -6953,6 +6943,7 @@ Size: 170666
 MD5sum: f6c70239ea5d2211521e2614514150fd
 SHA1: 96a05ab09f81798a7a6bc43e839615e818b86d51
 SHA256: 8bd22603e86ba3fe1e44b078b9954738f0236055fc254c5f9dbb5fdf003978d1
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.keyboardtools/index.json
 
 Package: com.axs.lockplayer
 Name: LockPlayer
@@ -7074,7 +7065,6 @@ Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/wechat.png
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/newfeature/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-661
 Installed-Size: 932
@@ -7083,6 +7073,7 @@ Size: 256204
 MD5sum: 88ebca795db33f811d74b63b54c4bf18
 SHA1: 24ea79b4b915671f50867ed3ea1c9fd2cf19020b
 SHA256: 2392cc25ec5a803747b4b84c6fd8080d23bc1bab3261fe0544f63bee8f2da994
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.newfeature.core/index.json
 
 Package: com.axs.notificationglass
 Name: NotificationGlass
@@ -7133,7 +7124,6 @@ Author: Axs
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/ram.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/ram/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-12
 Installed-Size: 468
@@ -7142,6 +7132,7 @@ Size: 49736
 MD5sum: b25716dc163b86a91d8e59cb586eee8b
 SHA1: b92795f266f89c6f41cc11e3e2ff785d7e5eae1e
 SHA256: 846b822757170f4c43085d9f31c38071ebd6e8ec245daee0f8f3f5b52fc27d0b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.ram/index.json
 
 Package: com.axs.rma
 Name: ReachMyAbility
@@ -7195,7 +7186,6 @@ Author: Axs
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Icon: https://axs66.github.io/pro/icon/screenshellpro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/screenshellpro/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-61
 Installed-Size: 540
@@ -7204,6 +7194,7 @@ Size: 67960
 MD5sum: 7645b774e177e88f6faaf0b2db544833
 SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
 SHA256: 3d25f72857143c1ad3e48e9b43ff7bbba23cb6b9ea1ad46e90b1c7a1bf03b488
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.screenshellpro/index.json
 
 Package: com.axs.snapper3tag
 Name: Snapper3 Expand
@@ -7253,7 +7244,6 @@ Author: Axs <qiaozhini000@163.com>
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/snapper.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-326
 Installed-Size: 1052
@@ -7262,6 +7252,7 @@ Size: 172572
 MD5sum: 79eb302b9503521f0b5da493eebf1667
 SHA1: a5b030b57619be9981abab1c3dcc1d0acecb29e0
 SHA256: 578d2514010e2313d9bf325aa931d0586ff48593e2d2d2412a5530e750f0582d
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.snapper3tag/index.json
 
 Package: com.axs.snapper4
 Name: Snapper 4
@@ -7289,7 +7280,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
 Icon: https://axs66.github.io/pro/icon/snapper.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-67
 Installed-Size: 1712
@@ -7298,6 +7288,7 @@ Size: 409876
 MD5sum: 5e721e0549559fa1292534cf2ab2489d
 SHA1: a7cc651ada402710e27392eb765c660e0851ccbb
 SHA256: ebaba5aedec3505ef413d4435b5f69a4469268eabed6e3843ceca9de97e9c61a
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.snapper4/index.json
 
 Package: com.axs.sst
 Name: AxsSST
@@ -7313,7 +7304,6 @@ Author: Axs
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/sst.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/sst/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-22
 Installed-Size: 468
@@ -7322,6 +7312,7 @@ Size: 50054
 MD5sum: 6fc1838edcbd027d0ce4a36837b00499
 SHA1: 5aa686a34d7e4e95f87e053c75ddc35bcdd1f84c
 SHA256: 9cb8e4c8c3c45bdb04fea0dd326584b08c3a0417cb9d4c4c517af144446718b4
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.sst/index.json
 
 Package: com.axs.switchicon
 Name: Switch Icon
@@ -7390,7 +7381,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-88
 Installed-Size: 728
@@ -7399,6 +7389,7 @@ Size: 68756
 MD5sum: 62d412e63ad0014bfabbee2a527749a2
 SHA1: e449a8a9e6ceb985b80c180dda0e0ad81d05eae5
 SHA256: 682c0de9641abc4e856d2ab886b4f73bd63adff47679619e212f3261faeeb65b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.tweakshub/index.json
 
 Package: com.axs.tweakshub
 Name: TweaksHub
@@ -7417,7 +7408,6 @@ Section: ⑩ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 Architecture: iphoneos-arm64e
 Version: 5.2.0-88
 Installed-Size: 728
@@ -7426,6 +7416,7 @@ Size: 68682
 MD5sum: 451e3da291a234cb3cb96a3f693c2294
 SHA1: 6d5245640913b441f56b631ebed43ae5e9e94f36
 SHA256: 4d4a84f4ce6480f768d3106aacdac1ae43235ecf51089e9b81a4bff894814cc2
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.tweakshub/index.json
 
 Package: com.axs.voidy
 Name: Voidy 清理工具
@@ -7459,12 +7450,12 @@ Author: Mao
 Maintainer: Axs
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.axs.wcplugins.rootless_0.1-7_iphoneos-arm64.deb
 Size: 15168
 MD5sum: 8961b0a7005701bf0e7b93a619bf37cc
 SHA1: 8574beabc58d6d71f4e0c7989f5a3a57b3fe1908
 SHA256: 51f6a2cb9f66d3fd32cf76758053f8dd103f65bf4ded49b6dd9c34643484bd6b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.wcplugins.rootless/index.json
 
 Package: com.axs.wechatenhancer
 Name: WeChatEnhancer
@@ -7542,7 +7533,6 @@ Author: Axs <qiaozhani000@163.com>
 Section: ⑩ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/zzfilter.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/zzfilter/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-8
 Installed-Size: 372
@@ -7551,6 +7541,7 @@ Size: 63778
 MD5sum: 392a4d7a772fd251206f2fabd853c3f5
 SHA1: 978f82fd672bb85c3e151567387cab4866f4db70
 SHA256: 2a646a8a325d06950b936af43eff2a7df1450afc86843675fd51a091aebdffe8
+SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.zzfilter/index.json
 
 Package: com.baiy.switchtheme
 Name: SwitchTheme 半透简约开关
@@ -7851,12 +7842,12 @@ Author: Curtin
 Homepage: https://axs66.github.io/pro
 Maintainer: curtinlv@126.com
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.curtin.pkc.rootless_0.9-8_iphoneos-arm64.deb
 Size: 1378500
 MD5sum: af1ceacb80935b63ed6e188f64f6899d
 SHA1: 532e1a233fa16d0f22365c3a30823ba27c8aa527
 SHA256: e98a9e25d885742fb17c6b00bea26f18e03d5345db904ffc1b028d005559ea10
+SileoDepiction: https://g-using.github.io/repo/depictions/com.curtin.pkc.rootless/index.json
 
 Package: com.dao.ccless
 Name: CCLess++(roothide)
@@ -7940,12 +7931,12 @@ Name: 锤子助手
 Author: DumpApp
 Description: 锤子助手
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/dumpapp/js.json
 Filename: debs/com.dumpapp.wechat-rootless_2.4.1_iphoneos-arm64.deb
 Size: 5625536
 MD5sum: 13d0022af773520d2270022b48e9b818
 SHA1: 70f4dbcded304aba120e1cb1158583b0d2c0207c
 SHA256: b49737e7e4d9975052500727511945e87c9cd2e4e33f56f2dbc027d2ef0cbf21
+SileoDepiction: https://g-using.github.io/repo/depictions/com.dumpapp.wechat-rootless/index.json
 
 Package: com.edge.siri
 Name: EdgeSiri
@@ -7957,13 +7948,13 @@ Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 3.1.1-9
 Installed-Size: 204
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/edgesiri/js.json
 Icon: https://axs66.github.io/pro/icon/siri.png
 Filename: debs/com.edge.siri_3.1.1-9_iphoneos-arm64.deb
 Size: 15240
 MD5sum: 141c5e49ee1f80e97c7c3c2c58d9bb8d
 SHA1: 0677842abe8f7ca5b66256df93d0c5021d26c1a5
 SHA256: 4a38ded7440b698219e039f4b563e5f55110d56d0da7dd18064119bc015c454f
+SileoDepiction: https://g-using.github.io/repo/depictions/com.edge.siri/index.json
 
 Architecture: iphoneos-arm64
 Package: com.ethxnn88.visibleisland
@@ -7999,12 +7990,12 @@ Author: Ivano Bilenchi
 Name: iCleaner Pro 小扫把
 Homepage: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/iCleanerPro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/icleanerpro/js.json
 Filename: debs/com.exile90.icleanerpro_7.10.0_iphoneos-arm64.deb
 Size: 977908
 MD5sum: 2152aa3075aa8da63b2916856eed43b6
 SHA1: f4f336406c354aedf5ae947134901e52f9b8e9be
 SHA256: 745264c2e1c4fc9c00cca37bd75f921199d88bd198519625bd82254c5b1cecc5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.exile90.icleanerpro/index.json
 
 Package: com.go.mango
 Name: mango芒果分屏
@@ -8193,12 +8184,12 @@ Section: ③ 系统增强
 Version: 2.0.6
 Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration
 Icon: https://axs66.github.io/pro/icon/CCSettings.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/CCLess/js.json
 Filename: debs/com.hk.rootless.cc_2.0.6_iphoneos-arm64.deb
 Size: 515100
 MD5sum: ebf8b1d77e493419fd7815e2e4f68086
 SHA1: a0521f6e48d48b1d4634b3b68dff6f53ce28d864
 SHA256: 8327989b9cc5bbc7fb5aa2928ea4a667f7180d34b83953d5c657a9ab18aad01a
+SileoDepiction: https://g-using.github.io/repo/depictions/com.hk.rootless.cc/index.json
 
 Package: com.hoangdus.speedster
 Version: 2.1.1
@@ -8427,12 +8418,12 @@ Priority: optional
 Author: iosrxwy
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/LockScreen.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.iosrxwy.heiheipay_0.1-1_iphoneos-arm64.deb
 Size: 106456
 MD5sum: 2582d482425a5f5299c5c66771f9cad6
 SHA1: bb21a1a75522aefec5b011c40811d44fe3e6700b
 SHA256: 5f6f531b0819cd23ad4c3f453b3ac17cf8f37900dba6b77740012fb4b2f38573
+SileoDepiction: https://g-using.github.io/repo/depictions/com.iosrxwy.heiheipay/index.json
 
 Package: com.jd4iphone
 Name: 京东（去广告+精简）
@@ -8666,12 +8657,12 @@ Architecture: iphoneos-arm64
 Version: 1.5
 Installed-Size: 10704
 Icon: https://axs66.github.io/pro/icon/AirPods2Pro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.nahtedetihw.airpodscompanion_1.5_iphoneos-arm64.deb
 Size: 10269144
 MD5sum: d9db3a42025fc63dd09806f2bb6ac80c
 SHA1: bd87c1a007f8e76a42e70364b40f3822d028736e
 SHA256: db16ee7539f2fe5968161ac2c56d75b3bb28ba04327dcb3859fce365ebae066e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.nahtedetihw.airpodscompanion/index.json
 
 Package: com.nan.givemedeb
 Name: Give me deb
@@ -8701,12 +8692,12 @@ Architecture: iphoneos-arm64
 Version: 1.5-1
 Installed-Size: 952
 Icon: https://axs66.github.io/pro/icon/dumpdecrypter.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/dumpdecrypter/js.json
 Filename: debs/com.netskao.dumpdecrypter_1.5-1_iphoneos-arm64.deb
 Size: 393796
 MD5sum: ece7a7053a42329f549759bca42eb901
 SHA1: 654e1505aa6e3c4d23b2967918e2ab26876e1f62
 SHA256: 9fba2f5e5d9f2cf941c7b04b61ffc041fc2874eddb817fd66fa09da36b9b69c8
+SileoDepiction: https://g-using.github.io/repo/depictions/com.netskao.dumpdecrypter/index.json
 
 Package: com.netskao.injectipa
 Name: injectipa注入器
@@ -8806,12 +8797,12 @@ Architecture: iphoneos-arm64
 Version: 2.1.6
 Installed-Size: 2440
 Icon: https://axs66.github.io/pro/icon/PullOverPro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.netskao.pulloverpro_2.1.6_iphoneos-arm64.deb
 Size: 696376
 MD5sum: 95b6be709c2b9ef51315090111be2b13
 SHA1: dc58d060f7dd0f1d0ca5f20a394acc2b192a88f2
 SHA256: 7da75e11a42babd4262fbaac6fd0f2d5a8ad6e42cc28e6bd6ca45c409503c883
+SileoDepiction: https://g-using.github.io/repo/depictions/com.netskao.pulloverpro/index.json
 
 Package: com.netskao.showtouch
 Name: ShowTouch
@@ -8824,12 +8815,12 @@ Architecture: iphoneos-arm64
 Version: 1.0.4-3
 Installed-Size: 1432
 Icon: https://axs66.github.io/pro/icon/ShowTouch.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.netskao.showtouch_1.0.4-3_iphoneos-arm64.deb
 Size: 376048
 MD5sum: 8c55b7c945f6d6b07a75c4f214904178
 SHA1: 389efc29fc1595188d49bd2a656f8c546fbf34c4
 SHA256: 4170648e279cb2e99b84bfc8684ac3102de85397e07ba097b861303ecba60dc0
+SileoDepiction: https://g-using.github.io/repo/depictions/com.netskao.showtouch/index.json
 
 Package: com.netskao.storeswitchaccounts
 Version: 1.1-4
@@ -8842,12 +8833,12 @@ Name: StoreSwitchAccounts苹果商店账号切换
 Architecture: iphoneos-arm64
 Section: ⑫ 其他插件
 Icon: https://axs66.github.io/pro/icon/appstore.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.netskao.storeswitchaccounts_1.1-4_iphoneos-arm64.deb
 Size: 102316
 MD5sum: 9c40a8b76ea6e109d650ddb87efcc42d
 SHA1: fae2393b552b71119c90c7deb5233c7d21e5ee87
 SHA256: 64df62bed1d65b4265137e01056a0d70f1cd69763c98e887b4221995421515f8
+SileoDepiction: https://g-using.github.io/repo/depictions/com.netskao.storeswitchaccounts/index.json
 
 Package: com.netskao.wechatuiswitchloader
 Name: WeChatUISwitchLoader
@@ -8860,12 +8851,12 @@ Architecture: iphoneos-arm64
 Version: 1.1-4
 Installed-Size: 320
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.netskao.wechatuiswitchloader_1.1-4_iphoneos-arm64.deb
 Size: 121056
 MD5sum: c4cbc1068ba037b05b21e07fc4c43e21
 SHA1: c28fe6bec277697682decf6619d8e656d93c21d5
 SHA256: 87896e56a27b40e3b2779e65665173259c09f0b8d645de2806aaad0b1cf4e59d
+SileoDepiction: https://g-using.github.io/repo/depictions/com.netskao.wechatuiswitchloader/index.json
 
 Package: com.nx.appcardlite
 Name: App Lecard 分屏插件
@@ -8878,12 +8869,12 @@ Architecture: iphoneos-arm64
 Version: 3.3.3-END
 Installed-Size: 1948
 Icon: https://axs66.github.io/pro/icon/applecard.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/applecard/js.json
 Filename: debs/com.nx.appcardlite_3.3.3-END_iphoneos-arm64.deb
 Size: 409128
 MD5sum: 5eb09772dceba5336e6eb3216dd13e93
 SHA1: f3daecb3a85aa76155424a473f6f378086555305
 SHA256: cf82af154bc2dbb80da5f3382d3cbe7793d65fdff528f61af0ef2d6e84dc92c8
+SileoDepiction: https://g-using.github.io/repo/depictions/com.nx.appcardlite/index.json
 
 Package: com.opa334.altlist
 Name: AltList
@@ -9000,12 +8991,12 @@ Section: ⑦ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Version: 2.2-8
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/pingfan/js.json
 Filename: debs/com.pingfan.wechat_2.2-8_iphoneos-arm64.deb
 Size: 1694284
 MD5sum: aee82281c61732e7058f44e5d24d982e
 SHA1: 3ce7fa1c29f0bbac11de4fc2217e72c629012140
 SHA256: 8f490cdc85c527fceacacac4a20974ca49ecc51aa58d27762cd1833bd09d8496
+SileoDepiction: https://g-using.github.io/repo/depictions/com.pingfan.wechat/index.json
 
 Package: com.pkgfiles.harlemshakereborn
 Name: HarlemShake桌面图标舞动
@@ -9379,12 +9370,12 @@ Sponsor: spark
 Tag: role::developer
 Description: Simple to implement, simple to use colour picker library. Built by SparkDev
 Icon: https://axs66.github.io/pro/icon/TweakIcon.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.spark.libsparkcolourpicker_1.0.2_iphoneos-arm64.deb
 Size: 71520
 MD5sum: faff4e04a8344394206b132a700321fa
 SHA1: 3b56462cb77684bd9dd0d7ff510ab729cdcbe0a9
 SHA256: d0e0623568c5699e47ae18072a462b36bd19bb76eb19b2f1511eb4a7ca5e249e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.spark.libsparkcolourpicker/index.json
 
 Package: com.spark.snowboard.dock
 Name: SnowBoard Dock Extension
@@ -9414,12 +9405,12 @@ Architecture: iphoneos-arm64
 Version: 1.2.2-Beta2-rootless
 Installed-Size: 412
 Icon: https://axs66.github.io/pro/icon/snowboard.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.spark.snowboard.effects_1.2.2-Beta2-rootless_iphoneos-arm64.deb
 Size: 33220
 MD5sum: 4b1b19a0ee82d627d61813bd1560be3a
 SHA1: 1bfcbb566deab07ad96b6d8c2804e5f5de515975
 SHA256: 8ff624b00d3ef731c76a0c6e3eca440fafd221ce1722237640ba3a6ab41bd5ef
+SileoDepiction: https://g-using.github.io/repo/depictions/com.spark.snowboard.effects/index.json
 
 Package: com.spark.snowboard.masks
 Name: SnowBoard Icon Masks Extension
@@ -9432,12 +9423,12 @@ Architecture: iphoneos-arm64
 Version: 1.2.2-Beta2-rootless
 Installed-Size: 340
 Icon: https://axs66.github.io/pro/icon/snowboard.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.spark.snowboard.masks_1.2.2-Beta2-rootless_iphoneos-arm64.deb
 Size: 18852
 MD5sum: 05223aed6a3eee516be3f65bf30b8064
 SHA1: 37eee0dc8a09ea2e014e1c000bc5c6ec254a124a
 SHA256: ef73bde7dc516399dd942533f87ee31c1793fa07e688cf6837f1fe8d3bab521b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.spark.snowboard.masks/index.json
 
 Package: com.spark.snowboard
 Name: SnowBoard
@@ -9453,12 +9444,12 @@ Architecture: iphoneos-arm64
 Version: 1.5.37-Beta4-rootless
 Installed-Size: 3268
 Icon: https://axs66.github.io/pro/icon/snowboard.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.spark.snowboard_1.5.37-Beta4-rootless_iphoneos-arm64.deb
 Size: 1124208
 MD5sum: 004c95e0e3fb2807b292cd5dfc5328d9
 SHA1: dfba2ac4089aae4e473724e138d8897c5d9a5fb8
 SHA256: 63364e3f87f059dfbf457f3396ec6d2a45939571f3ec4ddeb7fcddd678012a22
+SileoDepiction: https://g-using.github.io/repo/depictions/com.spark.snowboard/index.json
 
 Package: com.sunshinesong.dynamic-notifier
 Name: dynamic-notifier灵动岛
@@ -9508,12 +9499,12 @@ Architecture: iphoneos-arm64
 Version: 1.1.6
 Installed-Size: 13648
 Icon: https://axs66.github.io/pro/icon/split.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
 Filename: debs/com.sunshinesong.split-view-pro_1.1.6_iphoneos-arm64.deb
 Size: 3482196
 MD5sum: f9446e3114909754f0f23d4a4a3321da
 SHA1: 69cc3326eb439e3563755ae63fe17343878963a4
 SHA256: 66ff6e82d231ee893f7fca625dc3c5f7aff5b320fd32848cb3a8b70b8da939f7
+SileoDepiction: https://g-using.github.io/repo/depictions/com.sunshinesong.split-view-pro/index.json
 
 Package: com.tencent.themebox
 Name: 主题盒子
@@ -9525,12 +9516,12 @@ Section: ⑦ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/themebox/js.json
 Filename: debs/com.tencent.themebox_3.0.8_iphoneos-arm64.deb
 Size: 9755436
 MD5sum: abff303dc42ee0816b728e35f05f0dec
 SHA1: 26e01d756949823c000a035ef4d95db4c4925a2b
 SHA256: 71de019f116ec1e0ff43000fed5a5715c9b5463f27695318ecdb9c6eb637bcce
+SileoDepiction: https://g-using.github.io/repo/depictions/com.tencent.themebox/index.json
 
 Package: com.trifecta.akara
 Section: ⑫ 其他插件
@@ -9558,7 +9549,6 @@ Author: Tsangbaby
 Section: ⑫ 其他插件
 Depends: firmware (>= 15.0), preferenceloader
 Icon: https://axs66.github.io/pro/icon/galaxy.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/galaxy/js.json
 Architecture: iphoneos-arm64
 Version: 5.2.0-13
 Installed-Size: 3468
@@ -9567,6 +9557,7 @@ Size: 765372
 MD5sum: 33824994912039c15bbf11f2f2fded73
 SHA1: dba76fe9dfc97ff029f43345351e1bf62f206226
 SHA256: 0c2ea43b2041a39495c75de8b6ed6c8eb802ea3bb6cc3741de2e51c719109de7
+SileoDepiction: https://g-using.github.io/repo/depictions/com.tsangbaby.galaxy/index.json
 
 Package: com.udevs.dockx
 Name: DockX
@@ -9632,12 +9623,12 @@ Architecture: iphoneos-arm64
 Version: 1.0-8
 Installed-Size: 1668
 Icon: https://axs66.github.io/pro/icon/call.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.wkk.dialguardx_1.0-8_iphoneos-arm64.deb
 Size: 247440
 MD5sum: 444c94135f80e0b1c135707e50e80b54
 SHA1: 28b71dc942c68e166b73a21a4c824a59a6196a4f
 SHA256: 67645d09f3eb696dbf7cdbccafcf981e83764dc2f1ff0ec8653115a314fb2a80
+SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.dialguardx/index.json
 
 Package: com.wkk.kunicondance
 Name: KunIconDance
@@ -9650,12 +9641,12 @@ Architecture: iphoneos-arm64
 Version: 1.0-1
 Installed-Size: 352
 Icon: https://axs66.github.io/pro/icon/kunicondance.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64.deb
 Size: 63556
 MD5sum: 93014c726884555c9f4cbf7bdab6379d
 SHA1: 2c25dab2e710d232da32286b737cb04277a6e8ff
 SHA256: 9e64d6dae8c43b09499367d8fd52e4f13d75a571e6f35a4cd88ada860d2914bb
+SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.kunicondance/index.json
 
 Package: com.wkk.lyricislandx
 Name: LyricIslandX
@@ -9668,12 +9659,12 @@ Architecture: iphoneos-arm64
 Version: 1.0-4
 Installed-Size: 548
 Icon: https://axs66.github.io/pro/icon/lyricislandx.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.wkk.lyricislandx_1.0-4_iphoneos-arm64.deb
 Size: 74320
 MD5sum: 720844c2ced6559edaf7b1b069cdc479
 SHA1: 91f44731a072ce6422f867fcb25fa1d648f4c7e1
 SHA256: fe280813eb4604abae89e8dd49ce9a6b524ff0fe9e395e3572b5755700ac3692
+SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.lyricislandx/index.json
 
 Package: com.wkk.recordeyex
 Name: RecordEyeX
@@ -9686,12 +9677,12 @@ Architecture: iphoneos-arm64
 Version: 1.1-0
 Installed-Size: 720
 Icon: https://axs66.github.io/pro/icon/recordeyex.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.wkk.recordeyex_1.1-0_iphoneos-arm64.deb
 Size: 114116
 MD5sum: e7be1d6e50a668bcd88b44ae5c0be979
 SHA1: c1971e49e0415e15d98112ba94c8392b2c6cd6e4
 SHA256: 9ad545f3f2ff5784ea344db6123c68d7769e649492afaf3f75021d8791f135e5
+SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.recordeyex/index.json
 
 Package: com.wkk.systembox
 Name: SystemX
@@ -9720,12 +9711,12 @@ Architecture: iphoneos-arm64
 Version: 1.0-4
 Installed-Size: 372
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/com.wkk.wechatglassbridge_1.0-4_iphoneos-arm64.deb
 Size: 64176
 MD5sum: 755fa304983f34d53122b929c4c6724e
 SHA1: bac7efa177dd167f0e23994f19b01e95e91e6169
 SHA256: 28caede4a72f3d94cf6b36574e91b489140464a49086193a28fe94f5219df82b
+SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.wechatglassbridge/index.json
 
 Package: com.xybp888.perfectdynamiclsland
 Name: 灵动通知
@@ -9942,12 +9933,12 @@ Name: 微信净化-Rootless
 Author: Netskao
 Description: 微信净化，还原聊天本质，干净的微信给你，仅支持8.0.29及以上版本，设置位于微信-设置
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/wcpureextension/js.json
 Filename: debs/netskao.wcpureextension_4.2-6_iphoneos-arm64.deb
 Size: 7087520
 MD5sum: 8193c9ca0e3e9310d626cf179f82c9ac
 SHA1: 041bfb96cdf8108e7c7ca4f7fd609c1288e57e91
 SHA256: acf518234755012ac5765f9241f39738a62f466deee3689406e43012bf1b8cfc
+SileoDepiction: https://g-using.github.io/repo/depictions/netskao.wcpureextension/index.json
 
 Package: netskao.wechatpurification
 Name: 微信净化END
@@ -9960,12 +9951,12 @@ Architecture: iphoneos-arm64
 Version: 4.2-6-END
 Installed-Size: 16708
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/wcpureextension/js.json
 Filename: debs/netskao.wechatpurification_4.2-6-END_iphoneos-arm64.deb
 Size: 6273688
 MD5sum: 69a6fc01bfb8f2cf84aa27079caeca67
 SHA1: d85005b83b3a56cf0efaba7a371f36366a95b7a6
 SHA256: b9fa232c22900ef2536b178afa2926c7e4d5a0c2edc1495e31ddd34f01ba9fb0
+SileoDepiction: https://g-using.github.io/repo/depictions/netskao.wechatpurification/index.json
 
 Architecture: iphoneos-arm64
 Author: Evelyn
@@ -9994,12 +9985,12 @@ Architecture: iphoneos-arm64
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Section: ⑩ Axs 精选
 Icon: https://axs66.github.io/pro/icon/sileo.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 Filename: debs/org.coolstar.sileo_5.2.0-18_iphoneos-arm64.deb
 Size: 2779680
 MD5sum: c98370f8647a685f78cf1bc4835e7be3
 SHA1: de3e41c7634f587bc81ac5196a70bbc7eed7d693
 SHA256: 05e920b2bc9b9b223269fb341fdbb08128fe82520eda2d28e0d545dbc8d2bcd7
+SileoDepiction: https://g-using.github.io/repo/depictions/org.coolstar.sileo/index.json
 
 Package: org.mr.voicechangerx-rootless
 Architecture: iphoneos-arm64
@@ -10012,12 +10003,12 @@ Depends: com.axs.limneoscrack-rootless, preferenceloader
 Conflicts: com.hackyouriphone.limneosos, com.pulandres.audiorecorderxs, com.pulandres.callbarxs, com.repo.xarold.com.audiorecorderxs, com.pulandres.bioprotectxs, net.pulandres.nfcwriterx, com.repo.xarold.com.nfcwriterx, com.pulandres.limneosos, com.repo.xarold.com.limneosos
 Maintainer: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/voicechanger.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/voicechanger/js.json
 Filename: debs/org.mr.voicechangerx-rootless_2.4-136_iphoneos-arm64.deb
 Size: 232340
 MD5sum: 485ce9da0dcd80326b8d07e78d6bc9bb
 SHA1: a858a13679a86c84c1e2c991ae69439a72d98b4f
 SHA256: c7cb423129de97429510429b1d11be4ca02e296db93b4a9a54148eca1090db6b
+SileoDepiction: https://g-using.github.io/repo/depictions/org.mr.voicechangerx-rootless/index.json
 
 Package: org.swift.protobuf.swiftprotobuf
 Name: SwiftProtobuf
@@ -10130,7 +10121,6 @@ SHA256: 35c4b0b2cef9bdc2f6ceec0a3c6feb61a2ff9f7dc94da34150fc68a38213f0d7
 
 Package: wiki.qaq.colorfulwallpaperx
 Maintainer: Axs
-Depiction: Axs
 Name: ColorfulWallpaperX
 Description: Dynamic wallpaper with colorful effects.
 Author: Lessica
@@ -10139,12 +10129,12 @@ Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 4.6
 Icon: https://axs66.github.io/pro/icon/colorful.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Filename: debs/wiki.qaq.colorfulwallpaperx_4.6_iphoneos-arm64.deb
 Size: 1234100
 MD5sum: 6bd72ded9bccc2fe1e6f78ac84dd3fa6
 SHA1: 189b91f598bc08c7aa2f011b4e1b50b00ee3e431
 SHA256: 7a97138e72a43d17aff2fde9b8180b4888f862f577cb27342957d977dceeaa44
+SileoDepiction: https://g-using.github.io/repo/depictions/wiki.qaq.colorfulwallpaperx/index.json
 
 Package: ws.hbang.newterm3
 Name: NewTerm 3 Beta iOS 终端
@@ -10177,9 +10167,7 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Maintainer: lzsxcl
 Author: lzsxcl
 Section: ⑥ 分屏多任务
-Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/o2pro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/o2pro/js.json
 Version: 18.9.18-1
 Installed-Size: 32248
 Filename: debs/xc.lzsxcl.o2pro_18.9.18-1_iphoneos-arm64.deb
@@ -10187,6 +10175,7 @@ Size: 13312448
 MD5sum: a89dbdff9b2900df5e990a0ca3fd74a5
 SHA1: 31e706cd51e61a757f9f428c5e7ce671d2ffb715
 SHA256: 6d0b19544533ec87ca6823d073b6e481ad995826ea96ff6d2076cac00a57ffdb
+SileoDepiction: https://g-using.github.io/repo/depictions/xc.lzsxcl.o2pro/index.json
 
 Package: xhs.x
 Conflicts: com.xx.xhshook
