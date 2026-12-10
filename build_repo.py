@@ -80,9 +80,9 @@ SECTION_DISPLAY = {
 DEPICTIONS_DIR = "depictions"
 # 第三方 depiction 本地化：包页还没本地介绍页时，把上游 js.json 抓下来、
 # 去掉「分享频道 / 交流群组」这类引流按钮，存成 depictions/<Package>/index.json。
-# 作用范围只限这里列出的域名（别的源不碰），抓过的结果记在缓存里避免每轮重复请求。
-# 想临时关掉：环境变量 NO_DEPICTION_FETCH=1。
-DEPICTION_LOCALIZE_HOSTS = ("axs66.github.io",)
+# 抓取范围由 DEPICTION_LOCALIZE_HOSTS 控制（留空 = 所有第三方域名都清理），
+# 抓过的结果记在缓存里避免每轮重复请求。想临时关掉：环境变量 NO_DEPICTION_FETCH=1。
+DEPICTION_LOCALIZE_HOSTS = ()
 DEPICTION_STRIP_TEXTS = ("分享频道", "交流群组", "交流群", "群组", "频道")
 DEPICTION_FETCH_CACHE = "depictions/_fetch_cache.json"
 # 包详情页顶部大图：headers/<Package>.jpg 存在，就自动写 header: 字段
@@ -272,33 +272,49 @@ _DEPICTION_CACHE = None
 
 
 def localize_depiction(pkg_id, url):
-    """抓上游 depiction -> 去掉引流按钮 -> 写本地；成功返回 True。
+    """抓上游 depiction -> 去掉引流按钮 -> 写本地（depictions/<pkg>/index.json）。
 
-    只对 DEPICTION_LOCALIZE_HOSTS 里的域名生效，抓过的记进缓存，避免每轮重建都发请求。
-    网络异常时安静跳过（保留上游字段，索引照常生成）。
+    返回：
+      "ok"   本地副本已就绪（调用方据此把 SileoDepiction 改指本源）
+      "dead" 上游 404/410，这个介绍页在对方源里也已经不存在（调用方据此删掉字段，别留死链）
+      "fail" 网络抖动 / 解析失败 / 不在白名单（保留上游原字段，不误删）
     """
     global _DEPICTION_CACHE
     if not pkg_id or not url or not url.startswith("http"):
-        return False
+        return "fail"
     if not DEPICTIONS_DIR or os.environ.get("NO_DEPICTION_FETCH"):
-        return False
+        return "fail"
     host = url.split("//", 1)[-1].split("/", 1)[0].lower()
     if DEPICTION_LOCALIZE_HOSTS and not any(
         host == h or host.endswith("." + h) for h in DEPICTION_LOCALIZE_HOSTS
     ):
-        return False
+        return "fail"
     if _DEPICTION_CACHE is None:
         _DEPICTION_CACHE = _load_depiction_cache()
-    if str(_DEPICTION_CACHE.get(url) or "").startswith("err"):
-        return False   # 上次就抓不到（多半 404），别每轮重试拖慢构建
+    cached = _DEPICTION_CACHE.get(url)
+    if cached == "dead":
+        return "dead"     # 上次已确认上游没有这页，不必每轮再探
+    if cached == "badjson":
+        return "fail"     # 上次返回的不是 depiction JSON（比如给的是网页），别反复试
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (repo-index-builder)"})
-        doc = json.loads(urllib.request.urlopen(req, timeout=12).read().decode("utf-8"))
+        raw = urllib.request.urlopen(req, timeout=12).read()
     except Exception as e:
-        _DEPICTION_CACHE[url] = "err:" + type(e).__name__
-        _save_depiction_cache(_DEPICTION_CACHE)
+        if getattr(e, "code", None) in (404, 410):
+            _DEPICTION_CACHE[url] = "dead"
+            _save_depiction_cache(_DEPICTION_CACHE)
+            print("      [介绍页] 上游已失效", pkg_id, "->", url)
+            return "dead"
+        # 超时 / DNS / 5xx 这类是临时故障，不记死，下轮再试
         print("      [介绍页] 抓取失败", pkg_id, "->", e)
-        return False
+        return "fail"
+    try:
+        doc = json.loads(raw.decode("utf-8"))
+    except Exception as e:
+        _DEPICTION_CACHE[url] = "badjson"
+        _save_depiction_cache(_DEPICTION_CACHE)
+        print("      [介绍页] 不是 JSON，跳过", pkg_id, "->", e)
+        return "fail"
     removed = []
     doc = _depiction_strip(doc, removed)
     try:
@@ -309,14 +325,14 @@ def localize_depiction(pkg_id, url):
             f.write("\n")
     except Exception as e:
         print("      [介绍页] 写入失败", pkg_id, "->", e)
-        return False
+        return "fail"
     _DEPICTION_CACHE[url] = "ok"
     _save_depiction_cache(_DEPICTION_CACHE)
     if removed:
         print("      [介绍页] 本地化", pkg_id, "去掉按钮:", " / ".join(removed))
     else:
         print("      [介绍页] 本地化", pkg_id)
-    return True
+    return "ok"
 
 
 # 文件名里允许保留的字符：
@@ -526,7 +542,14 @@ def main():
                         ext_url = fields[k].strip()
                         break
                 if ext_url and "g-using.github.io" not in ext_url:
-                    localize_depiction(pkg_id, ext_url)
+                    if localize_depiction(pkg_id, ext_url) == "dead":
+                        # 上游那页已经 404：留着只会让 Sileo 打开一个加载失败的空白页，
+                        # 干脆去掉字段，让客户端回落到 control 里的 Description。
+                        for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
+                            fields.pop(k)
+                            if k in order:
+                                order.remove(k)
+                        print("      [介绍页] 去掉死链字段:", pkg_id)
             if os.path.isfile(depo_path):
                 for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
                     fields.pop(k)
