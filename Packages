@@ -1108,7 +1108,6 @@ SHA256: 0281a8c064a904466e64e0560e658a25394a16e57bfac77443ca04e56e9cf983
 
 Package: com.Axs.bettercc
 Maintainer: Axs
-Depiction: Axs
 Name: BetterCC 自定义控制中心
 Version: 0.0.55
 Section: ④ 控制中心
@@ -1117,7 +1116,6 @@ Depends: mobilesubstrate, firmware (>= 14), ws.hbang.common (>= 1.17), com.opa33
 Author: Miguelaka95
 Description: 自定义您的控制中心！隐形模块。重新排列连接切换。更改模块大小。天气小部件。
 Icon: https://axs66.github.io/pro/icon/bettercc.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bettercc/js.json
 Filename: debs/com.Axs.bettercc_0.0.55_iphoneos-arm64.deb
 Size: 148544
 MD5sum: 3077979c9280525a89448af29c6b2e7c
@@ -1953,11 +1951,9 @@ Depends: mobilesubstrate, preferenceloader
 Maintainer: Axs
 Architecture: iphoneos-arm64
 Section: ③ 系统增强
-Depiction: Axs
 Version: 1.0.0
 Installed-Size: 620
 Icon: https://axs66.github.io/pro/icon/dismissalert.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/dismissalert/js.json
 Filename: debs/com.Axs.dismissalert_1.0.0_iphoneos-arm64.deb
 Size: 108232
 MD5sum: 3ac3dd30eacf4471b49c71ea694734f6
@@ -3724,7 +3720,6 @@ Architecture: iphoneos-arm64
 Package: com.Axs.pancake
 Name: PanCake
 Version: 2.3
-Depiction: Axs
 Description: 所有应用程序在屏幕中间往左或者往右滑，可以返回上一步操作。
 Homepage: https://axs66.github.io/pro
 Section: ③ 系统增强
@@ -3732,7 +3727,6 @@ Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.opa3
 Author: AnthoPak
 Maintainer: AnthoPak
 Icon: https://axs66.github.io/pro/icon/pancake.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/pancake/js.json
 Filename: debs/com.Axs.pancake_2.3_iphoneos-arm64.deb
 Size: 111636
 MD5sum: e1f4968337347dea769461ee8deb7e6c
@@ -3792,7 +3786,6 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.picsewvip/inde
 
 Package: com.Axs.picturemodule
 Maintainer: Axs
-Depiction: Axs
 Section: ④ 控制中心
 Architecture: iphoneos-arm64
 Version: 1.2
@@ -3802,7 +3795,6 @@ Description: Decorate your control center with photos, videos and widgets!
 Name: PictureModule控制中心视频
 Author: 4nni3
 Icon: https://axs66.github.io/pro/icon/picturemodel.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/picturemodule/js.json
 Filename: debs/com.Axs.picturemodule_1.2_iphoneos-arm64.deb
 Size: 6689568
 MD5sum: cad6c30e2c64783818fd1b3bc7424fbb
@@ -4403,10 +4395,8 @@ Description: iOS 6 Style Lock Screen!
 Maintainer: Skitty
 Version: 1.1-1
 Depends: mobilesubstrate, preferenceloader
-Depiction: 将ios6的经典外观带到您的锁屏界面上，支持iOS 11到 16。目前功能：滑动解锁、通知、充电视图、声音等!
 Name: ios6经典锁屏及声音
 Section: ⑫ 其他插件
-Sileodepiction: https://axs6.github.io/repo/sileodepiction/sixls/js.json
 Installed-Size: 2236
 Package: com.Axs.sixls
 Icon: https://axs6.github.io/repo/sileodepiction/sixls/sixls.png
@@ -4685,7 +4675,6 @@ SHA1: bb4e7363b7497712e99f20ea3e7182ba31b28d6e
 SHA256: 8d8d645fa605c0a091879a86930d976dc15f65670955f1e2ff198445774674cd
 
 Maintainer: Axs
-Depiction: Axs
 Package: com.Axs.staypro
 Name: Stay Pro
 Description: Enable Pro for Stay for Safari extension. Must be signed out to use Pro features.
@@ -4696,7 +4685,6 @@ Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 168
 Icon: https://axs66.github.io/pro/icon/staypro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/staypro/js.json
 Filename: debs/com.Axs.staypro_0.0.1_iphoneos-arm64.deb
 Size: 3576
 MD5sum: 8cf59580f6aec2d86e862c0acc120d4f
@@ -8122,13 +8110,11 @@ Installed-Size: 48820
 Version: 1.2.0
 Architecture: iphoneos-arm64
 Description: 将视频美容效果添加到应用程序中！
-Depiction: Axs
 Homepage: Axs
 Sponsor: thebigboss.org
 dev: finalstreamer
 Tag: purpose::extension
 Icon: https://axs66.github.io/pro/icon/pandabeautyloader.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/pandabeautyloader/js.json
 Filename: debs/com.iface360.pandabeautyloader_1.2.0_iphoneos-arm64.deb
 Size: 20660296
 MD5sum: 4ba2be08be7c67db98fd86d84952843b
