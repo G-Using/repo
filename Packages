@@ -7205,23 +7205,6 @@ MD5sum: 7645b774e177e88f6faaf0b2db544833
 SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
 SHA256: 3d25f72857143c1ad3e48e9b43ff7bbba23cb6b9ea1ad46e90b1c7a1bf03b488
 
-Package: com.axs.sileo
-Name: Sileo越狱源介绍
-Depends: mobilesubstrate, firmware (>= 12.0)
-Description: Axs
-Maintainer: https://axs66.github.io/pro
-Author: Axs
-Section: ⑩ Axs 精选
-Architecture: iphoneos-arm64
-Version: 1.0
-Icon: https://axs66.github.io/pro/images/cjms.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/Axssileo/js.json
-Filename: debs/com.axs.sileo_1.0_iphoneos-arm64.deb
-Size: 908
-MD5sum: 71a543180eadbf374178391582cadea7
-SHA1: a9b1bc75a58e71210e4dde1ebad9ae21c5309899
-SHA256: eb767d90cc2a549bcbf8ead04c927c3eb946baf0ebf2e5326234c95b07953618
-
 Package: com.axs.snapper3tag
 Name: Snapper3 Expand
 Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
