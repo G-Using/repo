@@ -1,0 +1,263 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://axs66.github.io/pro/images/Axslogo.png",
+  "tintColor": "#00BFFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "键盘文本编辑工具栏（可置于键盘上方或键盘下方，AI/复制/粘贴/剪切/撤销/全选等快捷操作）+ 炫彩键盘（点击光效、键盘背景配色、候选词变色）。<br>1.功能包含：工具栏动作：全选、复制、粘贴、剪贴板、剪切、撤销、清空、光标左移、光标右移、换行、表情键盘、收起键盘；<br>2.工具栏位置：键盘上方或键盘下方,支持url链接切换：prefs:root=kbt_toggle，纯黑键盘切换：prefs:root=kbt_black <br>3.每个按钮的点击与四个滑动方向可各自绑定动作，动作显示名可自定义，改动立即生效、无需注销；<br>4.键盘外观：点击光效、候选词变色；键盘背景色分浅色/深色设置，点行用系统取色器选色（可调透明度）；<br>5.剪贴板需要安装 Clipboard 插件，才能调出面板。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 6,
+          "itemSize": "{300, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/keyboardtools/Screenshot_01.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "A先生",
+          "title": "维护者"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "VCR66T",
+          "title": "微信"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026 年 11 月 3 日",
+          "title": "最后更新日期"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-206",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "“Ai问答”：保留上次选择的模型。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-202",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.“Ai问答”对话框左侧增加“＋”可从相册或文件选择图片;<br>2.支持从 Clipboard 粘贴图片；<br>3.附件可预览、删除，支持纯图片或图文发送；<br>4.每条最多 4 张，自动压缩；发送失败时保留草稿。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-200",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.优化“Ai问答”对话框呼出动画;<br>2.“Ai问答”对话框兼容剪贴板插件呼出面板。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-195",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "新增“Ai问答”功能。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-191",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "修复候选栏横向滑动时掉帧的bug。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-190",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "修复当“工具栏”放在键盘上方位置时,App应用来通知,长按快捷回复时,因为同时抢位置导致的冲突。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-187",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.重构点击光效 <br> 2.重构候选词渐变；<br> 3.调整界面结构及名称。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-164",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.支持URL深链接调用,纯黑键盘切换:prefs:root=kbt_black <br> 2.修复“备忘录”操作中偶尔闪退的bug。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-159",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.支持URL深链接调用,工具栏上下位置切换:prefs:root=kbt_toggle <br> 2.修复“选拼音”按键颜色问题；<br> 3.“发送”按键颜色同系统默认的蓝底，浅色模式下，背景透明度不要设置100%就可以。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-139",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.工具栏新增动作“Snapper4截图”；<br> 2.工具栏新增动作“Snapper4长截图”；<br> 3.工具栏新增动作“ScreenShell Pro截屏套壳”；<br> 4.工具栏新增动作“ScreenShell Pro截屏水印”；<br> 5.工具栏新增动作“ScreenShell Pro截屏套壳&水印”；<br> 可以将5个动作设置在一个按钮上面，点击、左滑、右滑、上滑、下滑。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-124",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.底部工具栏一律透明不再区分键盘类型，工具栏背景色仅对上方模式生效；<br> 2.优化“底部工具栏”,上滑动作触发系统手势逻辑。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-118",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“强度/扩散/环境光”自定义调节；<br> 2.工具栏新增“表情键盘”；<br> 3.新增“底部工具栏”；<br> 4.底部工具栏支持Filza、web网页搜索显示；<br> 5.修复“选拼音”背景颜色；<br> 6.修复之前添加纯黑键盘功能后，系统默认的26键界面部分黑层残留的bug。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-85",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“工具栏自定义背景色”；<br> 2.新增“纯黑键盘”。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-72",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.键盘外观中的开关，独立控制；<br> 2. 新增支持百度输入法，原来支持系统、微信、搜狗输入法；<br> 3. 优化候选词变色逻辑，改为第一个词语变色；<br> 4. 优化一些细节。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-44",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“自定义键盘背景颜色”，默认隐藏系统键盘灰色背景；<br> 2. 新增“候选词变色”；<br> 3. 新增“炫彩键盘”，感谢mowang。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-40",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“动作设置”，可自定义“点击、上下左右滑动”等5个动作手势；<br> 2. 新增“图标”开关；<br> 3. 去除分割线",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-27",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "初始发布。",
+          "useRawFormat": true
+        }
+      ]
+    }
+  ]
+}

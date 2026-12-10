@@ -1,0 +1,168 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://axs66.github.io/pro/images/Axslogo.png",
+  "tintColor": "#00BFFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 截图工具，支持区域裁剪、标注、AI服务等；支持各类手势插件调用url。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 6,
+          "itemSize": "{150, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/snapper4/Screenshot_01.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/snapper4/Screenshot_02.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "A先生",
+          "title": "维护者"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "VCR66T",
+          "title": "微信"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026 年 11 月 23 日",
+          "title": "最后更新日期"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-62",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“启用图标加载”控制开关，关闭的时候，采用文字显示；<br>2.修复文字显示时，最后一个被遮盖的bug。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-60",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "新增“翻译引擎”，包含苹果系统原生翻译、百度翻译、有道翻译、Deepl翻译，Sileo同步翻译功能。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-45",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "OCR识别新增“Ai模型”，即可以采用阿里云百练的API Key。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-44",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.底部工具栏：新增“URL”自定义链接功能,图标名称：url@3x.png；<br>2.新增“工具栏图标切换”功能，插件目前仅包含2套，可自行增加；<br>3.新增“Filza打开素材目录”功能。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-40",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.兼容各种截图方式，解决用户截图模式搭配的迷茫；<br>2.修复“扫码”功能。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-32",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.底部工具栏中“截图”恢复为系统截图，可进行图中图了；<br>2.当插件内置图标清空的时候，均采用汉字显示。<br>3.优化区域截图工具栏中的“套壳”功能，区域截图支持横屏、竖屏自适应套壳。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-26",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.修复隐根包安装无法加载图标的bug；<br>2.修复长按音量减，不立即生效的bug。<br>3.优化url链接复制面板。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-19",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.初始发布；<br>2.小说明我全部删除了，全靠自己悟。<br>3.本就是自用的版本。",
+          "useRawFormat": true
+        }
+      ]
+    }
+  ]
+}

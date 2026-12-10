@@ -1,0 +1,113 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://axs66.github.io/pro/images/Axslogo.png",
+  "tintColor": "00BFFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.桌面图标上滑或长按菜单即可呼出应用数据窗口。<br>2.优化卸载逻辑改为真实卸载不保留数据。<br>3.新增“附加功能”持续增加功能中...",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 6,
+          "itemSize": "{150, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/appdata/Screenshot_01.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/appdata/Screenshot_02.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "A先生",
+          "title": "维护者"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "VCR66T",
+          "title": "微信"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026 年 08 月 21 日",
+          "title": "最后更新日期"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-107",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "附加功能：优化“120Hz”刷新逻辑。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-104",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "附加功能：新增“CPU/FPS”悬浮窗显示功能，悬浮窗双击进入设置界面。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-81",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "附加功能：1.新增“启用真后台”功能；<br>2.新增“启用120HZ”功能；<br>3.新增“启用静音”功能。<br>4.以上两个功能是app单独控制。",
+          "useRawFormat": true
+        }
+      ]
+    }
+  ]
+}

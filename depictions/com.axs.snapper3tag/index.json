@@ -1,0 +1,311 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://axs66.github.io/pro/images/Axslogo.png",
+  "tintColor": "#00BFFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Snapper3 功能扩展，目前包含：<br>1.截图标记 + 长截图 + OCR识别 + AI互译 + AI问答 + Sileo长按翻译。<br>2.修复了原snapper3主体插件第7个图标遮挡一半的bug。<br>3.将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 6,
+          "itemSize": "{150, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/snapper3expand/Screenshot_01.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/snapper3expand/Screenshot_02.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "A先生",
+          "title": "维护者"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "VCR66T",
+          "title": "微信"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026 年 9 月 1 日",
+          "title": "最后更新日期"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-326",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.支持按住已绘制的标记，进行位置调整，在插件面板设有控制开关；<br>2.支持选中已绘制的标记，会弹出颜色面板进行改色或粗细，立即生效。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-320",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.支持按住空白区域移动“标注编辑菜单面板”。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-318",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.高亮标注支持多次标记，并增加圆角轮廓。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-307",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“AI问答对话模式”，在插件面板启用开关。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-302",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增长按音量减键呼出 Sn3 冻结模式，方便无手势插件的用户；<br>2.本插件在snapper3主体插件初始注册的时间由5秒改为2秒，注销手机后，不用等时间加载功能图标。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-295",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“马赛克”标注；<br>2.新增“高亮”标注，点击1次图标是高亮款选，点击2次图标是半透明填充；<br>3.原矩形框选、矩形填充图标，合并为1个占位，点击1次是框选、点击2次是填充；<br>4.原圆形框选、圆形填充图标，合并为1个占位，点击1次是框选、点击2次是填充。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-280",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.长截图方式回归，插件面板选一；<br>2.采纳群友提的一些优化建议（如:编辑界面点保存或复制后，自动关闭窗口，增加轻微震动反馈）。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-269",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“文字标注”功能，文字可以即时放大缩小，可以移动；<br>2.键盘完美弹出，一次性搞定。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-256",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.优化超长截图，拼接完成时黑色图片的bug；<br>2.优化“长截图”执行时的内存压力；<br>3.优化“长截图”右上角预览窗口的显示动画；<br>4.优化“长截图”清晰度自主选择，注意看插件面板上的说明。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-225",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "重构“长截图”功能，注意：“微信”如果设置壁纸，长截图功能不生效。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-206",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“选择素材包”功能，支持切换多套图标素材。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-203",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“固定七标”控制开关。<br>2.新增“横屏模式”控制开关。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-192",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增面板“自动分词”开关，可随意切换。<br>2.优化原文支持选段复制。<br>3.优化面板上拉松手直接恢复原位高度。<br>4.优化“标记”中“颜色+粗细”持久化设置。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-185",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“自动分词”控制开关。<br>2.修复“底部标记”在桌面、sileo、Dopamine等场景不生效的bug，注意：snapper3设置里面的触发方式选择“ios原生截图”，第三方手势选择“snapper3冻结模式”。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-179",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增全屏与区域截图独立标记。<br>2.更新“AI互译、AI问答”默认图标样式。<br>3.之前“AI 互译”弹窗面板标题是“AI 回答”，优化为“AI 互译”。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-166",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“Sileo”商店中的插件描述进行“长按翻译”功能。<br>2.新增“AI互译”结果面板可以滑动选词、原文布局显示。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-163",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "新增“AI互译 + AI问答”功能。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-160",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 重大修复： 之前为了修复原Snapper3插件第7个图标遮挡一半的bug，采用的修复极端了，现在改为精确匹配修复，解决极个别用户安装本插件卡在注销界面的问题。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-159",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. OCR模型,支持选择。<br>2.标记增加线宽调节滑条。<br>3.标记增加椭圆标注、一键清除等功能。<br>4.面板布局改为两行，面板颜色凸显。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-153",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 优化OCR别和翻译面板，滑动选中英文文本复制、粘贴时缺少空格导致的瑕疵。<br>2.OCR模型升级。<br>3.OCR别和翻译结果，面板内容保留标点符号，按原文布局。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-137",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 修复原snapper3主体插件，第7个图标被遮住一半的bug。<br>2.将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。<br>3.ocr与翻译弹窗面板：新增单击选择/取消功能；新增语言翻译结果来回切换功能；新增点复制后，立即关闭面板功能。",
+          "useRawFormat": true
+        }
+      ]
+    }
+  ]
+}

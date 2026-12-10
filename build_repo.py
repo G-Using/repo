@@ -7,6 +7,7 @@
 用法:  python build_repo.py
 """
 import os, io, gzip, bz2, hashlib, tarfile, time, email.utils, sys, json
+import urllib.request
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 DEBS_DIR = os.path.join(REPO_ROOT, "debs")
@@ -77,6 +78,13 @@ SECTION_DISPLAY = {
 # Depiction: 字段（Sileo 原生 depiction，支持标题 / Markdown / 截图表 / 按钮）。
 # 同样是索引层注入，deb 本体不动。
 DEPICTIONS_DIR = "depictions"
+# 第三方 depiction 本地化：包页还没本地介绍页时，把上游 js.json 抓下来、
+# 去掉「分享频道 / 交流群组」这类引流按钮，存成 depictions/<Package>/index.json。
+# 作用范围只限这里列出的域名（别的源不碰），抓过的结果记在缓存里避免每轮重复请求。
+# 想临时关掉：环境变量 NO_DEPICTION_FETCH=1。
+DEPICTION_LOCALIZE_HOSTS = ("axs66.github.io",)
+DEPICTION_STRIP_TEXTS = ("分享频道", "交流群组", "交流群", "群组", "频道")
+DEPICTION_FETCH_CACHE = "depictions/_fetch_cache.json"
 # 包详情页顶部大图：headers/<Package>.jpg 存在，就自动写 header: 字段
 # （Sileo 会在包页顶部铺一张 200pt 高的横幅）。
 HEADERS_DIR = "headers"
@@ -217,6 +225,98 @@ def parse_stanza(text):
             fields[k] = v
             cur = k
     return fields, order
+
+
+# ---------------- 第三方 depiction 本地化（去掉引流按钮） ----------------
+# 有些搬来的包，control 里的 Sileodepiction 指向别人的源，那页里塞着
+# 「✈分享频道 / ✈交流群组」两个大按钮。这里把 JSON 抓成本地副本，只摘掉这类按钮，
+# 其余内容（介绍、截图、详情表）原样保留，然后把字段改指到本源的 depictions/ 目录。
+
+def _depiction_strip(node, removed):
+    if isinstance(node, list):
+        out = []
+        for v in node:
+            if isinstance(v, dict) and "Button" in str(v.get("class") or ""):
+                text = str(v.get("text") or v.get("title") or "").strip()
+                if any(p in text for p in DEPICTION_STRIP_TEXTS):
+                    removed.append(text.strip(" ✈➤»→"))
+                    continue
+            out.append(_depiction_strip(v, removed))
+        return out
+    if isinstance(node, dict):
+        return {k: _depiction_strip(v, removed) for k, v in node.items()}
+    return node
+
+
+def _load_depiction_cache():
+    try:
+        with open(os.path.join(REPO_ROOT, DEPICTION_FETCH_CACHE), "r", encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def _save_depiction_cache(cache):
+    try:
+        p = os.path.join(REPO_ROOT, DEPICTION_FETCH_CACHE)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False, indent=2, sort_keys=True)
+            f.write("\n")
+    except Exception as e:
+        print("      [介绍页] 写缓存失败:", e)
+
+
+_DEPICTION_CACHE = None
+
+
+def localize_depiction(pkg_id, url):
+    """抓上游 depiction -> 去掉引流按钮 -> 写本地；成功返回 True。
+
+    只对 DEPICTION_LOCALIZE_HOSTS 里的域名生效，抓过的记进缓存，避免每轮重建都发请求。
+    网络异常时安静跳过（保留上游字段，索引照常生成）。
+    """
+    global _DEPICTION_CACHE
+    if not pkg_id or not url or not url.startswith("http"):
+        return False
+    if not DEPICTIONS_DIR or os.environ.get("NO_DEPICTION_FETCH"):
+        return False
+    host = url.split("//", 1)[-1].split("/", 1)[0].lower()
+    if DEPICTION_LOCALIZE_HOSTS and not any(
+        host == h or host.endswith("." + h) for h in DEPICTION_LOCALIZE_HOSTS
+    ):
+        return False
+    if _DEPICTION_CACHE is None:
+        _DEPICTION_CACHE = _load_depiction_cache()
+    if str(_DEPICTION_CACHE.get(url) or "").startswith("err"):
+        return False   # 上次就抓不到（多半 404），别每轮重试拖慢构建
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (repo-index-builder)"})
+        doc = json.loads(urllib.request.urlopen(req, timeout=12).read().decode("utf-8"))
+    except Exception as e:
+        _DEPICTION_CACHE[url] = "err:" + type(e).__name__
+        _save_depiction_cache(_DEPICTION_CACHE)
+        print("      [介绍页] 抓取失败", pkg_id, "->", e)
+        return False
+    removed = []
+    doc = _depiction_strip(doc, removed)
+    try:
+        out_dir = os.path.join(REPO_ROOT, DEPICTIONS_DIR, pkg_id)
+        os.makedirs(out_dir, exist_ok=True)
+        with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print("      [介绍页] 写入失败", pkg_id, "->", e)
+        return False
+    _DEPICTION_CACHE[url] = "ok"
+    _save_depiction_cache(_DEPICTION_CACHE)
+    if removed:
+        print("      [介绍页] 本地化", pkg_id, "去掉按钮:", " / ".join(removed))
+    else:
+        print("      [介绍页] 本地化", pkg_id)
+    return True
 
 
 # 文件名里允许保留的字符：
@@ -417,7 +517,17 @@ def main():
         # 只有 sileodepiction / SileoDepiction 才会走原生 JSON depiction 渲染。
         if pkg_id and DEPICTIONS_DIR:
             depo_rel = DEPICTIONS_DIR + "/" + pkg_id + "/index.json"
-            if os.path.isfile(os.path.join(REPO_ROOT, depo_rel)):
+            depo_path = os.path.join(REPO_ROOT, depo_rel)
+            if not os.path.isfile(depo_path):
+                # 还没本地介绍页：如果是外链，试着抓下来去掉引流按钮，存成本地副本
+                ext_url = ""
+                for k in fields:
+                    if k.lower() in ("depiction", "sileodepiction"):
+                        ext_url = fields[k].strip()
+                        break
+                if ext_url and "g-using.github.io" not in ext_url:
+                    localize_depiction(pkg_id, ext_url)
+            if os.path.isfile(depo_path):
                 for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
                     fields.pop(k)
                     if k in order:

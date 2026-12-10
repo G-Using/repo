@@ -1,0 +1,146 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://axs66.github.io/pro/images/Axslogo.png",
+  "tintColor": "#00BFFF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf”字体素材，才能生效。<br>1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）；<br>2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节；<br>3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;<br>4.支持浅色/深色染色强度与深浅模式覆盖;<br>5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节;<br>6.支持五色渐变时间。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 6,
+          "itemSize": "{150, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/bigtime/Screenshot_01.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://axs66.github.io/pro/sileodepiction/bigtime/Screenshot_02.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "A先生",
+          "title": "维护者"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "VCR66T",
+          "title": "微信"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026 年 10 月 16 日",
+          "title": "最后更新日期"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-81",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.优化日期和农历描边逻辑；<br>2.清理沉余代码。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-79",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.支持导入OTF、TTF字体，不同的字体需要单独设置参数，默认参数是基于axs66.otf字体设置的；<br>2.优化描边逻辑，提高分辨率；<br>3.修复部分设备上字体显示异常的bug。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-74",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.重构项目、原插件体积减少40kb；<br>2.新增“描边效果”。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-72",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.新增“五色渐变时间”功能。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-68",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.调整可变字体粗细范围上限；<br>2.修复通知中心上滑后,时间变成系统时间不恢复的bug；<br>3.锁屏时间随通知中心的消息条数，动画自适应平滑过度。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "5.2.0-64",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1.兼容AxsFont全局字体加载插件；<br>2.修复系统日期“农历”被隐藏的bug；<br>3.无视其他插件导致的“系统时间”重叠冲突。",
+          "useRawFormat": true
+        }
+      ]
+    }
+  ]
+}
