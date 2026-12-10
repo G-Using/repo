@@ -1,0 +1,848 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://s1.imagehub.cc/images/2025/02/28/ec9c879b8aa2635ad53708cd241b2cf7.jpeg",
+  "tintColor": "#005970",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "markdown": "## \n- 分屏，不必太复杂，一切从简即可。",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "预览",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 0,
+          "itemSize": "{600, 600}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/04/13/bbd1a6f86f8be8a533e5f6c17a9c28c4.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/02/28/29c895e063c60ca16ba784c7e6fd67b7.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/02/28/0624128fde28a11a3d25b970873dfbf9.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/02/28/8cd5c159062bf7af2c3bb733352f73b3.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/04/05/19b878768c89534d729d5684367e6928.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/04/05/2bfa6ee1523a6edfe206317e1661a5e4.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://s1.imagehub.cc/images/2025/04/05/4b6188d6c77ad3051e3ef73445875d63.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "长按可自由选择",
+          "title": "插件版本"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "iOS 15 - iOS 17.0",
+          "title": "支持系统"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026年5月11日",
+          "title": "最后更新"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0-6\n- 修复控制中心假关闭wifi时，arc重新开启wifi失效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0-5\n- 修复禁用应用universelink选项引发浮窗与前台应用打开异常问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0-4\n- 修复手电筒开启状态读取失败问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0-3\n- 修复通过通知打开浮窗时，横幅通知无法关闭问题（非遗文化传承）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0-2\n- 优化通知唤起浮窗逻辑，减少内存占用\n- 移除外部插件直接调用直达通知，提高稳定性"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0-1\n- 新增固定刘海方向显示隐藏浮窗"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.6.0\n- 修复vpn配置错误导致偶发性安全模式问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.9\n- 新增全屏应用universelink跳转回调结束关闭对应的浮窗"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-9\n- 修复相机权限关闭依旧生效问题\n- 修复iOS17.0分屏调用相机黑屏的情况"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-7\n- 优化底部横条手势事件排除应用选择修改为生效应用选择"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-5\n- 新增侧边小窗手势事件"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-4\n- 新增底部横条手势操作事件，可自行选择将前台应用浮窗或侧边打开\n- 调增点击浮窗外部操作逻辑，可自行选择关闭浮窗或侧边"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-3\n- 修复17.0三屏不显示App"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-2\n- 新增采用浮窗跳转排除应用选项"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8-1\n- 修复来电话出现的跳转小窗问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.8\n- 支持应用各类场景跳转采用浮窗打开"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.7-1\n- 新增关闭弹性效果开关"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.7\n- 彻底修复iOS17.0设备安全模式问题\n- 新增加了悬浮图标仅横屏隐藏选项"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-9\n- 新增侧边小窗与刘海方向安全距离设置\n- 新增arc按钮背景颜色自定义设置\n- 新增浮窗角落点击生效场景设置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-8\n- 新增任务栏浮窗应用快照开关"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-7\n- 修复打开阴影小窗关闭外置键盘会闪的情况（必须打开外置键盘同时收起开关）\n- 修复打开阴影小窗，关闭内置键盘关闭不了小窗的情况"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-6\n- 新增点击浮窗外关闭主浮窗功能。\n- 修复键盘显示一系列问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-5\n- 新增arc工具栏可以将当前应用放置侧边悬浮\r搭配Tie手势也可以"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-4\n- 修改了关闭浮窗的某些逻辑"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-3\n- 浮窗动画重新优化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-2\n- 镜像arc功能回归"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6-1\n- 修复点击通知中心消息打开应用错乱问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.6\n- 修复外部关闭浮窗失效问题\n- 侧边栏应用、浮窗阴影适配暗黑模式\n- 新增浮窗交互接口"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-10\n- 悬浮图标背景修改为毛玻璃效果\n- 侧边栏应用背景修改为毛玻璃效果\n- 新增外部插件关闭浮窗、打开上一次浮窗接口"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-9\n- 外部唤起浮窗默认从屏幕中间显示隐藏\n- 优化搜索应用速度"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-8\n- 修复屏幕旋转问题\n- 可能引发安全模式问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-7\n- 修复屏幕旋转时，屏幕角落出现黑块问题\n- 修复注销时，arc显示异常问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-6\n- 优化arc二维码、扫码逻辑，避免前台打开应用与之一样时引发的问题\n- 优化屏幕旋转动画偶发卡顿问题\n- 修复arc二维码、扫码打开方式与arc打开应用方式不一致问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-5\n- 优化arc逻辑，起始位置不再受自定义与屏幕边距的影响"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-4\n- 修复arc录屏开关无法关闭直播录制状态\n- 新增键盘震动功能，自行取舍，建议使用系统自带键盘不要开启"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-3\n- 修复部分机型安全模式问题\n- 修复iPad上屏幕倒置时，呼出操控台显示异常问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-2\n- 修复锁屏时未重置arc状态而引发的部分问题\n- 降低arc唤起浮窗线程压力"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5-1\n- 修复偶性取消手势后无法恢复问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.5\n- 修改arc手势误触逻辑，调整为移动时判断是否在触控区域且方向朝内。如果触发arc区域手势，则会取消其它手指触控。（理论上arc设置50最大触控范围，也不影响角落点击了）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-9\n- 修复外置键盘背景显示异常问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-8\n- 修复使用浮窗分享文件时，异常显示外置键盘背景问题\n- 优化内置键盘显示逻辑"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-7\n- 新增重置悬浮图标位置按钮\n- arc工具栏新增关机、重启、清理后台任务栏应用操作按钮"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-6\n- arc工具栏新增打开通知中心按钮\n- 修复打开浮窗时，未能及时刷新角标问题\n- 修复arc应用打开方式为全屏打开时，横屏丢失固定浮窗打开逻辑"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-5\n- arc工具栏新增定位服务、二维码、扫一扫操作（二维码、扫一扫可自行选择微信或者支付宝，开关位置自行翻找）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-4\n- 支持外部唤起arc，但外部不能控制arc左右方向，方向由分屏arc逻辑为主（望悉知）\n- 修复arc部分配置丢失热更新效果"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-3\n- 支持调节arc灵敏度"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-2\n- 支持调节arc与屏幕边缘相隔距离\n- 支持自定义arc工具栏按钮颜色"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4-1\n- 完全移除外部唤起arc\n- 修复锁屏来电、文件分享造成无法触控问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.4\n- arc动画调整\n- arc工具新增开启标识\n- 移除arc按钮背景颜色\n- 新增arc层级数量\n- 修复热更新对浮窗布局影响问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-11\n- 修复打开arc锁屏后导致滑动不了的情况（比如接电话，锁屏关机）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-10\n- 侧边栏区分竖屏、横屏高度设置\n- 增加触控震动开关\n- 新增阴影设置\n- 动画调整，操作逻辑有变更，自行探索\n- （留意设置⚠️标注，部分是正常现象，不要大惊小怪）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-9\n- 修复外部唤出arc触控失效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-8\n- 优化呼出arc、操控台操作逻辑，允许在多指操作下识别角落区域"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-7\n- 修复通知横幅打开浮窗，后续全屏打开失败问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-6\n- 新增点击调度主屏角落事件"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-5\n- 修复浮窗阴影设置失效问题\n- 新增不自动布局开关"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-4\n- 新增浮窗角落触控区域调节，详细说明有标注，系统底部横条优先级很高，如果底部用不了就用顶部"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-3\n- 新增支持拖拽到底部全屏打开应用"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-2\n- 修复侧边栏卡住问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3-1\n- 修复点击通知造成注销问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.3\n- 更换分屏图标\n- 新增侧边栏应用（依附于悬浮图标）\n- 优化浮窗动画，秉持从哪呼出，回哪去\n- 移除图钉、浮窗背景\n- 浮窗多窗口操作(调度)具体操作自行查看设置研究"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2-6\n- 修复操控台快捷菜单背景触控问题\n- 修复操控台app列表部分应用快捷菜单缺失问题\n- 修复操控台app快捷菜单横屏显示异常问题\n- 操控台搜索app面板按照中文拼音排列"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2-5\n- 修复拖动全屏打开应用失效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2-4\n- 优化内存，修复部分应用分屏时安全模式问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2-3\n- 搜索app呼出方式新增手势呼出\n- 新增搜索app列表支持长按快捷菜单功能\n- 移除镜像arc功能\n- 优化部分性能"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2-2\n- 支持点击通知横幅打开浮窗（横幅功能入口已挪至浮窗设置之中，不在原来其它杂项位置处）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2-1\n- 优化下拉横幅通知逻辑（已完善）\n- 修复悬浮图标在总开关关闭情况下依旧显示问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.2\n- 下拉通知支持打开对应的消息界面（已测试QQ可以，微信还不行）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.1-1\n- 优化悬浮图标显示逻辑，防止进入桌面出现短暂位置闪跳问题\n- 优化读取配置速度"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.1\n- 新增还原、备份、导出、导入、恢复配置功能\n- 调整判断暗黑模式逻辑，防止开启自动暗黑模式失效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-12\n- 支持实时搜索app\n- 分离快捷按钮启动浮窗开关\n- 修改关闭浮窗时关闭相机逻辑，调整为进入桌面、通知中心关闭"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-11\n- 浮窗打开时，同步暗黑、高亮模式\n- 新增自定义快捷按钮启动浮窗开关\n- 修复arc已选择工具栏按钮排序显示异常问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-10\n- 修复下拉结束录屏通知打开应用失败问题\n- 修复前台打开系统相机应用时，通过arc打开浮窗造成相机闪退问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-9\n- 新增桌面图标长按快捷项启动浮窗功能（只受全局总开关影响）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-8\n- 修复iOS15设备呼不了arc问题还有乌贼手势联动"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-7\n- 浮窗、小窗启动时，添加快照至后台任务栏"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-6\n- 修复偶发性记录浮窗位置失效问题（换了记录方式，先前存储的位置信息不再读取，首次打开是默认位置，是正常现象）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-5\n- 修改了一些逻辑，如果还是安全模式，那只能找别人去看看他们插件了"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-4\n- 修复悬浮角标数字为0时，依旧显示问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-3\n- 修复三屏位置不能实时更新问题\n- 当外置键盘显示时，屏幕旋转时、外部插件唤起浮窗时隐藏键盘"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-2\n- 修复拖拽全屏打开浮窗应用恢复未拖拽时位置"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0-1\n- 防止切换外置键盘为键盘内弹出，平铺逻辑依旧生效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.5.0\n- 新增横屏平铺键盘功能（目前不稳定，后续可能优化，或者割舍）\n- 修复总开关关闭时，相机权限依旧生效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-7\n- 修复开关ARC隐藏安全模式问题\n- 修复ARC图标不居中问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-6\n- 优化截图隐藏ARC和悬浮图标逻辑，避免与其他应用冲突，调整为仅在截图或录屏时隐藏，不影响正常操作\n- 优化外部插件唤起浮窗和ARC的逻辑，确保在功能关闭时不会误触发"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-5\n- 修复切换键盘时，搜索界面持续上升问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-4\n- 新增竖屏键盘弹起时，是否避免搜索app视图被键盘遮挡功能（需要自行开启开关）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-3\n- 新增拖动外置键盘功能（仅横屏）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-2\n- 修复从配置界面返回桌面，再次打开设置闪退问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9-1\n- 修复横屏内置键盘放大中，下拉消息导致小窗缩小的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.9\n- 修复浮窗应用为相机时，且全屏打开相机造成误杀问题\n- 新增外置键盘收起时，同时关闭浮窗功能"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-9\n- 修复浮窗应用为相机时，且全屏打开相机造成误杀问题（暂未修复）\n- 修复iOS 15配置页面加载异常问题（已修复）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-8\n- 修复横屏浮窗最大化内置键盘放大不生效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-7\n- 尝试修复长时间不注销导致收不到通知横幅的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-6\n- 修复桌面图标开关关闭后，dock栏仍然生效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-5\n- 新增横竖屏键盘内外弹出控制\n- 修复横屏浮窗，浮窗内弹出键盘拖动浮窗时，造成错位问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-4\n- 修复了ARC打开浮窗应用会闪一下的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-3\n- 修复了浮窗应用没通知的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-2\n- 修复了图钉模式下当前应用再打开当前应用就会直接卡住的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8-1\n- 新增浮窗阴影自定义调节\n- 修复浮窗固定屏幕中心打开，仅竖屏生效\n- 修复总开关关闭时，悬浮图标依旧显示问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.8\n- 修复微信来通知外置键盘收回问题，修复长按微信消息、QQ消息外置键盘收回问题\n- 优化部分逻辑，防止部分机型锁屏闹钟安全模式"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.7-1\n- 修复相机不及时关闭问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.7\n- 修复记录悬浮图标位置、浮窗位置、浮窗大小、上一次打开的应用失效问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.6-2\n- 截图隐藏ARC、隐藏悬浮图标功能"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.6-1\n- 修复启动图显示异常问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.4.6\n- 释放了部分内存，不知道还卡不卡\n- 改了浮窗加载动画，调整为应用启动图，不过部分应用的启动图很奇怪，想要改需要自己去Filza里面改"
+        }
+      ]
+    }
+  ]
+}

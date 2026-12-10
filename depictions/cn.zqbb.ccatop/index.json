@@ -1,0 +1,93 @@
+{
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "插件简介",
+      "views": [
+        {
+          "text": "打赏咖啡,动力十足",
+          "openExternal": true,
+          "action": "https://qr.alipay.com/tsx04145vhyndjemxi7efbf",
+          "class": "DepictionButtonView"
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件版本",
+                  "textColor": "#777",
+                  "margins": "{16,0,8,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "2.3.3",
+                  "fontWeight": "semibold",
+                  "fontSize": 16,
+                  "usePadding": false
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "维护者",
+                  "textColor": "#777",
+                  "margins": "{16,0,8,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "zqbb",
+                  "fontWeight": "semibold",
+                  "fontSize": 16,
+                  "usePadding": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "spacing": 10,
+          "class": "DepictionSpacerView"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLabelView",
+          "fontSize": 12,
+          "text": "Process Viewer for iOS GUI,增加一些小功能."
+        },
+        {
+          "class": "DepictionLabelView",
+          "fontSize": 13,
+          "text": " - 弹窗可以复制内容"
+        },
+        {
+          "class": "DepictionLabelView",
+          "fontSize": 13,
+          "text": " - 如果是/开头,可以filza打开"
+        },
+        {
+          "class": "DepictionLabelView",
+          "fontSize": 13,
+          "text": " - 首页长按进程复制进程名"
+        },
+        {
+          "useSpacing": true,
+          "class": "DepictionMarkdownView",
+          "useRawFormat": true,
+          "markdown": "<small style=\"color: #aaa; font-size: 10pt;\">&copy; 2023-2026 zqbb</small><style>body { text-align: center; }</style>"
+        }
+      ],
+      "class": "DepictionStackView"
+    }
+  ],
+  "class": "DepictionTabView"
+}
