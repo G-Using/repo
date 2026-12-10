@@ -7746,6 +7746,24 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/i
 
 Package: com.gusing.dockpager
 Name: Dock多页
+Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.7.57
+Installed-Size: 1088
+Filename: debs/com.gusing.dockpager_1.7.57_iphoneos-arm64.deb
+Size: 208628
+MD5sum: 0d85cbfd2083af109475184383980dee
+SHA1: 25142f6ffd203bd9347a9a0b71ebb8206956e34a
+SHA256: 1b89021d4c2f9b095388435f13673d0a86841a9bad8e46be939602ffbdceb212
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
+
+Package: com.gusing.dockpager
+Name: Dock多页
 Version: 1.7.57
 Architecture: iphoneos-arm64e
 Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
