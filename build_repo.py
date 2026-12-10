@@ -557,6 +557,9 @@ def main():
                                 order.remove(k)
                         print("      [介绍页] 去掉无效字段:", pkg_id, "->", ext_url[:40])
             if os.path.isfile(depo_path):
+                # 补齐「插件信息 / 软件源」两块：加了自定义 depiction 之后 Sileo 就不再
+                # 自动画那张详情表了，这里手动补上，保证每个插件页都够详细。
+                ensure_detail_block(depo_path, fields)
                 for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
                     fields.pop(k)
                     if k in order:
@@ -720,3 +723,102 @@ if __name__ == "__main__":
     main()
 
 
+
+
+# ---------------- 包页「插件信息 / 软件源」详情块 ----------------
+# Sileo 对「没有自定义 depiction」的包会自动渲染一张详情表（包 ID / 版本 / 架构 /
+# 作者 / 依赖 / 分类 / 大小，再加 源名称 / 源地址 / 访问源主页）。一旦包上有自定义
+# depiction，这张表就不出现了，页面反而变简陋。所以这里把同样的信息补进本地介绍页：
+# 顶部「插件信息」表 + 末尾「软件源」块，和 Sileo 原生页一个样。
+
+def _human_size(n):
+    try:
+        v = float(n)
+    except (TypeError, ValueError):
+        return ""
+    for unit in ("B", "KB", "MB", "GB"):
+        if v < 1024 or unit == "GB":
+            return ("%d %s" % (v, unit)) if unit == "B" else ("%.1f %s" % (v, unit))
+        v /= 1024.0
+    return ""
+
+
+def _oneline(value):
+    return " ".join(str(value or "").split())
+
+
+def _detail_blocks(fields):
+    def row(title, text):
+        text = _oneline(text)
+        if not text:
+            return None
+        return {"class": "DepictionTableTextView", "title": title, "text": text}
+
+    author = _oneline(fields.get("Author") or fields.get("Maintainer"))
+    maint = _oneline(fields.get("Maintainer"))
+    rows = [
+        row("包 ID", fields.get("Package")),
+        row("版本", fields.get("Version")),
+        row("适用架构", fields.get("Architecture")),
+        row("作者", author),
+    ]
+    if maint and maint != author:
+        rows.append(row("维护者", maint))
+    rows += [
+        row("完整依赖", fields.get("Depends")),
+        row("分类", fields.get("Section")),
+        row("包大小", _human_size(fields.get("Size"))),
+    ]
+    info = [{"class": "DepictionHeaderView", "title": "插件信息",
+             "useBoldText": True, "useBottomMargin": False}]
+    info += [r for r in rows if r]
+    info.append({"class": "DepictionSpacerView", "spacing": 10})
+
+    source = [
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionSpacerView", "spacing": 12},
+        {"class": "DepictionHeaderView", "title": "软件源",
+         "useBoldText": True, "useBottomMargin": False},
+        row("源名称", REPO_NAME),
+        row("源地址", REPO_BASE_URL),
+        {"class": "DepictionButtonView", "text": "访问软件源主页",
+         "action": REPO_BASE_URL, "openExternal": 1},
+        {"class": "DepictionSpacerView", "spacing": 8},
+    ]
+    return info, source
+
+
+def ensure_detail_block(path, fields):
+    """给本地介绍页补 插件信息 / 软件源 两块；已有就跳过（幂等）。"""
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            doc = json.load(f)
+    except Exception as e:
+        print("      [详情] 读取失败，跳过:", path, e)
+        return False
+    if "插件信息" in json.dumps(doc, ensure_ascii=False):
+        return False
+    info, source = _detail_blocks(fields)
+    if len(info) <= 1:
+        return False
+    views = None
+    tabs = doc.get("tabs")
+    if isinstance(tabs, list) and tabs and isinstance(tabs[0], dict):
+        if not isinstance(tabs[0].get("views"), list):
+            tabs[0]["views"] = []
+        views = tabs[0]["views"]
+    elif isinstance(doc.get("views"), list):
+        views = doc["views"]
+    else:
+        return False
+    views[:0] = info + [{"class": "DepictionSeparatorView"}]
+    views.extend(source)
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print("      [详情] 写入失败:", path, e)
+        return False
+    print("      [详情] 已补插件信息:", os.path.basename(os.path.dirname(path)))
+    return True
