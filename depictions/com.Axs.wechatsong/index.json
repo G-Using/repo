@@ -9,6 +9,59 @@
       "tabname": "描述",
       "views": [
         {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.Axs.wechatsong"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "2.5.6"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "A"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "Axs"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑦ 微信增强"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "69.8 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "markdown": "微信点歌封面自定义。⚠️点歌能不能用和插件没有关系，和两个插件的接口有关系。⚠️此插件只是修改封面信息。",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
@@ -82,6 +135,39 @@
           "class": "DepictionTableTextView",
           "text": "2025 年 9 月 19 日",
           "title": "最后更新"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
         }
       ]
     },

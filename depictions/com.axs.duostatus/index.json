@@ -9,6 +9,54 @@
       "tabname": "描述",
       "views": [
         {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.axs.duostatus"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "5.2.0-119"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Axs <qiaozhani000@163.com>"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate, preferenceloader"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑩ Axs 精选"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "65.7 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "状态栏信号/网络/电量三合一圆环图标。<br>1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式；<br>2.全部取自系统真实数据，实时刷新；<br>3.苹果官方Duo真正的动画特效;<br>4.支持自定义元素的尺寸/位移/线宽/配色等参数，改动即时生效；<br>5.支持ios15.0~17.3.1系统；<br>6.兼容电话助手。",
           "useRawFormat": true
@@ -63,6 +111,39 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
         }
       ]
     },
