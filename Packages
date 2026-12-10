@@ -796,7 +796,6 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.aimpro/index.j
 
 Package: com.Axs.alwaysdark
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: AlwaysDark
 Depends: mobilesubstrate, preferenceloader, com.spark.libsparkapplist
 Description: 运行特定的应用程序始终处于黑暗/光模式
@@ -805,7 +804,6 @@ Section: ③ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.2.3
 Icon: https://axs66.github.io/pro/icon/alwaysdark.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/alwaysdark/js.json
 Filename: debs/com.Axs.alwaysdark_1.2.3_iphoneos-arm64.deb
 Size: 37740
 MD5sum: 92e391aac18f89242c179b97f5ac1b6d
@@ -1233,8 +1231,6 @@ Maintainer: Axs
 Author: Anubis
 Section: ⑫ 其他插件
 Depends: mobilesubstrate, preferenceloader
-Depiction: https://axs66.github.io/pro
-SileoDepiction: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/json/boardswipe/boardswipe.json
 Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/boardswipe/icon.png
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -1339,9 +1335,7 @@ Description: 电话助手授权版本,此版本仅限ios16系统，无根设备�
 Depends: firmware (>= 15.0), preferenceloader, com.opa334.libsandy
 Architecture: iphoneos-arm64
 Author: xybp888
-Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/callassist.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/callassist/js.json
 Filename: debs/com.Axs.callassist16_2.3.9_iphoneos-arm64.deb
 Size: 3104644
 MD5sum: 3cfb7e64b8679a2da7fbe4f1504c0770
@@ -1560,7 +1554,6 @@ SHA256: 9adf3434e1f82b3b139041c68ad5bc97781389c49b60f1d319bb64a0bc7897b6
 
 Package: com.Axs.centerswitcherlabels
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: CenterSwitcherLabels 标题居中
 Description: Centers the label and app icon in the iOS app switcher for a cleaner look.将标签和应用程序图标置于iOS App Switcher中，以使外观更干净。
 Author: Korboy
@@ -1570,7 +1563,6 @@ Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 168
 Icon: https://axs66.github.io/pro/icon/centerswitcherlabels.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/centerswitcherlabels/js.json
 Filename: debs/com.Axs.centerswitcherlabels_0.0.1_iphoneos-arm64.deb
 Size: 4628
 MD5sum: 8d2a4ed53dd9a88700a61ad7360495db
@@ -1637,10 +1629,8 @@ Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Author: A
 Homepage: https://axs66.github.io/pro
-Depiction: https://alist.138686.xyz
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/cilizhai.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/cilizhai/js.json
 Filename: debs/com.Axs.cilizhai_0.1-1_iphoneos-arm64.deb
 Size: 177668
 MD5sum: c81e36669accb7a95ede410033a199f2
@@ -1877,7 +1867,6 @@ Package: com.Axs.daynightswitch
 Name: DayNightSwitch日月开关
 Depends: firmware (>= 14.0), mobilesubstrate
 Description: Add some style to your switches
-Depiction: https://axs66.github.io/pro
 Maintainer: Axs
 Author: Finn Gaida
 Section: ⑫ 其他插件
@@ -1885,7 +1874,6 @@ Architecture: iphoneos-arm64
 Version: 1.2
 Installed-Size: 584
 Icon: https://axs66.github.io/pro/icon/daynightswitch.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/daynightswitch/js.json
 Filename: debs/com.Axs.daynightswitch_1.2_iphoneos-arm64.deb
 Size: 69156
 MD5sum: 75497760f4178a3a871f92f2239ba535
@@ -2189,7 +2177,6 @@ SHA256: 99153dac29a40ee53a33cf2b0769ef4729482903e0fb509ad6a235b4702c7fa7
 
 Package: com.Axs.eqe
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: EQE均衡器
 Version: 2.2.24
 Architecture: iphoneos-arm64
@@ -2198,7 +2185,6 @@ Description: 系统范围的参数均衡器
 Author: Reed Weichler
 Section: ⑫ 其他插件
 Icon: https://axs66.github.io/pro/icon/eqe.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/eqe/js.json
 Filename: debs/com.Axs.eqe_2.2.24_iphoneos-arm64.deb
 Size: 7943168
 MD5sum: 278db803b67fc7c5158ef847b7d6abe7
@@ -2591,7 +2577,6 @@ SHA256: eeb4f6373cdde20e94a3047563944b49d3e1de24eb8c05298d7e374a94ec9db0
 
 Package: com.Axs.hapticalert
 Maintainer: Axd
-Depiction: https://axs66.github.io/pro
 Section: ⑫ 其他插件
 Architecture: iphoneos-arm64
 Version: 0.0.2
@@ -2600,7 +2585,6 @@ Description: 触觉反馈。
 Name: Haptic Alert触感
 Author: pxcex
 Icon: https://axs66.github.io/pro/icon/hapticalert.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/hapticalert/js.json
 Filename: debs/com.Axs.hapticalert_0.0.2_iphoneos-arm64.deb
 Size: 3240
 MD5sum: 552fc55d4ba85940681c2471d5ff7a6e
@@ -3112,7 +3096,6 @@ Priority: optional
 Depends: firmware (>= 8.0)
 Description: App notification library.
 Homepage: https://axs66.github.io/pro
-Depiction: https://repo.138686.xyz
 Sponsor: Axs
 Icon: file:///var/jb/Library/IconRepo/phattrienn1.png
 Maintainer: Axs
@@ -3652,12 +3635,10 @@ Maintainer: Axs
 Author: SHTM
 Section: ⑫ 其他插件
 Depends: mobilesubstrate (>= 0.9.5000)
-Depiction: https://axs66.github.io/pro
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 8756
 Icon: https://axs66.github.io/pro/icon/neowave16.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/neowave16/js.json
 Filename: debs/com.Axs.neowave16_1.0.0_iphoneos-arm64.deb
 Size: 495456
 MD5sum: adfbf29de1dc464b3f0f66628ff147e4
@@ -3887,7 +3868,6 @@ SHA256: 7a8adf07a38d5c73c776c0c058778f48e29d29afc7089e56145d3a5cd200b178
 
 Package: com.Axs.prokeys
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: ProKeys键盘特效
 Depends: mobilesubstrate, preferenceloader, ws.hbang.common, ws.hbang.alderis, firmware (>= 15.0)
 Architecture: iphoneos-arm64
@@ -3896,7 +3876,6 @@ Author: Justin Proulx
 Section: ③ 系统增强
 Version: 1.1.2
 Icon: https://axs66.github.io/pro/icon/prokeys.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/prokeys/js.json
 Filename: debs/com.Axs.prokeys_1.1.2_iphoneos-arm64.deb
 Size: 94212
 MD5sum: f7975428a2f5a700ea69c659b457210c
@@ -4744,7 +4723,6 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.storeswitcher2
 
 Package: com.Axs.strongerfi12
 Maintainer: Axs
-Depiction: https://alist.138686.xyz
 Name: StrongerFi12自动切换WiFi
 Depends: firmware (>=11.0), mobilesubstrate, preferenceloader, com.axs.xinamine
 Conflicts: net.tateu.strongerfi
@@ -4754,7 +4732,6 @@ Author: tateu
 Section: ③ 系统增强
 Version: 1.0.1
 Icon: https://axs66.github.io/pro/icon/strongerfi12.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/strongerfi12/js.json
 Filename: debs/com.Axs.strongerfi12_1.0.1_iphoneos-arm64.deb
 Size: 54500
 MD5sum: e45960ea5a113a051ce0f7db2fafd08e
@@ -4902,14 +4879,12 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.tapticboard/in
 
 Package: com.Axs.textyle3
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: Textyle 3
 Depends: mobilesubstrate, firmware (>=15.0), com.opa334.altlist
 Description: 快速设计任何文本
 Author: Ryan Nair
 Section: ⑫ 其他插件
 Icon: https://axs66.github.io/pro/icon/textyle3.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/textyle3/js.json
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 588
@@ -4965,12 +4940,10 @@ Description: 温控
 Depends: mobilesubstrate
 Maintainer: Axs
 Section: ③ 系统增强
-Depiction: https://axs66.github.io/pro
 Architecture: iphoneos-arm64
 Version: 0.0.3-1
 Installed-Size: 168
 Icon: https://axs66.github.io/pro/icon/thermalpatcher.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/thermalpatcher/js.json
 Filename: debs/com.Axs.thermalpatcher_0.0.3-1_iphoneos-arm64.deb
 Size: 6296
 MD5sum: 6b026d01ed649d75a13520fe703ff051
@@ -5457,10 +5430,8 @@ Priority: optional
 Architecture: iphoneos-arm64
 Author: Jan
 Homepage: https://trollstore.yourepo.com/
-Depiction: https://axs66.github.io/pro
 Maintainer: Axs
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/wechat/js.json
 Filename: debs/com.Axs.wechat_1.1.5_iphoneos-arm64.deb
 Size: 599432
 MD5sum: 55c86b6123d68458546551eedd6b8fe9
@@ -5580,7 +5551,6 @@ Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: 自定义控制中心边宽宽度及圆角弧度！
 Homepage: https://alist.138686.xyz
-Depiction: https://axs66.github.io/pro
 Sponsor: thebigboss.org
 Maintainer: Axs
 Author: CydiaGeek
@@ -5589,7 +5559,6 @@ Tag: purpose::extension
 Installed-Size: 388
 dev: lucaluca86
 Icon: https://axs66.github.io/pro/icon/whiteccborders.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/whiteccborders/js.json
 Filename: debs/com.Axs.whiteccborders_1.0.0_iphoneos-arm64.deb
 Size: 44008
 MD5sum: c90a9e73ece6f5e5700920655dbd2969
@@ -5818,7 +5787,6 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.yuanjiao/index
 
 Package: com.Axs.zaire
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: Zaire
 Description: 在存储页面中显示已安装应用的数量
 Author: Luki
@@ -5827,7 +5795,6 @@ Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 0.9.0
 Icon: https://axs66.github.io/pro/icon/zaire.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/zaire/js.json
 Filename: debs/com.Axs.zaire_0.9.0_iphoneos-arm64.deb
 Size: 5332
 MD5sum: f3f969790335e60d12650b7bdd10cb37
@@ -6030,7 +5997,6 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.HBWechatHelper.ail
 
 Package: com.anthopak.quickprefs-rootless
 Maintainer: Axs
-Depiction: https://axs66.github.io/pro
 Name: QuickPrefs
 Description: Quickly access settings prefs from 3D Touch Menu
 Section: ⑫ 其他插件
@@ -6040,7 +6006,6 @@ Architecture: iphoneos-arm64
 Version: 1.3.5
 Installed-Size: 1052
 Icon: https://axs66.github.io/pro/icon/quickprefs.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/quickprefs/js.json
 Filename: debs/com.anthopak.quickprefs-rootless_1.3.5_iphoneos-arm64.deb
 Size: 476996
 MD5sum: 48056a0b8dd2523bacb856be205a4602
@@ -9243,7 +9208,6 @@ Architecture: iphoneos-arm64
 Version: 2.0.2
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.muirey03.libimagepicker, firmware (>= 15.0)
 Description: Minimal design without compromise
-Depiction: https://axs66.github.io/pro
 Name: Akara
 Icon: https://img.chariz.cloud/icon/akara/icon@3x.png
 Filename: debs/com.trifecta.akara_2.0.2_iphoneos-arm64.deb
@@ -9469,13 +9433,11 @@ Name: TransLux 翻译
 Description: iOS高级翻译集成，支持OCR（调试BUILD，增强日志记录）。在所有应用程序的文本选择菜单中添加翻译按钮。包括Snapper 3集成，用于图像OCR和翻译。支持谷歌、百度、ModernMT、微软翻译引擎和有道、Yandex OCR引擎。具有可定制的UI、应用程序白名单。🔥由Axs源汉化🔥
 Author: AnubisTweaks
 Maintainer: anubistweaks
-Depiction: https://axs66.github.io/pro
 Section: ⑫ 其他插件
 Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.altlist (>= 1.0.4)
 Architecture: iphoneos-arm64
 Version: 1.1.0
 Icon: https://axs66.github.io/pro/icon/translux.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/translux/js.json
 Filename: debs/eg.anubistweaks.translux_1.1.0_iphoneos-arm64.deb
 Size: 374348
 MD5sum: 46fdb1c1e79e84e84db3f877191c721f
