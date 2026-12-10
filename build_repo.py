@@ -542,14 +542,16 @@ def main():
                         ext_url = fields[k].strip()
                         break
                 if ext_url and "g-using.github.io" not in ext_url:
-                    if localize_depiction(pkg_id, ext_url) == "dead":
-                        # 上游那页已经 404：留着只会让 Sileo 打开一个加载失败的空白页，
-                        # 干脆去掉字段，让客户端回落到 control 里的 Description。
+                    st = localize_depiction(pkg_id, ext_url)
+                    if st == "dead" or not ext_url.lower().startswith(("http://", "https://")):
+                        # 上游那页已经 404（或 control 里写的根本不是 URL，是「Axs」这种垃圾值）：
+                        # 留着只会让 Sileo 打开一个加载失败的空白页，干脆去掉字段，
+                        # 让客户端回落到 control 里的 Description。
                         for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
                             fields.pop(k)
                             if k in order:
                                 order.remove(k)
-                        print("      [介绍页] 去掉死链字段:", pkg_id)
+                        print("      [介绍页] 去掉无效字段:", pkg_id, "->", ext_url[:40])
             if os.path.isfile(depo_path):
                 for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
                     fields.pop(k)
