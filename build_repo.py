@@ -294,8 +294,6 @@ def localize_depiction(pkg_id, url):
     cached = _DEPICTION_CACHE.get(url)
     if cached == "dead":
         return "dead"     # 上次已确认上游没有这页，不必每轮再探
-    if cached == "badjson":
-        return "fail"     # 上次返回的不是 depiction JSON（比如给的是网页），别反复试
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (repo-index-builder)"})
         raw = urllib.request.urlopen(req, timeout=12).read()
@@ -311,9 +309,15 @@ def localize_depiction(pkg_id, url):
     try:
         doc = json.loads(raw.decode("utf-8"))
     except Exception as e:
-        _DEPICTION_CACHE[url] = "badjson"
-        _save_depiction_cache(_DEPICTION_CACHE)
-        print("      [介绍页] 不是 JSON，跳过", pkg_id, "->", e)
+        # 不是 JSON：多半是老式网页 depiction。有些包 control 里直接指向源的首页，
+        # 那页上就挂着「分享频道 / 交流群组」入口——这种情况按引流页处理，去掉字段。
+        text = raw.decode("utf-8", "replace")
+        if any(p in text for p in DEPICTION_STRIP_TEXTS):
+            _DEPICTION_CACHE[url] = "dead"
+            _save_depiction_cache(_DEPICTION_CACHE)
+            print("      [介绍页] 网页版引流页，去掉字段", pkg_id, "->", url)
+            return "dead"
+        print("      [介绍页] 不是 JSON，保留原样", pkg_id, "->", type(e).__name__)
         return "fail"
     removed = []
     doc = _depiction_strip(doc, removed)
