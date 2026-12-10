@@ -9,54 +9,6 @@
       "tabname": "描述",
       "views": [
         {
-          "class": "DepictionHeaderView",
-          "title": "插件信息",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包 ID",
-          "text": "xc.lzsxcl.o2pro"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "18.9.18-1"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "适用架构",
-          "text": "iphoneos-arm64"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "作者",
-          "text": "lzsxcl"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "完整依赖",
-          "text": "mobilesubstrate, preferenceloader, firmware (>= 14.0)"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "分类",
-          "text": "⑥ 分屏多任务"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包大小",
-          "text": "12.7 MB"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 10
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "markdown": "插件介绍：02Pro包含付费功能和免费功能，集中在同一个deb文件中。</br></br>一. 免费功能介绍：来电视频。</br>  1. 系统电话、微信CK语音均可生效。</br>  2. 设置位于插件底部实验室。</br>  3. 其他免费功能会逐步开放。</br></br>二. 付费功能介绍：包含多种分屏模式、极限模式（小窗）、灵动岛通知交互、ios18跑马灯等等。</br>1. 付费功能需提供udid绑定设备，一机一码。</br>2.付费功能很多，可能存在与其他插件冲突，导致安全模式，需要自行排查。</br></br>三. 其他说明：</br>1. 付费功能，用户根据自身需求自行考虑，可查看下方图片上的二维码联系作者本人，自行沟通。</br>2. 本源上传仅为个人备份使用。",
           "useRawFormat": true,
           "class": "DepictionMarkdownView"
@@ -146,39 +98,6 @@
           "class": "DepictionTableTextView",
           "text": "2026 年 4 月 9 日",
           "title": "最后更新"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 12
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "软件源",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源名称",
-          "text": "光A`guang"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源地址",
-          "text": "https://g-using.github.io/repo/"
-        },
-        {
-          "class": "DepictionButtonView",
-          "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     },

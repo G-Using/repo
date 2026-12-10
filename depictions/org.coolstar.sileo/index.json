@@ -9,59 +9,6 @@
       "tabname": "描述",
       "views": [
         {
-          "class": "DepictionHeaderView",
-          "title": "插件信息",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包 ID",
-          "text": "org.coolstar.sileo"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "5.2.0-18"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "适用架构",
-          "text": "iphoneos-arm64"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "作者",
-          "text": "Amy While & Axs"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "维护者",
-          "text": "Axs"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "完整依赖",
-          "text": "firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "分类",
-          "text": "⑩ Axs 精选"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包大小",
-          "text": "2.7 MB"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 10
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "class": "DepictionMarkdownView",
           "markdown": "在 v2.5.1 原版基础上增加一些实用功能：<br>1.新增自动保存插件包、直接下载 deb、指定deb版本下载；<br>2.新增插件包大小显示；<br>3.移除原版插件中不生效的屏蔽更新，采用新的屏蔽更新逻辑。",
           "useRawFormat": true
@@ -116,39 +63,6 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 12
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "软件源",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源名称",
-          "text": "光A`guang"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源地址",
-          "text": "https://g-using.github.io/repo/"
-        },
-        {
-          "class": "DepictionButtonView",
-          "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     },

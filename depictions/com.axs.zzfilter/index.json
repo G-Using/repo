@@ -9,54 +9,6 @@
       "tabname": "描述",
       "views": [
         {
-          "class": "DepictionHeaderView",
-          "title": "插件信息",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包 ID",
-          "text": "com.axs.zzfilter"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "5.2.0-8"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "适用架构",
-          "text": "iphoneos-arm64"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "作者",
-          "text": "Axs <qiaozhani000@163.com>"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "完整依赖",
-          "text": "mobilesubstrate (>= 0.9.5000)"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "分类",
-          "text": "⑩ Axs 精选"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包大小",
-          "text": "62.3 KB"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 10
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "class": "DepictionMarkdownView",
           "markdown": "转转筛选助手。<br>1.先输入需要搜索的商品名称，进入页面后，长按悬浮球（或点击悬浮图标中「开始爬取」）自动抓取全数据；<br>2.可按机型/电池/系统版本/成色/内存筛选；<br>3.支持单条复制链接、单条打开详情页与一键复制全部链接 。",
           "useRawFormat": true
@@ -111,39 +63,6 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 12
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "软件源",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源名称",
-          "text": "光A`guang"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源地址",
-          "text": "https://g-using.github.io/repo/"
-        },
-        {
-          "class": "DepictionButtonView",
-          "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     },

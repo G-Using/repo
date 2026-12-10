@@ -9,59 +9,6 @@
       "tabname": "描述",
       "views": [
         {
-          "class": "DepictionHeaderView",
-          "title": "插件信息",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包 ID",
-          "text": "com.tencent.themebox"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "3.0.8"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "适用架构",
-          "text": "iphoneos-arm64"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "作者",
-          "text": "Mao"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "维护者",
-          "text": "Axs"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "完整依赖",
-          "text": "mobilesubstrate (>= 0.9.5000)"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "分类",
-          "text": "⑦ 微信增强"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包大小",
-          "text": "9.3 MB"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 10
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "class": "DepictionMarkdownView",
           "markdown": "主题盒子-微信美化插件                                                                                                                                                                 一个微信插件文本转语音以及点歌朋友圈一键点赞等诸多功能（发送网络语录舔狗日记骂人等文案或者4K原图手绘壁纸等，抢私聊红包，自定义信息尾巴，自定义拍一拍 百变小尾巴 实时尾巴时间等功能",
           "useRawFormat": true
@@ -120,39 +67,6 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 12
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "软件源",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源名称",
-          "text": "光A`guang"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源地址",
-          "text": "https://g-using.github.io/repo/"
-        },
-        {
-          "class": "DepictionButtonView",
-          "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     },

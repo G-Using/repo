@@ -9,54 +9,6 @@
       "tabname": "描述",
       "views": [
         {
-          "class": "DepictionHeaderView",
-          "title": "插件信息",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包 ID",
-          "text": "com.Axs.yuanjiao"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "1.8.6-END"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "适用架构",
-          "text": "iphoneos-arm64"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "作者",
-          "text": "Axs"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "完整依赖",
-          "text": "mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "分类",
-          "text": "⑩ Axs 精选"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包大小",
-          "text": "628.0 KB"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 10
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "class": "DepictionMarkdownView",
           "markdown": "功能介绍：<br>1.圆角位置包括：全局头像旋转、聊天界面(图片、视频、引用、长按消息、文件、红包、音乐、小程序、公众号、聊天记录、定位、名片、收藏、对话时间、群置顶等等)、消息列表界面（左滑、右滑），相册、会话、朋友圈、视频号等各种界面的圆角。<br>2.横幅通知：粒子动画，视频特效等。<br>3.底栏：动画特效（支持png、gif格式）。<br>4.我的页面顶栏：粒子动画；静态图片(jpg、png格式)；动态图片(gif、MOV、MP4格式)的玩法；粒子可以叠加。头像、微信名字、微信号均可以自定义（比如隐藏，大小，位置等等，特别是位置可以按坐标体系调整）。  <br>4.付费插件 9.9 授权，添加微信CIA239授权。",
           "useRawFormat": true
@@ -139,39 +91,6 @@
         {
           "class": "DepictionSpacerView",
           "spacing": 16
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 12
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "软件源",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源名称",
-          "text": "光A`guang"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "源地址",
-          "text": "https://g-using.github.io/repo/"
-        },
-        {
-          "class": "DepictionButtonView",
-          "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     },

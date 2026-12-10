@@ -6,7 +6,7 @@
 纯 Python，无需 dpkg。支持 control.tar.{gz,xz,zst}。
 用法:  python build_repo.py
 """
-import os, io, gzip, bz2, hashlib, tarfile, time, email.utils, sys, json
+import os, io, gzip, bz2, hashlib, shutil, tarfile, time, email.utils, sys, json
 import urllib.request
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -589,6 +589,18 @@ def main():
     if debs and not stanzas:
         print("!! 所有 deb 都解析失败，保留旧索引，不写入")
         raise SystemExit(1)
+
+    # 清理孤儿介绍页：deb 已经从 debs/ 删掉了，depictions/<包名>/ 还留着就一并删掉，
+    # 免得源里挂着一堆没人引用的页面。
+    if DEPICTIONS_DIR:
+        live_pkgs = {(f.get("Package") or "").strip() for f, _ in stanzas}
+        depo_root = os.path.join(REPO_ROOT, DEPICTIONS_DIR)
+        if os.path.isdir(depo_root):
+            for name in sorted(os.listdir(depo_root)):
+                path = os.path.join(depo_root, name)
+                if os.path.isdir(path) and name not in live_pkgs:
+                    shutil.rmtree(path, ignore_errors=True)
+                    print("  [清理] 删除孤儿介绍页:", name)
 
     out_blocks = []
     for fields, order in stanzas:
