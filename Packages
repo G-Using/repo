@@ -126,6 +126,21 @@ MD5sum: 2680e6be895a458f5079657555a7e778
 SHA1: b4d21de92e825b9649a965d7e7641063dd6bb100
 SHA256: 77966a3da144eab9236bf041687c25beb52f27575277766cada07023d1fe951b
 
+Package: com.huami.WCPulse
+Name: WCPulse
+Version: 1.8-1
+Description: WCPulse
+Maintainer: huami
+Author: huami
+Section: ⑦ 微信增强
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Filename: debs/WCPulse_1.8-1-arm64e.deb
+Size: 3313374
+MD5sum: 6b30b790ce9121ea719c22cbe8fd13e5
+SHA1: 050c7c960c48dc04973e44f0afb741a2f49a2a0b
+SHA256: 197044b28f232fd1ddf5e3b4968ea205133913032e96c54103009f63a43ed516
+
 Package: com.huamidev.xhsnative.roothide
 Name: XHSNative (Roothide)
 Description: 为小红书提供悬浮液态玻璃底栏、顶栏、笔记与视频控件玻璃效果，支持底栏标签排序、隐藏及玻璃不透明度调节。
