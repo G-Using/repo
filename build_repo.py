@@ -717,13 +717,6 @@ def main():
     print(f"\n完成：共 {len(stanzas)} 个包。已生成/更新 Packages / Packages.gz / Packages.bz2 / Release。")
 
 
-if __name__ == "__main__":
-    if "--check" in sys.argv:
-        raise SystemExit(0 if check_release() else 1)
-    main()
-
-
-
 
 # ---------------- 包页「插件信息 / 软件源」详情块 ----------------
 # Sileo 对「没有自定义 depiction」的包会自动渲染一张详情表（包 ID / 版本 / 架构 /
@@ -822,3 +815,10 @@ def ensure_detail_block(path, fields):
         return False
     print("      [详情] 已补插件信息:", os.path.basename(os.path.dirname(path)))
     return True
+
+if __name__ == "__main__":
+    if "--check" in sys.argv:
+        raise SystemExit(0 if check_release() else 1)
+    main()
+
+
