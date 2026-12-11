@@ -609,9 +609,8 @@ def build_depiction_doc(pkg_id, fields):
         views.append({"class": "DepictionSeparatorView"})
         views.append({"class": "DepictionHeaderView", "title": "提示"})
         views.append({"class": "DepictionMarkdownView", "useSpacing": True, "markdown": notes})
-    views.append({"class": "DepictionSpacerView", "spacing": 8})
-    views.append({"class": "DepictionTableButtonView", "title": "访问我的源主页",
-                  "action": REPO_BASE_URL, "openExternal": True})
+    # 源主页入口统一交给下面「软件源」块里的「访问软件源主页」按钮。
+    # 这里再放一行「访问我的源主页」会和它重复，Sileo 页面上看起来像两个一样的入口。
     views.extend(source)
     return {
         "class": "DepictionTabView",
@@ -1025,7 +1024,7 @@ def _detail_blocks(fields):
         row("源名称", REPO_NAME),
         row("源地址", REPO_BASE_URL),
         {"class": "DepictionButtonView", "text": "访问软件源主页",
-         "action": REPO_BASE_URL, "openExternal": 1},
+         "action": REPO_BASE_URL},
         {"class": "DepictionSpacerView", "spacing": 8},
     ]
     return info, source
