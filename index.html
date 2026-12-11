@@ -136,14 +136,14 @@
   </div>
 
   <div class="alt">
-    <h2>备用地址</h2>
+    <h2>备用源地址</h2>
     <div class="card">
       <div class="add">
         <div class="src">
           <code id="src-mirror">https://fastly.jsdelivr.net/gh/G-Using/repo@main/</code>
           <button class="copy" onclick="copySrc('src-mirror', this)">复制</button>
         </div>
-        <p class="hint" style="margin-bottom:0">主地址打不开时（例如 github.io 访问不畅）换用这个，内容完全一致。</p>
+        <p class="hint" style="margin-bottom:0">github.io 打不开时，把它当第二个源加进 Sileo 用。别在浏览器里直接点开——jsDelivr 不给超过 50 MB 的仓库列目录，会显示「Package size exceeded…」，但不影响 Sileo 读索引、下插件。镜像会滞后几小时，刚发的包可能暂时刷不出来。</p>
       </div>
     </div>
   </div>
