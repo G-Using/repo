@@ -93,16 +93,6 @@
           "markdown": "降级会覆盖当前版本，重要数据先备份。App Store 签名变化后老版本可能装不上。"
         },
         {
-          "class": "DepictionSpacerView",
-          "spacing": 8
-        },
-        {
-          "class": "DepictionTableButtonView",
-          "title": "访问我的源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": true
-        },
-        {
           "class": "DepictionSeparatorView"
         },
         {
@@ -128,8 +118,7 @@
         {
           "class": "DepictionButtonView",
           "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
+          "action": "https://g-using.github.io/repo/"
         },
         {
           "class": "DepictionSpacerView",

@@ -93,16 +93,6 @@
           "markdown": "来路有争议（作者互相指责抄袭），只做备份收录，出问题自行卸载。"
         },
         {
-          "class": "DepictionSpacerView",
-          "spacing": 8
-        },
-        {
-          "class": "DepictionTableButtonView",
-          "title": "访问我的源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": true
-        },
-        {
           "class": "DepictionSeparatorView"
         },
         {
@@ -128,8 +118,7 @@
         {
           "class": "DepictionButtonView",
           "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
+          "action": "https://g-using.github.io/repo/"
         },
         {
           "class": "DepictionSpacerView",

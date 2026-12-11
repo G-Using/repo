@@ -86,16 +86,6 @@
           "markdown": "先在 **设置 → 控制中心** 添加该模块，再点模块名称右侧进入插件设置。"
         },
         {
-          "class": "DepictionSpacerView",
-          "spacing": 8
-        },
-        {
-          "class": "DepictionTableButtonView",
-          "title": "访问我的源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": true
-        },
-        {
           "class": "DepictionSeparatorView"
         },
         {
@@ -121,8 +111,7 @@
         {
           "class": "DepictionButtonView",
           "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
+          "action": "https://g-using.github.io/repo/"
         },
         {
           "class": "DepictionSpacerView",

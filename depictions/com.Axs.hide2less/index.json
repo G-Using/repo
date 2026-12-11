@@ -93,16 +93,6 @@
           "markdown": "转换后部分插件可能仍不兼容，无效就卸载。"
         },
         {
-          "class": "DepictionSpacerView",
-          "spacing": 8
-        },
-        {
-          "class": "DepictionTableButtonView",
-          "title": "访问我的源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": true
-        },
-        {
           "class": "DepictionSeparatorView"
         },
         {
@@ -128,8 +118,7 @@
         {
           "class": "DepictionButtonView",
           "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
+          "action": "https://g-using.github.io/repo/"
         },
         {
           "class": "DepictionSpacerView",
