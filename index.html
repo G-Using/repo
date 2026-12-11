@@ -67,30 +67,6 @@
   .note li + li { margin-top: 7px; }
   .note li::marker { color: var(--sub); }
 
-  /* 加源 */
-  .add { padding: 16px; }
-  .src { display: flex; align-items: center; gap: 8px; }
-  .src code {
-    flex: 1 1 auto; min-width: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 13px; color: var(--link); background: rgba(120,120,128,.12);
-    border-radius: 8px; padding: 9px 10px; overflow: auto; white-space: nowrap;
-    scrollbar-width: none;
-  }
-  .src code::-webkit-scrollbar { display: none; }
-  .btn {
-    display: block; margin-top: 12px; text-align: center; text-decoration: none;
-    background: var(--accent); color: #fff; font-weight: 600; font-size: 16px;
-    padding: 13px; border-radius: 10px;
-  }
-  .btn:active { opacity: .8; }
-  .copy {
-    flex: 0 0 auto; border: 0; background: rgba(120,120,128,.16); color: var(--text);
-    font-size: 14px; padding: 9px 14px; border-radius: 8px; font-family: inherit;
-  }
-  .copy:active { opacity: .7; }
-  .hint { margin: 12px 16px 4px; font-size: 13px; color: var(--sub); }
-  .alt { margin-top: 14px; }
-  .alt h2 { margin-top: 0; }
   footer { margin: 26px 4px 0; font-size: 12px; color: var(--sub); text-align: center; line-height: 1.7; }
 </style>
 </head>
@@ -123,58 +99,7 @@
     </div>
   </div>
 
-  <h2>在 Sileo 里添加</h2>
-  <div class="card">
-    <div class="add">
-      <div class="src">
-        <code id="src-primary">https://g-using.github.io/repo/</code>
-        <button class="copy" onclick="copySrc('src-primary', this)">复制</button>
-      </div>
-      <a class="btn" href="sileo://source/https://g-using.github.io/repo/">用 Sileo 一键添加</a>
-      <p class="hint">添加后下拉刷新，就能看到并安装我发布的 tweak / 插件。</p>
-    </div>
-  </div>
-
-  <div class="alt">
-    <h2>备用源地址</h2>
-    <div class="card">
-      <div class="add">
-        <div class="src">
-          <code id="src-mirror">https://fastly.jsdelivr.net/gh/G-Using/repo@main/</code>
-          <button class="copy" onclick="copySrc('src-mirror', this)">复制</button>
-        </div>
-        <p class="hint" style="margin-bottom:0">github.io 打不开时，把它当第二个源加进 Sileo 用。别在浏览器里直接点开——jsDelivr 不给超过 50 MB 的仓库列目录，会显示「Package size exceeded…」，但不影响 Sileo 读索引、下插件。镜像会滞后几小时，刚发的包可能暂时刷不出来。</p>
-      </div>
-    </div>
-  </div>
-
   <footer>光A`guang · 越狱源<br>Arch: iphoneos-arm64 / iphoneos-arm64e</footer>
 </div>
-
-<script>
-function copySrc(id, btn) {
-  var text = document.getElementById(id).textContent.trim();
-  var done = function () {
-    var old = btn.textContent;
-    btn.textContent = '已复制';
-    setTimeout(function () { btn.textContent = old; }, 1500);
-  };
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
-  } else {
-    fallbackCopy(text, done);
-  }
-}
-function fallbackCopy(text, done) {
-  var ta = document.createElement('textarea');
-  ta.value = text;
-  ta.style.position = 'fixed';
-  ta.style.opacity = '0';
-  document.body.appendChild(ta);
-  ta.select();
-  try { document.execCommand('copy'); done(); } catch (e) {}
-  document.body.removeChild(ta);
-}
-</script>
 </body>
 </html>
