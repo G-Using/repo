@@ -792,6 +792,8 @@ def main():
             if AUTO_DEPICTION and pkg_id:
                 ensure_depiction(depo_path, pkg_id, fields)
             if os.path.isfile(depo_path):
+                # 去重：老页面里那行「访问我的源主页」和「软件源」块里的按钮重复
+                strip_dup_source_link(depo_path)
                 # 补齐「插件信息 / 软件源」两块：加了自定义 depiction 之后 Sileo 就不再
                 # 自动画那张详情表了，这里手动补上，保证每个插件页都够详细。
                 ensure_detail_block(depo_path, fields)
@@ -1028,6 +1030,59 @@ def _detail_blocks(fields):
         {"class": "DepictionSpacerView", "spacing": 8},
     ]
     return info, source
+
+
+def strip_dup_source_link(path):
+    """修掉介绍页里重复的源主页入口（幂等）。
+
+    老版本生成器在「软件源」块之外又加了一行 DepictionTableButtonView
+    「访问我的源主页」，加上块里的「访问软件源主页」按钮，Sileo 页面上就是
+    两个一模一样的入口。这里把那一行连同它前面的占位删掉；顺手把按钮上的
+    openExternal 去掉，让它走内嵌浏览器而不是跳出 Sileo。
+    """
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            doc = json.load(f)
+    except Exception:
+        return False
+    views = None
+    tabs = doc.get("tabs")
+    if isinstance(tabs, list) and tabs and isinstance(tabs[0], dict):
+        if isinstance(tabs[0].get("views"), list):
+            views = tabs[0]["views"]
+    elif isinstance(doc.get("views"), list):
+        views = doc["views"]
+    if views is None:
+        return False
+    changed = False
+    kept = []
+    for v in views:
+        if not isinstance(v, dict):
+            kept.append(v)
+            continue
+        if v.get("class") == "DepictionTableButtonView" and "源主页" in str(v.get("title") or ""):
+            # 连带清掉紧贴在前面的纯占位（老模板：spacer 8 -> 按钮 -> 分隔线）
+            if kept and isinstance(kept[-1], dict) \
+                    and kept[-1].get("class") == "DepictionSpacerView":
+                kept.pop()
+            changed = True
+            continue
+        if "openExternal" in v:
+            v.pop("openExternal", None)
+            changed = True
+        kept.append(v)
+    if not changed:
+        return False
+    views[:] = kept
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print("      [详情] 写入失败:", path, e)
+        return False
+    print("      [详情] 去掉重复的源主页入口:", os.path.basename(os.path.dirname(path)))
+    return True
 
 
 def ensure_detail_block(path, fields):
