@@ -1,0 +1,117 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.Axs.cracklock"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.4"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "7513"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate (>= 0.9.5000), preferenceloader"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑫ 其他插件"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "1.1 MB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "熄屏幻术（FadeCraft）—— 十六种熄屏动画（碎屏 / 像素消散 / 百叶窗 / 信号故障 / CRT 关机 / 竖条翻牌 / 旋涡吸入 / 灰烬升腾 / 风沙吹散 / 条带垂落 / 波纹扭曲 / 方块散开 / 螺旋甩出 / 漆皮剥落 / 灯管熄灭 / 烟尘飘散），每种可单独调参。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "安装与使用"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；如果界面没有任何变化，注销一次（respring）再看效果。\n- 适用架构：**iphoneos-arm64（无根 / rootless 越狱）**。架构不匹配的包装不上，或者装上也不加载。\n- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}

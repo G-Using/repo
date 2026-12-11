@@ -1,0 +1,141 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.axs.appdowngrade"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "5.2.0-19"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Axs"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑩ Axs 精选"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "50.8 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "桌面版的 App 降级工具：把已经装好的应用降到旧版本，不用连电脑、不用 iTunes。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 以独立 App 形式运行，桌面直接打开\n- 内置版本列表，选中即可下载并覆盖安装\n- 适合降级到插件适配过的旧版本"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "安装与使用"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；如果界面没有任何变化，注销一次（respring）再看效果。\n- 适用架构：**iphoneos-arm64（无根 / rootless 越狱）**。架构不匹配的包装不上，或者装上也不加载。\n- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "提示"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "降级会覆盖当前版本，重要数据先备份。App Store 签名变化后老版本可能装不上。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}

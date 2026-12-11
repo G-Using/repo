@@ -1,0 +1,134 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.Axs.bettercc"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.0.55"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Miguelaka95"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "Axs"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate, firmware (>= 14), ws.hbang.common (>= 1.17), com.opa334.ccsupport"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "④ 控制中心"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "145.1 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "自定义控制中心：隐形模块、重排连接开关、改模块大小、加天气小组件。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 新增隐形模块（不放东西也能占位）\n- 重新排列连接类开关\n- 调整模块尺寸，加入天气小组件"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "设置"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "路径：**设置 → 控制中心**（模块添加）→ 插件自带面板（样式调整）。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.opa334.libsandy"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.1.6-4"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "opa334"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "① 越狱必备"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "19.1 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "libSandy 给系统进程和用户 App 安全地扩展沙盒。需要访问其他 App 容器、跨 App 读写文件的插件（部分文件管理、备份、注入类插件）依赖它。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 为指定进程授予可控的沙盒例外权限\n- 不需要关掉整个沙盒，也不影响系统完整性"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "安装与使用"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；如果界面没有任何变化，注销一次（respring）再看效果。\n- 这是越狱环境的基础组件，**不要卸载**——卸载后所有依赖它的插件会一起失效。\n- 适用架构：**iphoneos-arm64e（隐根 RootHide 专用）**。架构不匹配的包装不上，或者装上也不加载。\n- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "提示"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "被依赖的底层库，卸载后依赖它的插件会直接失效。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}

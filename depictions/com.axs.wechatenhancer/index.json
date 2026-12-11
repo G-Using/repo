@@ -1,0 +1,129 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.axs.wechatenhancer"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.0-45"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Axs"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate (>= 0.9.5000)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑦ 微信增强"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "93.9 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "一个简单的微信插件。功能介绍：。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 1.钱途无限：支持群聊和私聊红包自动接收，可配置延迟和黑名单\n- 2.消息拦截：拦截并显示被撤回的消息内容，屏蔽指定群聊或联系人的消息\n- 3.游戏作弊：支持石头剪刀布和骰子游戏作弊\n- 4.步数修改：修改微信运动步数\n- 5.虚拟定位：修改朋友圈定位位置\n- 6.插件修改：自定义修改插件名称及版本"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "安装与使用"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；如果界面没有任何变化，注销一次（respring）再看效果。\n- 只注入微信（com.tencent.xin），装完**从后台划掉微信再重新打开**才生效。微信更新大版本后插件常会失效，等作者适配。\n- 适用架构：**iphoneos-arm64（无根 / rootless 越狱）**。架构不匹配的包装不上，或者装上也不加载。\n- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}

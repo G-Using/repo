@@ -1,0 +1,129 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.qingye.dock"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "4.9.1.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "清野"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "⑫ 其他插件"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "117.0 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "多页 Dock：多页 Dock。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 多页 Dock 把 iPhone 底部 Dock 扩展为可分页的托盘，所有项目仍由 SpringBoard 原生管理：拖入的文件夹会从主屏幕真正移出并保存，点击即可在 Dock 内打开\n- 页面与布局：每页图标数可调（自动 4 个，最多 6 个），最多 10 页、按需自动新增；左右滑动切页，页码小圆点可隐藏；图标对齐主屏幕列宽，保持原生 Dock 观感\n- 文件夹与拖放：抖动编辑模式下把主屏幕文件夹拖到 Dock 的任意一页，拖入后从桌面移除、真正进入 Dock 并由系统保存；支持拖动到边缘时翻页，最后一页满后自动出现空白页\n- 文件夹显示首个图标：开启后 Dock 里的文件夹直接显示其中第一个 App 的图标，替代九宫格预览；文件夹移回桌面会自动恢复原来的九宫格样式\n- 动画与交互：七种切页动画（滚动、滑动、立方体、翻转、卡片、淡入淡出、缩放）；可开启拖动时边缘翻页；可设置按 Home 键或启动 App 后回到第一页\n- 设置与维护：设置 → 多页 Dock 提供总开关、每页图标数、切页动画、隐藏页码点、浮动 Dock 每页数量与恢复 Dock；内置诊断报告与重启桌面按钮，重启后自动恢复多出来的 Dock 图标\n- ……共 16 项功能，详见上方描述"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "安装与使用"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；如果界面没有任何变化，注销一次（respring）再看效果。\n- 适用架构：**iphoneos-arm64e（隐根 RootHide 专用）**。架构不匹配的包装不上，或者装上也不加载。\n- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "访问我的源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}
