@@ -54,7 +54,6 @@
         },
         {
           "text": "打赏咖啡,动力十足",
-          "openExternal": true,
           "action": "https://qr.alipay.com/tsx04145vhyndjemxi7efbf",
           "class": "DepictionButtonView"
         },
@@ -159,8 +158,7 @@
         {
           "class": "DepictionButtonView",
           "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
+          "action": "https://g-using.github.io/repo/"
         },
         {
           "class": "DepictionSpacerView",

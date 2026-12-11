@@ -76,16 +76,6 @@
           "markdown": "只在 **Telegram 12.9.3 + iOS 16.5** 实测有效，其它版本可能无效。\n\n- **rootless 版**：无根越狱，iOS 15 及以上\n- **rootful 版**：有根越狱\n\n无效就把它删掉，不要硬留着。"
         },
         {
-          "class": "DepictionSpacerView",
-          "spacing": 8
-        },
-        {
-          "class": "DepictionTableButtonView",
-          "title": "访问我的源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": true
-        },
-        {
           "class": "DepictionSeparatorView"
         },
         {
@@ -111,8 +101,7 @@
         {
           "class": "DepictionButtonView",
           "text": "访问软件源主页",
-          "action": "https://g-using.github.io/repo/",
-          "openExternal": 1
+          "action": "https://g-using.github.io/repo/"
         },
         {
           "class": "DepictionSpacerView",
