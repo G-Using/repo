@@ -88,6 +88,15 @@ DEPICTION_FETCH_CACHE = "depictions/_fetch_cache.json"
 # 包详情页顶部大图：headers/<Package>.jpg 存在，就自动写 header: 字段
 # （Sileo 会在包页顶部铺一张 200pt 高的横幅）。
 HEADERS_DIR = "headers"
+# 自动介绍页：没有 depictions/<Package>/index.json 的包，按 control + descriptions.json
+# 现场生成一套（插件信息 / 简介 / 主要功能 / 使用说明 / 软件源），
+# 保证源里每个插件都有详细介绍页，不再出现「只有一行描述」的裸页。
+# descriptions.json 里人工写的文案优先级最高；没写的就按原有描述自动成文。
+AUTO_DEPICTION = True
+DESCRIPTIONS_FILE = "descriptions.json"
+# 自动生成过的介绍页清单（存在这个文件里的包，重建时会按最新文案刷新）。
+# 手工写的 / 从上游本地化来的介绍页不在清单里，永远不被覆盖。
+AUTO_REGISTRY = "_auto.json"
 # =======================================================
 
 # 可视化配置：仓库根目录的 _manager.json（由「源管理器.app」写入）。
@@ -446,6 +455,229 @@ def check_release():
     return ok
 
 
+import re
+
+ARCH_TEXT = {
+    "iphoneos-arm64": "iphoneos-arm64（无根 / rootless 越狱）",
+    "iphoneos-arm64e": "iphoneos-arm64e（隐根 RootHide 专用）",
+    "iphoneos-arm": "iphoneos-arm（传统有根 / rootful 越狱）",
+    "all": "全架构（all）",
+}
+
+# 按分类补一条「怎么用」的提示，避免自动生成的介绍页只有一句空话。
+# <Name> 会被替换成该包的显示名。
+SECTION_HINTS = {
+    "① 越狱必备": "这是越狱环境的基础组件，**不要卸载**——卸载后所有依赖它的插件会一起失效。",
+    "② 我的出品": "",
+    "③ 系统增强": "全局注入型插件，主要作用于 SpringBoard / 系统 App，装完注销一次生效。",
+    "④ 控制中心": "这类插件分两种用法：能在「设置 → 控制中心」模块列表里加进去，就加模块后点名称右侧的 ⓘ 调参数；"
+                  "纯美化型的装完注销即可，不需要额外开关。",
+    "⑤ 灵动岛": "需要**自带灵动岛**的机型（iPhone 14 Pro 及以上 / 15 / 16 全系）；"
+               "非灵动岛机型只有部分插件支持强开。",
+    "⑥ 分屏多任务": "装完从屏幕边缘滑出、或在 App 内按描述里的手势 / 控制中心按钮触发分屏。",
+    "⑦ 微信增强": "只注入微信（com.tencent.xin），装完**从后台划掉微信再重新打开**才生效。"
+                 "微信更新大版本后插件常会失效，等作者适配。",
+    "⑧ 触摸录屏": "录屏 / 触摸反馈类插件，装完直接录屏就能看到效果。",
+    "⑨ 主题美化": "美化类插件，装完注销生效；部分素材需要配合 SnowBoard 一类的主题引擎使用。",
+    "⑩ Axs 精选": "",
+    "⑪ 破解解锁": "用法：先在 App Store 装好官方 App 并登录，再装本包。App 更新到大版本后插件可能失效，等作者更新。",
+    "⑫ 其他插件": "",
+    "⑬ 应用与工具": "独立 App / 工具类插件，装完直接在桌面或多任务里打开使用。",
+    "⑭ 破解插件": "用法：先装官方 App 并登录，再装本包。App 更新后可能失效。",
+}
+
+
+def load_descriptions():
+    """读 descriptions.json —— 人工撰写的包介绍（键 = Package 名）。"""
+    path = os.path.join(REPO_ROOT, DESCRIPTIONS_FILE)
+    if not os.path.isfile(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            d = json.load(f)
+        if isinstance(d, dict):
+            d.pop("__comment", None)
+            return d
+    except Exception as e:
+        print("[介绍] descriptions.json 解析失败，忽略:", e)
+    return {}
+
+
+CURATED_DESC = load_descriptions()
+if CURATED_DESC:
+    print(f"[介绍] {DESCRIPTIONS_FILE}: {len(CURATED_DESC)} 个包有人工文案")
+
+
+def _clauses(text):
+    parts = re.split(r"[、，,：:；;。！!？?]", text)
+    return [p.strip(" 　-*·") for p in parts if p.strip(" 　-*·")]
+
+
+def _auto_content(desc, name):
+    """把 control 里那段描述整理成「一段简介 + 若干功能点」，只拆不编。"""
+    lines = [ln.strip(" -·*\t") for ln in desc.split("\n") if ln.strip(" -·*\t")]
+    if not lines:
+        return "", []
+    feats = []
+    if len(lines) > 1:
+        intro = lines[0].rstrip("。.")
+        feats.extend(lines[1:])
+        text = intro
+        if len(_clauses(text)) < 3:
+            head = intro.rstrip("。. ")
+            if head and head[-1] not in "。.！!？?":
+                head += "。"
+            return head, [f.rstrip("。.") for f in feats][:6]
+    else:
+        text = lines[0]
+
+    sents = [s.strip() for s in re.split(r"[。！!？?；;]", text) if s.strip()]
+    if len(sents) > 1:
+        intro = sents[0]
+        feats.extend(sents[1:])
+    else:
+        cl = _clauses(text)
+        if len(cl) >= 3:
+            head = cl[0]
+            intro = (name + "：" + head) if (name and len(head) < 26) else head
+            feats.extend(cl[1:])
+        else:
+            intro = text
+    total = len(feats)
+    feats = [f.rstrip("。. ") for f in feats if len(f) >= 4]
+    if total > 6 and len(feats) > 6:
+        feats = feats[:6] + [f"……共 {total} 项功能，详见上方描述"]
+    feats = [(f[:110] + "…") if len(f) > 110 else f for f in feats]
+    intro = intro.rstrip("。. ")
+    if intro and intro[-1] not in "。.！!？?":
+        intro += "。"
+    return intro, feats[:7]
+
+
+def _usage_md(fields, name):
+    arch = (fields.get("Architecture") or "").strip()
+    arch_txt = ARCH_TEXT.get(arch, arch or "未知")
+    name = name or fields.get("Package") or "插件"
+    lines = [
+        "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；"
+        "如果界面没有任何变化，注销一次（respring）再看效果。",
+    ]
+    hint = SECTION_HINTS.get((fields.get("Section") or "").strip(), "")
+    if hint:
+        lines.append("- " + hint.replace("<Name>", name))
+    lines.append(f"- 适用架构：**{arch_txt}**。架构不匹配的包装不上，或者装上也不加载。")
+    lines.append("- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。")
+    return "\n".join(lines)
+
+
+def _pkg_content(pkg_id, fields):
+    cur = CURATED_DESC.get(pkg_id) or {}
+    desc = (fields.get("Description") or "").strip()
+    auto_intro, auto_feats = _auto_content(desc, fields.get("Name"))
+    intro = (cur.get("intro") or "").strip() or auto_intro
+    feats = cur.get("features")
+    if feats is None:
+        feats = auto_feats
+    sections = [[str(t), str(md)] for t, md in (cur.get("sections") or [])]
+    has_usage = any(any(w in t for w in ("使用", "安装", "设置")) for t, _ in sections)
+    if not has_usage:
+        sections.append(["安装与使用", _usage_md(fields, fields.get("Name"))])
+    notes = (cur.get("notes") or "").strip()
+    return intro, [f for f in feats if str(f).strip()], sections, notes
+
+
+def build_depiction_doc(pkg_id, fields):
+    intro, feats, sections, notes = _pkg_content(pkg_id, fields)
+    info, source = _detail_blocks(fields)
+    views = list(info)
+    views.append({"class": "DepictionSeparatorView"})
+    if intro:
+        views.append({"class": "DepictionMarkdownView", "useSpacing": True, "markdown": intro})
+    if feats:
+        views.append({"class": "DepictionSeparatorView"})
+        views.append({"class": "DepictionHeaderView", "title": "主要功能"})
+        views.append({
+            "class": "DepictionMarkdownView", "useSpacing": True,
+            "markdown": "\n".join("- " + f for f in feats),
+        })
+    for title, md in sections:
+        if not md.strip():
+            continue
+        views.append({"class": "DepictionHeaderView", "title": title})
+        views.append({"class": "DepictionMarkdownView", "useSpacing": True, "markdown": md})
+    if notes:
+        views.append({"class": "DepictionSeparatorView"})
+        views.append({"class": "DepictionHeaderView", "title": "提示"})
+        views.append({"class": "DepictionMarkdownView", "useSpacing": True, "markdown": notes})
+    views.append({"class": "DepictionSpacerView", "spacing": 8})
+    views.append({"class": "DepictionTableButtonView", "title": "访问我的源主页",
+                  "action": REPO_BASE_URL, "openExternal": True})
+    views.extend(source)
+    return {
+        "class": "DepictionTabView",
+        "minVersion": "0.1",
+        "tabs": [{"tabname": "介绍", "class": "DepictionStackView", "views": views}],
+    }
+
+
+_AUTO_SET = None
+
+
+def _auto_registry_path():
+    return os.path.join(REPO_ROOT, DEPICTIONS_DIR, AUTO_REGISTRY)
+
+
+def _load_auto_registry():
+    global _AUTO_SET
+    if _AUTO_SET is None:
+        try:
+            with open(_auto_registry_path(), "r", encoding="utf-8") as f:
+                d = json.load(f)
+            _AUTO_SET = set(d.get("packages") or [])
+        except Exception:
+            _AUTO_SET = set()
+    return _AUTO_SET
+
+
+def save_auto_registry(live_pkgs=None):
+    """把自动生成清单写回磁盘（排序 + 只写变化，保证构建可复现）。"""
+    s = _load_auto_registry()
+    if live_pkgs is not None:
+        s &= set(live_pkgs)      # 包已经不在源里了，清单里也去掉
+    payload = (json.dumps({"packages": sorted(s)}, ensure_ascii=False,
+                          indent=2, sort_keys=True) + "\n").encode("utf-8")
+    path = _auto_registry_path()
+    old = open(path, "rb").read() if os.path.exists(path) else b""
+    if payload == old:
+        return False
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "wb") as f:
+        f.write(payload)
+    return True
+
+
+def ensure_depiction(depo_path, pkg_id, fields):
+    """没有本地介绍页就生成一个；自己生成的则按最新文案刷新。
+
+    手工写的 / 从上游本地化来的介绍页不在 _auto.json 清单里，永不被覆盖。
+    """
+    reg = _load_auto_registry()
+    exists = os.path.isfile(depo_path)
+    if exists and pkg_id not in reg:
+        return False
+    doc = build_depiction_doc(pkg_id, fields)
+    new = (json.dumps(doc, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    if exists and open(depo_path, "rb").read() == new:
+        reg.add(pkg_id)
+        return False
+    os.makedirs(os.path.dirname(depo_path), exist_ok=True)
+    with open(depo_path, "wb") as f:
+        f.write(new)
+    reg.add(pkg_id)
+    print("      [介绍页] " + ("已刷新" if exists else "自动生成") + ": " + pkg_id)
+    return True
+
+
 def main():
     if not os.path.isdir(DEBS_DIR):
         os.makedirs(DEBS_DIR)
@@ -556,6 +788,10 @@ def main():
                             if k in order:
                                 order.remove(k)
                         print("      [介绍页] 去掉无效字段:", pkg_id, "->", ext_url[:40])
+            # 还是没有介绍页：按 descriptions.json + control 现场生成一套，
+            # 保证每个包都有和「Dock多页」一样的详细介绍页。
+            if AUTO_DEPICTION and pkg_id:
+                ensure_depiction(depo_path, pkg_id, fields)
             if os.path.isfile(depo_path):
                 # 补齐「插件信息 / 软件源」两块：加了自定义 depiction 之后 Sileo 就不再
                 # 自动画那张详情表了，这里手动补上，保证每个插件页都够详细。
@@ -601,6 +837,8 @@ def main():
                 if os.path.isdir(path) and name not in live_pkgs:
                     shutil.rmtree(path, ignore_errors=True)
                     print("  [清理] 删除孤儿介绍页:", name)
+        if AUTO_DEPICTION and save_auto_registry(live_pkgs):
+            print("  [介绍页] 更新自动生成清单", AUTO_REGISTRY)
 
     out_blocks = []
     for fields, order in stanzas:
