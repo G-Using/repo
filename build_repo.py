@@ -6,7 +6,7 @@
 纯 Python，无需 dpkg。支持 control.tar.{gz,xz,zst}。
 用法:  python build_repo.py
 """
-import os, io, gzip, bz2, hashlib, shutil, tarfile, time, email.utils, sys, json
+import os, io, gzip, bz2, hashlib, shutil, tarfile, time, email.utils, sys, json, re
 import urllib.request
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -394,6 +394,42 @@ def rename_dirty_debs(debs_dir):
         existing.add(new)
         renamed.append((f, new))
     return renamed
+
+
+HOME_STAT_RE = re.compile(r'(data-repo-stat="(?:packages|sections)"[^>]*>)([^<]*)(?=<)')
+
+
+def refresh_home_stats(stanzas):
+    """把源主页（index.html）里「收录插件 / 分类」的数字更新成当前索引的真实值。
+
+    HTML 里写成 <span data-repo-stat="packages">510</span>，这里只替换标签中间
+    的数字，别的字节一个都不动；数字没变就不写盘（保持构建可复现）。
+    """
+    path = os.path.join(REPO_ROOT, "index.html")
+    if not os.path.isfile(path):
+        return False
+    counts = {
+        "packages": len({(f.get("Package") or "").strip() for f, _ in stanzas
+                         if (f.get("Package") or "").strip()}),
+        "sections": len({(f.get("Section") or "").strip() for f, _ in stanzas
+                         if (f.get("Section") or "").strip()}),
+    }
+
+    def sub(m):
+        key = "packages" if 'stat="packages"' in m.group(1) else "sections"
+        return m.group(1) + str(counts[key])
+
+    try:
+        old = open(path, "r", encoding="utf-8").read()
+    except Exception:
+        return False
+    new = HOME_STAT_RE.sub(sub, old)
+    if new == old:
+        return False
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(new)
+    print(f"  [主页] 更新统计：{counts['packages']} 个插件 / {counts['sections']} 个分类")
+    return True
 
 
 def check_release():
@@ -906,6 +942,9 @@ def main():
     # 只有包列表或头部字段（源名/描述/头像）真的变化时才重写索引，
     # 否则连带新 Date 的 Release 也不动，
     # 避免 GitHub Actions 因时间戳变化陷入「提交->触发->再提交」死循环。
+    # 源主页上的「收录插件 / 分类」数字，每次重建都对齐当前索引
+    refresh_home_stats(stanzas)
+
     pkg_path = os.path.join(REPO_ROOT, "Packages")
     rel_path = os.path.join(REPO_ROOT, "Release")
     changed = True
