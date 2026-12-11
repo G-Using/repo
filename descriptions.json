@@ -1,0 +1,985 @@
+{
+  "ellekit": {
+    "intro": "越狱环境的核心注入组件：Tweak 注入器 + 加载器。所有 dylib 型插件都靠它挂进 App 和 SpringBoard，卸载它等于停掉整个插件体系。",
+    "features": [
+      "新一代 Tweak 注入框架，替代老的 Substitute / libhooker",
+      "同时提供 arm64 / arm64e 两条注入链路",
+      "官方要求只从官方源安装，本包仅为自用备份"
+    ],
+    "notes": "**不要卸载**。装任何其他插件之前，先确认 ellekit 已经装好。"
+  },
+  "preferenceloader": {
+    "intro": "设置 App 里那些插件面板，全靠 PreferenceLoader 加载。装完插件在「设置」里找不到入口，十有八九是缺了它。",
+    "features": [
+      "扫描 Library/PreferenceLoader/Preferences 下的面板配置",
+      "把插件设置项挂进「设置」App 的对应分组"
+    ],
+    "notes": "基础设施，**不要卸载**。"
+  },
+  "com.opa334.ccsupport": {
+    "intro": "控制中心模块的支撑库。第三方控制中心模块（音乐播放器、真后台、清角标、水平滑条这类）都要它才能被控制中心识别并显示。",
+    "features": [
+      "让自定义模块出现在「设置 → 控制中心」的模块列表里",
+      "给模块提供状态同步与点击回调通道"
+    ],
+    "notes": "装了控制中心模块但添加列表里看不到它，就是缺 CCSupport。"
+  },
+  "com.opa334.altlist": {
+    "intro": "AppList 的现代替代库，给插件提供「读取已安装 App 列表」的接口。越狱检测屏蔽、App 选择器一类插件依赖它。",
+    "features": [
+      "替代老的 AppList，支持新系统与新架构",
+      "向插件提供 App 图标、Bundle ID、显示名"
+    ],
+    "notes": "被依赖的底层库，**不要单独卸载**。"
+  },
+  "com.opa334.libsandy": {
+    "intro": "libSandy 给系统进程和用户 App 安全地扩展沙盒。需要访问其他 App 容器、跨 App 读写文件的插件（部分文件管理、备份、注入类插件）依赖它。",
+    "features": [
+      "为指定进程授予可控的沙盒例外权限",
+      "不需要关掉整个沙盒，也不影响系统完整性"
+    ],
+    "notes": "被依赖的底层库，卸载后依赖它的插件会直接失效。"
+  },
+  "com.axs.wechatpro": {
+    "intro": "自用的微信增强：全局列表圆角、背景颜色、左右边距，加上聊天页长按头像的快捷菜单。",
+    "features": [
+      "全局 cell 列表圆角、背景色、左右边距可调",
+      "聊天页面长按对方头像弹出快捷功能窗"
+    ],
+    "sections": [
+      [
+        "设置",
+        "路径：**设置 → Axs**（自用包，入口跟其他 Axs 插件放在一起）。"
+      ]
+    ]
+  },
+  "com.axs.appdowngrade": {
+    "intro": "桌面版的 App 降级工具：把已经装好的应用降到旧版本，不用连电脑、不用 iTunes。",
+    "features": [
+      "以独立 App 形式运行，桌面直接打开",
+      "内置版本列表，选中即可下载并覆盖安装",
+      "适合降级到插件适配过的旧版本"
+    ],
+    "notes": "降级会覆盖当前版本，重要数据先备份。App Store 签名变化后老版本可能装不上。"
+  },
+  "com.axs.appguard": {
+    "intro": "iOS 14–17 的进程守护与性能优化工具，可以针对每个进程单独调内存上限、Jetsam 优先级和 CPU 调度优先级。",
+    "features": [
+      "按进程独立设置活跃 / 非活跃内存限制，减少被系统杀后台",
+      "调节 Jetsam 优先级与 CPU Nice 调度优先级",
+      "剥离系统托管标记，阻止内核自动覆盖你的配置",
+      "内置后台守护进程实时监控进程状态",
+      "有根 / 无根 / 隐根三种越狱环境都支持"
+    ],
+    "notes": "参数调得过于激进会导致 App 异常退出，建议一次只改一个进程观察效果。"
+  },
+  "com.axs.awemepro": {
+    "intro": "抖音（Aweme）自用增强插件，只在 37.9.0 版本上编译并测试过。",
+    "features": [
+      "针对抖音的常用增强项一次打包",
+      "注入抖音进程，跟随 App 版本变化"
+    ],
+    "notes": "**仅适配 37.9.0**。抖音更新后大概率失效，无效请直接卸载或把抖音降级到 37.9.0。"
+  },
+  "com.axs.animate": {
+    "intro": "把 iOS 27 风格的应用切换和通知中心动画搬到 iOS 15 及以上系统。",
+    "features": [
+      "应用切换器改用 iOS 27 的缩放 / 层叠动画",
+      "通知中心下拉动画同步替换",
+      "动画效果、速度、强度都可以单独调"
+    ]
+  },
+  "com.axs.glasskeys": {
+    "intro": "iOS 27 灵感的原生键盘外观（液态玻璃质感），适配 iOS 16 / 17，可调透明与颜色。",
+    "features": [
+      "把系统键盘换成 iOS 27 的玻璃质感皮肤",
+      "透明度、亮度等参数可调",
+      "原生键盘，不替换输入法"
+    ]
+  },
+  "com.axs.deskcat": {
+    "intro": "把 macOS 那只 3D 桌面小猫搬到 iOS：SpringBoard 上的透明浮层，只吃猫身上那一小块触摸，敲键盘它会跟着按爪子。",
+    "features": [
+      "桌面常驻 3D 小猫浮层，不挡其他操作（只响应猫身区域触摸）",
+      "接入键盘输入事件，打字时小猫跟着落爪"
+    ],
+    "notes": "浮层常驻前台，长时间挂着会占一点内存和电量。"
+  },
+  "com.Axs.eneko": {
+    "intro": "把喜欢的视频设成桌面或锁屏动态壁纸。需要先装 OneSettings（本源的收纳插件）来存放素材。",
+    "features": [
+      "视频壁纸同时支持桌面与锁屏",
+      "素材由 OneSettings 统一收纳管理",
+      "不替换系统壁纸逻辑，可随时切回原生静态壁纸"
+    ],
+    "sections": [
+      [
+        "使用",
+        "1. 在本源搜索并安装 **OneSettings**。\n2. 在 OneSettings 里导入视频素材。\n3. 回到 Eneko 设置里选中该素材，注销生效。"
+      ]
+    ]
+  },
+  "com.axs.debpush": {
+    "intro": "把手机上现成的 deb 直接生成 Sileo 源索引并推送到 GitHub 仓库，不接电脑也能发包更新源。",
+    "features": [
+      "扫描本地 deb 目录，生成 Packages / Release 索引",
+      "填 GitHub 仓库和 token 后一键推送",
+      "适合随手出包、随手更新自己源"
+    ],
+    "notes": "首次使用需要在设置里修复联网权限，否则推送会失败。"
+  },
+  "com.Axs.gravitation": {
+    "intro": "摇一摇让桌面图标做重力感应舞蹈，再摇一次恢复正常。",
+    "features": [
+      "在桌面摇一下手机，图标开始做重力感应摆动",
+      "再摇一次即停止并复位"
+    ],
+    "notes": "**只支持 iOS 15.0–16.6.1**，其他系统版本不保证可用。"
+  },
+  "com.axs.fps": {
+    "intro": "悬浮窗显示当前实时帧率，用来确认 120Hz / 高刷到底有没有跑满。",
+    "features": [
+      "屏幕角落常驻 FPS 悬浮窗",
+      "实时刷新，不遮挡主要内容"
+    ]
+  },
+  "com.Axs.cellbadge": {
+    "intro": "给「设置」列表里的每一行加自定义图标前缀，支持 iOS 14.5 以上。",
+    "features": [
+      "按条目自定义图标 / 色彩前缀",
+      "只改设置界面的显示，不动系统文件"
+    ]
+  },
+  "com.axs.zljfilter": {
+    "intro": "找靓机搜索筛选助手：把当前列表翻到底抓全数据，再按机型 / 内存 / 电池 / 系统版本 / 成色筛选。",
+    "features": [
+      "长按悬浮球（或点面板「开始爬取」）自动翻页抓全列表，悬浮球实时显示已抓条数",
+      "抓完自动列出全部商品，支持机型 / 内存(存储) / 电池 / 系统版本 / 成色多维筛选",
+      "单条复制链接、单条打开详情页、一键复制全部链接",
+      "与「转转筛选」同一套内核，区别只在目标 App"
+    ],
+    "notes": "只做数据抓取与展示，不修改找靓机本身，也不会自动下单。"
+  },
+  "com.axs.axswidget": {
+    "intro": "锁屏小组件位置调节：把锁屏上的小组件挪到你想要的位置。",
+    "features": [
+      "自由调整锁屏小组件的上下位置",
+      "不替换锁屏，只改排布"
+    ]
+  },
+  "com.axs.appselect": {
+    "intro": "App 跳转拦截重定向：别的应用要跳转时弹窗让你选择用哪个 App 打开，而不是被硬拉过去。",
+    "features": [
+      "拦截 App 之间的 URL Scheme 跳转",
+      "弹窗列出可处理该链接的 App，由你选"
+    ]
+  },
+  "com.Axs.CCMusicPlayer": {
+    "intro": "把控制中心的音乐模块换成自己的播放器样式。",
+    "features": [
+      "自定义控制中心音乐模块的布局与外观",
+      "模块右侧进入插件设置，可调显示项"
+    ],
+    "sections": [
+      [
+        "设置",
+        "先在 **设置 → 控制中心** 添加该模块，再点模块名称右侧进入插件设置。"
+      ]
+    ]
+  },
+  "com.Axs.bettercc": {
+    "intro": "自定义控制中心：隐形模块、重排连接开关、改模块大小、加天气小组件。",
+    "features": [
+      "新增隐形模块（不放东西也能占位）",
+      "重新排列连接类开关",
+      "调整模块尺寸，加入天气小组件"
+    ],
+    "sections": [
+      [
+        "设置",
+        "路径：**设置 → 控制中心**（模块添加）→ 插件自带面板（样式调整）。"
+      ]
+    ]
+  },
+  "com.Axs.cc18": {
+    "intro": "iOS 18 样式的控制中心，基于 dvntm 的开源代码重新编译，并加了额外的玩法。",
+    "features": [
+      "控制中心改成 iOS 18 的圆角模块风格",
+      "在开源版本基础上增加更多可调项"
+    ],
+    "notes": "装完需要**注销**一次才能看到完整效果。"
+  },
+  "com.Axs.ccaudioplay": {
+    "intro": "控制中心音频播放器的外观美化。",
+    "features": [
+      "替换播放器模块的皮肤与配色"
+    ],
+    "notes": "**不支持 iOS 15**，15 系统上不会有变化。"
+  },
+  "com.Axs.ccbadgeclear": {
+    "intro": "在控制中心一键清掉桌面上所有 App 的红色角标，支持 iOS 15+。",
+    "features": [
+      "点一下清空全部角标，不用逐个 App 点开",
+      "以控制中心模块形式使用"
+    ],
+    "sections": [
+      [
+        "设置",
+        "先在 **设置 → 控制中心** 添加「CCBadgeClear」模块。"
+      ]
+    ]
+  },
+  "com.Axs.ccglow": {
+    "intro": "给控制中心加一层发光效果，让展开后的控制中心不再是死板的灰底。",
+    "features": [
+      "模块边缘发光描边",
+      "整体氛围更通透，不影响点击"
+    ]
+  },
+  "com.Axs.cclifttowake": {
+    "intro": "在控制中心快速开关「抬起唤醒」，支持 iOS 15+。",
+    "features": [
+      "一键切换抬腕 / 抬起唤醒",
+      "比进设置里翻两层快得多"
+    ],
+    "sections": [
+      [
+        "设置",
+        "先在 **设置 → 控制中心** 添加该模块。"
+      ]
+    ]
+  },
+  "com.Axs.ccmusic": {
+    "intro": "给控制中心的音乐模块加动画（播放时的动态效果）。",
+    "features": [
+      "音乐模块随播放状态显示动画",
+      "仅影响控制中心，不动锁屏播放器"
+    ]
+  },
+  "com.Axs.ccuiplayer": {
+    "intro": "控制中心音频窗口的背景美化，把默认的毛玻璃底换成自定义背景。",
+    "features": [
+      "替换音频窗口背景层",
+      "可配合其他控制中心美化插件叠加使用"
+    ]
+  },
+  "com.Axs.collection": {
+    "intro": "一个包塞了三个小功能：全局日月开关、控制中心音量 / 亮度水平滑块、键盘设置。",
+    "features": [
+      "全局把系统开关换成日月样式",
+      "控制中心音量与亮度滑块改成水平滑动",
+      "补上键盘相关设置入口"
+    ]
+  },
+  "com.Axs.controlcenterlayout": {
+    "intro": "把部分控制中心模块改成 2x1 布局，并替换模块素材，半越狱也能用。",
+    "features": [
+      "2x1 模块布局",
+      "模块素材替换",
+      "半越狱 / 无根环境可用"
+    ]
+  },
+  "com.Axs.horizontalsliders": {
+    "intro": "让控制中心的亮度、音量滑块改成水平方向滑动。",
+    "features": [
+      "两根滑块都变水平",
+      "滑动手感接近系统原生其他控件"
+    ]
+  },
+  "com.Axs.musicplayer": {
+    "intro": "把控制中心音乐播放器换成 iOS 18 的样子。",
+    "features": [
+      "播放器模块仿 iOS 18 布局",
+      "封面、控件位置同步调整"
+    ]
+  },
+  "com.Axs.picturemodule": {
+    "intro": "用图片、视频和小组件装饰控制中心，把默认模块变成自己的展示位。",
+    "features": [
+      "模块区域可放图片 / 视频",
+      "支持嵌入小组件",
+      "尺寸与位置随模块自适应"
+    ]
+  },
+  "com.Axs.plampycc": {
+    "intro": "控制中心 UI 美化：给控制中心换自定义背景图。",
+    "features": [
+      "自定义背景图片",
+      "展开 / 收起状态都生效"
+    ]
+  },
+  "com.Axs.plamyuipro": {
+    "intro": "支持 iOS 15 / 16 的控制中心美化工具：改原生模块图标和效果，也能换控制中心背景壁纸。",
+    "features": [
+      "原生模块图标替换",
+      "模块效果微调",
+      "控制中心背景壁纸自定义"
+    ]
+  },
+  "com.Axs.togglow": {
+    "intro": "控制中心美化：给开关和模块加发光效果，让整个控制中心看起来更「活」。",
+    "features": [
+      "开关点亮时发光",
+      "模块边缘光晕",
+      "配色跟随模块状态"
+    ]
+  },
+  "com.Axs.whiteccborders": {
+    "intro": "自定义控制中心边宽与圆角弧度。",
+    "features": [
+      "边框粗细可调",
+      "圆角弧度可调",
+      "两种参数可以组合出不同风格"
+    ]
+  },
+  "com.Axs.dynamicfx": {
+    "intro": "视频挂在灵动岛上的播放效果（视频岛），这个是纯净无授权版。",
+    "features": [
+      "视频内容投到灵动岛区域播放",
+      "无需授权验证直接可用"
+    ]
+  },
+  "com.Axs.dynamicislandanimation": {
+    "intro": "把灵动岛专辑封面和屏幕录制的动态「跳舞」动画整合到一起，不用再挂载模块。",
+    "features": [
+      "专辑封面跳舞动画",
+      "录屏状态跳舞动画",
+      "内置集成，不需要额外模块"
+    ]
+  },
+  "com.Axs.dynamicislandring": {
+    "intro": "给灵动岛的音乐播放加一个进度环，播放到哪一眼能看到。",
+    "features": [
+      "灵动岛外圈显示播放进度",
+      "跟随音乐进度实时变化"
+    ]
+  },
+  "com.Axs.dynamicnotland": {
+    "intro": "在 iPhone 14 Pro 系列上隐藏闲置状态下的灵动岛，让它「消失」。",
+    "features": [
+      "未使用灵动岛时隐藏黑药丸",
+      "有内容时正常显示"
+    ]
+  },
+  "com.Axs.dynamicpeninsula": {
+    "intro": "灵动半岛：给 iPhone X、XS、XR、11、12、13 系列带来 14 Pro 灵动岛的动画体验。",
+    "features": [
+      "刘海机型模拟灵动岛展开 / 收起动画",
+      "已适配 Fugu15 Max 设备"
+    ]
+  },
+  "com.Axs.ldd": {
+    "intro": "自定义灵动岛背景的边框和背景，把默认黑底换成自己的样式。",
+    "features": [
+      "背景边框宽度可调",
+      "背景颜色 / 样式可改"
+    ]
+  },
+  "com.Axs.lightisle": {
+    "intro": "在 iOS 16 上把灵动岛变成手电筒开关。",
+    "features": [
+      "灵动岛区域点击开关手电筒",
+      "显示当前手电筒状态"
+    ]
+  },
+  "com.Axs.mineland": {
+    "intro": "灵动岛深度调整：药丸改成感叹号、调透明度 / 位置 / 比例，非灵动岛机型还能强开。",
+    "features": [
+      "药丸形状改成感叹号等自定义形态",
+      "透明度、位置、大小比例可调",
+      "非灵动岛机型可强制开启"
+    ]
+  },
+  "com.Axs.musiclizi": {
+    "intro": "灵动岛音乐播放时的粒子动画效果。",
+    "features": [
+      "播放音乐时灵动岛周围粒子飘动",
+      "跟随音频节奏变化"
+    ]
+  },
+  "com.Axs.nowaveform": {
+    "intro": "隐藏灵动岛右侧和锁屏播放器上的音频波形。",
+    "features": [
+      "去掉灵动岛右侧波形",
+      "锁屏播放器波形同步隐藏"
+    ]
+  },
+  "com.Axs.spectrums": {
+    "intro": "动感专辑圆环均衡器，同时去掉 iOS 17 上音轨的小黑块。",
+    "features": [
+      "专辑封面外圈均衡器圆环",
+      "修复 iOS 17 音轨黑块问题"
+    ]
+  },
+  "com.ethxnn88.visibleisland": {
+    "intro": "在旧设备上启用、修复并自定义灵动岛。",
+    "features": [
+      "老机型启用灵动岛",
+      "修复动画错位",
+      "位置、大小可自定义"
+    ]
+  },
+  "com.sunshinesong.dynamic-notifier": {
+    "intro": "把系统通知投到灵动岛上显示，就是这么简单。",
+    "features": [
+      "通知以灵动岛展开样式显示",
+      "只走原生灵动岛"
+    ]
+  },
+  "com.sunshinesong.native-island": {
+    "intro": "原生岛通知：用灵动岛展示通知，支持伪装出来的灵动岛（非 14 Pro 机型）。",
+    "features": [
+      "通知走原生灵动岛样式",
+      "支持伪灵动岛设备"
+    ]
+  },
+  "com.xybp888.perfectdynamiclsland": {
+    "intro": "用原生灵动岛展示系统通知等消息，尽量贴近系统自己的动效。",
+    "features": [
+      "系统通知在灵动岛展开显示",
+      "保留原生动画曲线"
+    ]
+  },
+  "com.Axs.accode": {
+    "intro": "给奥利奥分屏（Stheno）生成 16 位激活码的小工具。",
+    "features": [
+      "在 Filza 里运行 /usr/bin/vm_stat，输入 stheno+udid 即可拿到 16 位激活码",
+      "配合 77.1.4.7 版本的分屏插件使用"
+    ],
+    "sections": [
+      [
+        "使用",
+        "1. 先在本源装 **77.1.4.7 版本**的奥利奥分屏。\n2. Filza 打开 `/usr/bin/vm_stat` 并运行，输入 `stheno` + 你的 UDID，回车得到 16 位激活码。\n3. 在插件弹出的页面输入激活码，激活成功后再升级到新版。"
+      ]
+    ]
+  },
+  "com.Axs.milkyway": {
+    "intro": "iOS 17–18 / 26 上的窗口化多任务，是 akusio 的 MilkyWay2 的现代重写版。",
+    "features": [
+      "把 App 变成可拖动的窗口",
+      "多窗口并存，支持缩放与移动",
+      "适配 iOS 17 以上新系统"
+    ]
+  },
+  "com.Axs.screencore": {
+    "intro": "分屏类插件，和 Stheno / TrollOpen 属于同一路子：把 App 挂在屏幕上变成窗口。",
+    "features": [
+      "App 窗口化显示",
+      "可与其他分屏插件配合"
+    ],
+    "notes": "来路有争议（作者互相指责抄袭），只做备份收录，出问题自行卸载。"
+  },
+  "com.Axs.stageduo": {
+    "intro": "Dynamic Stage：把 Mac / iPad 的 Stage Manager 搬到 iPhone 上，上下分屏切换。",
+    "features": [
+      "iPhone 上的 Stage Manager 式窗口",
+      "上下分屏布局",
+      "多任务切换更接近 iPadOS"
+    ]
+  },
+  "com.Axs.stheno": {
+    "intro": "奥利奥分屏（Medusa 系列）：在 iPhone 上同时挂多个 App 窗口，随时呼出。",
+    "features": [
+      "多窗口并存",
+      "随时呼出 / 收起",
+      "需要激活码的版本请配合激活码生成器"
+    ]
+  },
+  "com.charlieleung.openmask": {
+    "intro": "把「启动 fv 浮窗」的接口转发给 TrollOpen 越狱版，让手势能和浮窗联动起来。",
+    "features": [
+      "转发浮窗启动接口",
+      "配合手势插件实现联动"
+    ]
+  },
+  "com.charlieleung.trollopenjb": {
+    "intro": "TrollOpen 的越狱版分屏，支持 iOS 16 及以上，免费公开版。",
+    "features": [
+      "App 窗口化分屏",
+      "iOS 16+ 越狱可用"
+    ]
+  },
+  "com.go.mango": {
+    "intro": "芒果分屏：除了分屏，还塞了微信小液、真液态玻璃、视频壁纸等一堆实用功能。",
+    "features": [
+      "应用分屏",
+      "微信小液（液态玻璃效果）",
+      "视频壁纸"
+    ]
+  },
+  "jp.dcsyhi.zetsu": {
+    "intro": "面向 iOS 15–16 的多任务插件（分屏 / 窗口化）。",
+    "features": [
+      "App 窗口化",
+      "多任务切换"
+    ]
+  },
+  "com.spark.snowboard.dock": {
+    "intro": "SnowBoard 的 Dock 扩展：让主题可以给 Dock 单独换背景和样式。",
+    "features": [
+      "Dock 背景单独上主题",
+      "需要先装 SnowBoard 主题引擎"
+    ]
+  },
+  "com.wkk.systembox": {
+    "intro": "SystemX（军刀）：系统工具合集，改机型、清缓存一类的小工具都塞在一个 App 里。",
+    "features": [
+      "系统参数修改",
+      "杂项工具集合"
+    ]
+  },
+  "ws.hbang.newterm3": {
+    "intro": "NewTerm 3：iOS 上最常用的终端 App，直接在手机上敲 shell 命令。",
+    "features": [
+      "完整终端，支持多标签 / 多窗口",
+      "可切换用户，root 权限下能改系统文件",
+      "支持自定义字体、配色、键盘栏"
+    ]
+  },
+  "com.tigisoftware.filza64bit": {
+    "intro": "Filza 文件管理器（64 位版），iOS 15+ 的文件管理主力工具。",
+    "features": [
+      "浏览整个文件系统（/var/jb 也能进）",
+      "编辑 plist / 文本，解压 zip、deb",
+      "内置属性列表编辑器与十六进制查看"
+    ]
+  },
+  "com.opa334.trollstorehelper": {
+    "intro": "TrollStore Helper：安装和管理 TrollStore 的辅助工具。",
+    "features": [
+      "一键安装 / 更新 TrollStore",
+      "管理已安装的 TrollStore 应用"
+    ]
+  },
+  "com.Axs.filzaswipeselect": {
+    "intro": "让 Filza 支持滑动多选文件，不用一个一个点。",
+    "features": [
+      "手指滑过即选中多个文件",
+      "批量移动 / 删除更省事"
+    ]
+  },
+  "com.Axs.ksctzs": {
+    "intro": "解锁「口算出题助手」的 VIP。",
+    "features": [
+      "解锁会员功能",
+      "只在 2.5.9 版本上测试过"
+    ],
+    "notes": "先装 App Store 版并打开一次，再装本包。"
+  },
+  "com.Axs.adguard": {
+    "intro": "解锁 AdGuard 会员。AdGuard 是 Safari 上的广告拦截器，带高级跟踪保护。",
+    "features": [
+      "解锁会员拦截规则",
+      "解锁跟踪保护与隐私统计"
+    ]
+  },
+  "com.Axs.wifimasterkeyadkiller": {
+    "intro": "WiFi 万能钥匙去广告：开屏、首页、用户页、列表页的广告一起干掉。",
+    "features": [
+      "去开屏广告",
+      "去首页 / 用户页 / 列表页广告"
+    ]
+  },
+  "com.Axs.bizhi": {
+    "intro": "解锁「壁纸」App 的会员。",
+    "features": [
+      "解锁会员壁纸与下载",
+      "适配 5.0.3 版本"
+    ]
+  },
+  "com.Axs.memorystatus": {
+    "intro": "改写 memorystatus，让进程不容易被系统按内存压力杀掉。",
+    "features": [
+      "调整进程的内存状态标记",
+      "降低被 Jetsam 杀掉的概率"
+    ]
+  },
+  "com.Axs.squidforce": {
+    "intro": "乌贼三件套通杀：SquidExtender、SquidGesturePro、CopyVault 一次全解锁，装完即生效。",
+    "features": [
+      "三个 SquidForce 插件统一解锁",
+      "无需激活码，装完直接用"
+    ]
+  },
+  "com.Axs.keyboardai": {
+    "intro": "快速唤起 AI 输入模式（Hello KeyboardAi）。",
+    "features": [
+      "键盘上直接切到 AI 模式"
+    ]
+  },
+  "com.Axs.proknockout": {
+    "intro": "解锁 ProKnockout 的 VIP。",
+    "features": [
+      "解锁会员功能"
+    ]
+  },
+  "com.Axs.ibisPaintX": {
+    "intro": "解锁爱笔思画 X（ibis Paint X）会员。",
+    "features": [
+      "解锁会员笔刷与素材"
+    ]
+  },
+  "com.Axs.fkjdcvip": {
+    "intro": "解锁「疯狂背单词」的 VIP。",
+    "features": [
+      "解锁会员词库与功能"
+    ]
+  },
+  "com.Axs.aptv": {
+    "intro": "解锁 APTV 的永久 SVIP。",
+    "features": [
+      "解锁永久 SVIP 权益"
+    ]
+  },
+  "com.Axs.xczs": {
+    "intro": "解锁「相册助手」的 VIP。",
+    "features": [
+      "解锁会员功能"
+    ]
+  },
+  "com.Axs.qnsmw": {
+    "intro": "解锁扫描全能王（CamScanner）会员，适配 6.92.0 版本。",
+    "features": [
+      "解锁会员去水印 / OCR 等功能"
+    ]
+  },
+  "com.25mao.BubbleBox": {
+    "intro": "气泡盒子：自定义微信聊天气泡的样子，换气泡皮肤 / 配色。",
+    "features": [
+      "替换微信聊天界面的气泡素材",
+      "收发两侧气泡可以分别配色"
+    ],
+    "notes": "只改外观，不改聊天逻辑。"
+  },
+  "com.Axs.Axon": {
+    "intro": "Axon：通知美化插件，把系统通知横幅 / 通知中心的通知样式换掉。",
+    "features": [
+      "通知横幅自定义外观",
+      "通知中心条目样式同步替换"
+    ]
+  },
+  "com.Axs.WCallRecorder": {
+    "intro": "独立的微信通话录音机：微信语音 / 视频通话时自动把声音录下来存到本地。",
+    "features": [
+      "通话开始时自动录音，结束后自动保存",
+      "录音文件留在本地，不上传",
+      "独立运行，不依赖其他微信插件"
+    ],
+    "notes": "录制的是设备输出的音频，通话中自己静音时对方的声音仍在。"
+  },
+  "com.Axs.afn": {
+    "intro": "AFN：AFN Team 出品的微信注入插件，属于一批微信增强里的基础包。",
+    "features": [
+      "注入微信进程，为其他微信插件提供挂载点"
+    ],
+    "notes": "作者没写具体功能说明，装之前建议先备份微信。"
+  },
+  "com.Axs.arizona": {
+    "intro": "Arizona：自定义锁屏时间的位置，把时间挪到想要的地方。",
+    "features": [
+      "锁屏时间上下左右位置自由调整",
+      "不影响日期与小组件"
+    ]
+  },
+  "com.Axs.bofangqi": {
+    "intro": "原生播放器尺寸调节：只改系统原生播放器的大小。",
+    "features": [
+      "调整原生视频播放器的画面尺寸",
+      "不改动第三方播放器"
+    ]
+  },
+  "com.Axs.bounceit": {
+    "intro": "Bounce It：给桌面图标加弹跳动画。",
+    "features": [
+      "点击 / 打开 App 时图标弹跳反馈"
+    ]
+  },
+  "com.Axs.compatibility": {
+    "intro": "Compatibility：依赖包，自动关联。给一部分插件补齐新旧系统之间的兼容接口。",
+    "features": [
+      "自动关联需要它的插件",
+      "不需要单独设置"
+    ],
+    "notes": "**不要单独卸载**，装了依赖它的插件就留着。"
+  },
+  "com.Axs.dyskin": {
+    "intro": "DySkin：给抖音界面套一层液体玻璃造型。",
+    "features": [
+      "抖音主要界面改成液态玻璃质感"
+    ],
+    "notes": "跟随抖音版本变化，抖音更新后可能失效。"
+  },
+  "com.Axs.eqe": {
+    "intro": "EQE：系统范围的参数均衡器，给整机输出的音频调 EQ。",
+    "features": [
+      "系统级音频均衡，对所有 App 生效",
+      "多段参数可调"
+    ]
+  },
+  "com.Axs.fake5ga": {
+    "intro": "伪装 5GA：把状态栏的网络标识改成 5GA。",
+    "features": [
+      "状态栏显示 5G-A 标识"
+    ],
+    "notes": "纯显示层伪装，实际网络速率不变。"
+  },
+  "com.Axs.fbo": {
+    "intro": "隐藏「文件」App 底部的功能选项卡，界面更干净。",
+    "features": [
+      "去掉文件 App 底部 Tab 栏"
+    ]
+  },
+  "com.Axs.gps": {
+    "intro": "GPS++：功能比较全的 iOS 位置工具，改定位、看坐标。",
+    "features": [
+      "虚拟定位，可手动输入坐标",
+      "查看当前定位信息"
+    ],
+    "notes": "改定位会影响依赖真实位置的 App（外卖、打卡类），用完记得关。"
+  },
+  "com.Axs.hapticalert": {
+    "intro": "Haptic Alert：给提醒加上触觉反馈（震动）。",
+    "features": [
+      "通知 / 提醒到达时震动提示",
+      "震动强度可调"
+    ]
+  },
+  "com.Axs.hide2less": {
+    "intro": "Hide2Less：把隐根（RootHide）的插件转换成无根（rootless）可用的形式。",
+    "features": [
+      "隐根包路径转换，方便拿到无根设备上用",
+      "只做路径与注入适配，不改功能"
+    ],
+    "notes": "转换后部分插件可能仍不兼容，无效就卸载。"
+  },
+  "com.Axs.ioskaifa": {
+    "intro": "解锁「iOS 开发教程」App 的 VIP。",
+    "features": [
+      "解锁会员课程与功能"
+    ]
+  },
+  "com.Axs.ljm": {
+    "intro": "解锁「拦截猫」会员。",
+    "features": [
+      "解锁会员拦截规则"
+    ]
+  },
+  "com.Axs.lstimeseconds": {
+    "intro": "在锁屏时间后面加上秒数。",
+    "features": [
+      "锁屏大时间显示到秒",
+      "跟随系统时间实时走动"
+    ]
+  },
+  "com.Axs.minotaur": {
+    "intro": "Minotaur：改状态栏上的通知 / 提示样式。",
+    "features": [
+      "状态栏通知提示样式自定义"
+    ]
+  },
+  "com.Axs.mokeygg": {
+    "intro": "微信语音跑马灯：微信语音消息播放时，在屏幕上跑一条滚动字幕 / 跑马灯效果。",
+    "features": [
+      "语音播放时触发跑马灯动画"
+    ],
+    "notes": "作者没写详细说明，属于自用类小插件。"
+  },
+  "com.Axs.mshfplayer": {
+    "intro": "MashPlayer：手机出声时，屏幕上跳一层音乐波浪。",
+    "features": [
+      "有声音就跳动波浪",
+      "随时跟随音频强弱变化"
+    ]
+  },
+  "com.Axs.mterminal": {
+    "intro": "MTerminal：iOS 上的终端 App，可以敲 shell 命令。",
+    "features": [
+      "完整终端界面",
+      "支持 root 权限下的系统操作"
+    ]
+  },
+  "com.Axs.musicrotation": {
+    "intro": "让控制中心里的音乐专辑封面转起来。",
+    "features": [
+      "专辑封面持续旋转",
+      "播放暂停时自动停转"
+    ]
+  },
+  "com.Axs.qsyy": {
+    "intro": "汽水音乐去广告：去掉开屏广告，激励式视频秒过。",
+    "features": [
+      "跳过开屏广告",
+      "激励视频直接过关"
+    ]
+  },
+  "com.Axs.reverie": {
+    "intro": "Reverie：让设备自由休眠来省电，需要时才唤醒。",
+    "features": [
+      "更积极地进入休眠",
+      "降低待机耗电"
+    ]
+  },
+  "com.Axs.strongerfi12": {
+    "intro": "自动切换到信号最强的 WiFi 网络。",
+    "features": [
+      "多个同名 / 同账号 WiFi 时自动挑最强的一个",
+      "减少弱信号下的卡顿"
+    ]
+  },
+  "com.Axs.switchtheme4": {
+    "intro": "皮卡丘开关：把系统开关换成皮卡丘主题的样式。",
+    "features": [
+      "全局 UISwitch 换成皮卡丘皮肤"
+    ]
+  },
+  "com.Axs.textyle3": {
+    "intro": "Textyle 3：快速给任意文本套样式，字体、颜色、描边随手改。",
+    "features": [
+      "任意位置文本自定义外观",
+      "支持字体、颜色、阴影等参数"
+    ]
+  },
+  "com.Axs.thermalpatcher": {
+    "intro": "ThermalPatcher：改写系统的温控参数，缓解发热时的降频。",
+    "features": [
+      "调整热管理阈值",
+      "让高负载时性能掉得慢一些"
+    ],
+    "notes": "温控被放宽后设备会更热，长期高负载注意散热，别指望它是降温插件。"
+  },
+  "com.Axs.wcfloatsplit": {
+    "intro": "WeChatOrbit：微信浮窗 / 悬浮窗形态的分屏，把微信挂在小窗里继续用。",
+    "features": [
+      "微信以小浮窗形式常驻",
+      "可与其他 App 同屏"
+    ]
+  },
+  "com.Axs.wchook": {
+    "intro": "悬浮按钮分屏：给微信加一个悬浮按钮，点一下就把微信变成可拖动的小窗。",
+    "features": [
+      "悬浮按钮一键切浮窗",
+      "浮窗可拖动、可缩放"
+    ]
+  },
+  "com.Axs.wechat": {
+    "intro": "WeChat：Jan 出品的微信注入插件（自用增强合集）。",
+    "features": [
+      "注入微信进程，提供基础增强项"
+    ],
+    "notes": "作者说明较少，装前先备份微信数据。"
+  },
+  "com.Axs.wxkeyboarduihook": {
+    "intro": "微信键盘虚线：给微信输入框 / 键盘区域加虚线分隔。",
+    "features": [
+      "微信键盘上方显示虚线分隔线"
+    ]
+  },
+  "com.Axs.wzry": {
+    "intro": "wzry：王者荣耀相关的自用包，作者没有写功能说明。",
+    "features": [
+      "自用包，功能以作者说明为准"
+    ],
+    "notes": "描述为空，装之前先确认用途；游戏类插件有封号风险，自行判断。"
+  },
+  "com.Axs.zhutiduihuan": {
+    "intro": "主题兑换：主题素材的兑换 / 领取类工具。",
+    "features": [
+      "主题兑换入口"
+    ],
+    "notes": "作者没写详细说明。"
+  },
+  "com.axs.floatingtag": {
+    "intro": "WeChatFloatingTag：微信搜索框右边挂一个悬浮标签，点一下直达常用功能。",
+    "features": [
+      "搜索框右侧常驻悬浮标签",
+      "点击展开自定义入口"
+    ]
+  },
+  "com.be-huge.tie-gesture": {
+    "intro": "TieGesture：极简手势插件，把常用动作绑到手势上。",
+    "features": [
+      "自定义手势触发动作",
+      "配置尽量简单，不堆选项"
+    ]
+  },
+  "com.binglan.kongzhidiy": {
+    "intro": "CCPrimeX：控制中心整体美化，换底、换模块样式。",
+    "features": [
+      "控制中心背景与模块外观美化"
+    ]
+  },
+  "com.gou.systembox": {
+    "intro": "SystemX：系统工具箱，常用系统参数修改 / 清理功能装在一个 App 里。",
+    "features": [
+      "系统参数修改",
+      "清理与诊断工具集合"
+    ]
+  },
+  "com.huami.WCPulse": {
+    "intro": "WCPulse：微信消息的脉冲提醒效果，来消息时在界面上闪一下。",
+    "features": [
+      "新消息触发脉冲动画"
+    ],
+    "notes": "只做提示效果，不改消息收发逻辑。"
+  },
+  "com.jd4iphone": {
+    "intro": "京东去广告 + 精简：去掉京东 App 里的推广位，砍掉用不到的功能入口。",
+    "features": [
+      "去除首页 / 详情页广告位",
+      "精简冗余入口，加载更快"
+    ]
+  },
+  "com.netskao.injectipa": {
+    "intro": "InjectIPA：把 dylib 注入到 ipa 里的工具，改完重新打包就能装。",
+    "features": [
+      "选 ipa + dylib，自动完成注入与重打包",
+      "适合给 TrollStore / 侧载应用加插件"
+    ],
+    "notes": "注入后的 ipa 需要重新签名才能安装。"
+  },
+  "com.opa334.choicy": {
+    "intro": "Choicy：按 App 指定要不要注入插件，用来绕开越狱检测。",
+    "features": [
+      "为每个 App 单独关闭 tweak 注入",
+      "支持白名单 / 黑名单两种模式",
+      "不改 App 本身，只控制注入开关"
+    ],
+    "notes": "银行、支付类 App 检测到插件时，先在这里把注入关掉再试。"
+  },
+  "com.sini.choicy": {
+    "intro": "Choicy（sini 版）：同样是按 App 控制插件注入，用于规避越狱检测。",
+    "features": [
+      "逐 App 关闭注入",
+      "白名单 / 黑名单模式"
+    ]
+  },
+  "com.sini.snapper2": {
+    "intro": "Snapper 2 的备份包：区域截图 + 钉在屏幕上查看。",
+    "features": [
+      "框选区域截图",
+      "截图结果可钉在屏幕上随时看"
+    ],
+    "notes": "仅为备份收录取用，正式使用建议装作者原源版本。"
+  },
+  "com.sini.storeswitcher2": {
+    "intro": "StoreSwitcher：在 App Store 里快速切换账号，不用退出再登录。",
+    "features": [
+      "多账号之间一键切换",
+      "切完直接在当前页面继续下载"
+    ]
+  },
+  "com.wkk.copylogx": {
+    "intro": "CopylogX：剪贴板历史记录，复制过的东西都能翻回来。",
+    "features": [
+      "保存剪贴板历史",
+      "快速回插之前复制的内容"
+    ]
+  },
+  "xhs.x": {
+    "intro": "小红薯：小红书自用增强包。",
+    "features": [
+      "按作者自用需求做的增强项"
+    ],
+    "notes": "作者没写说明，功能以实际表现为准。"
+  }
+}
