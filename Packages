@@ -8063,18 +8063,18 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/i
 
 Package: com.gusing.dockpager
 Name: Dock多页
-Version: 1.9.3
+Version: 1.9.5
 Architecture: iphoneos-arm64e
 Description: Dock 多页，滑动翻页；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
 Section: ② 我的出品
 Depends: mobilesubstrate | ellekit, preferenceloader
-Filename: debs/com.gusing.dockpager_1.9.3_iphoneos-arm64e.deb
-Size: 242306
-MD5sum: e10fdb9d38d95e87bd70f1f1b39cd7d1
-SHA1: e7b875e2ac96a620b51ca11bf48c0ae38faa3e6f
-SHA256: 2aada350d65893c70825c51a439579d4db31f36597c1641bdade68a9def0f565
+Filename: debs/com.gusing.dockpager_1.9.5_iphoneos-arm64e.deb
+Size: 242878
+MD5sum: 9f40ae86ef6f6ea70b006513a2c08220
+SHA1: cb01dc6589c94583d9f3a70e68a8c8dfe18c748a
+SHA256: a1cd752c57ba089a04566f18b55ac90de3b3f43810b21ca31715688c0b36f918
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
