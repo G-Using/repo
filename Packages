@@ -8078,6 +8078,41 @@ SHA256: a1cd752c57ba089a04566f18b55ac90de3b3f43810b21ca31715688c0b36f918
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
+Package: com.gusing.dockpager
+Name: Dock多页
+Description: Dock 多页，滑动翻页支持首尾相接无限循环（滑过最后一页直接接回第一页）；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate | ellekit, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.9.6
+Installed-Size: 1220
+Filename: debs/com.gusing.dockpager_1.9.6_iphoneos-arm64.deb
+Size: 248370
+MD5sum: 383adc46256d626fdf48ca85062bcd60
+SHA1: 1027fe839a02037e6a9df8c842623c4cf573014e
+SHA256: c7279724e379f6807595d2724b1c520ea01e13f7249351f9dd9dc2ec18b9c718
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
+
+Package: com.gusing.dockpager
+Name: Dock多页
+Version: 1.9.6
+Architecture: iphoneos-arm64e
+Description: Dock 多页，滑动翻页支持首尾相接无限循环（滑过最后一页直接接回第一页）；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.gusing.dockpager_1.9.6_iphoneos-arm64e.deb
+Size: 248178
+MD5sum: b2c200a7d23cb372b0bc6ced356951c4
+SHA1: 6d5d593d952bf44b48fb53bcd6277bd5cf61514b
+SHA256: c3e878a5e83acc75230285932760ba1301170a930c3fbf48ca84ef21bc3b9055
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
+
 Package: com.gusing.ivglassplayer.arm64e
 Name: 相册文件视频进度条 (arm64e)
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
