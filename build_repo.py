@@ -105,7 +105,7 @@ AUTO_REGISTRY = "_auto.json"
 #     "version": 1,
 #     "sections": [ {"id":"s1","label":"越狱必备"}, ... ],   // 顺序即显示顺序
 #     "packages": { "包ID": "s1", ... },                     // 每个包归哪个分组
-#     "banners":  [ {"file":"banners/b1.jpg"}, ... ]   // 只展示图片，无文字/无跳转
+#     "banners":  [ {"file":"banners/b1.jpg","title":"...","package":"包ID"}, ... ]
 #   }
 # 它一旦存在，就覆盖上面的 SECTION_OVERRIDES / SECTION_DISPLAY：
 # 分组名自动加 ①②③ 前缀（顺序由 sections 数组决定），banner 列表用来生成
@@ -901,9 +901,12 @@ def main():
             f = (b.get("file") or "").strip().lstrip("/")
             if not f:
                 continue
-            # 纯图片展示：不写 title（图上压介绍文字）、不写 package（点击跳包页）
+            # Sileo 必须看到 title / package 两个键才会渲染 banner；
+            # 置为空字符串 = 不显示标题文字、点击不跳转任何包页，只留图片。
             item = {
                 "url": REPO_BASE_URL + f,
+                "title": "",
+                "package": "",
                 "hideShadow": bool(b.get("hideShadow", False)),
             }
             banners_json.append(item)
