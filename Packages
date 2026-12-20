@@ -8045,55 +8045,19 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.gou.systembox/inde
 
 Package: com.gusing.dockpager
 Name: Dock多页
-Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
+Description: Dock 多页，滑动翻页；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
 Section: ② 我的出品
-Depends: mobilesubstrate, preferenceloader
+Depends: mobilesubstrate | ellekit, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.7.37
-Installed-Size: 1020
-Filename: debs/com.gusing.dockpager_1.7.37_iphoneos-arm64.deb
-Size: 190890
-MD5sum: d29ae428155049c0a087f2cb149de3e0
-SHA1: e8be29fa717639cf1f07b00bb140f7ac6bc3cc8d
-SHA256: 4911834c8685ba53aafbb87e0a7c0b5cb995db1e3c79430def0bb1ccafb74086
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
-
-Package: com.gusing.dockpager
-Name: Dock多页
-Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
-Maintainer: G-Using
-Author: G-Using
-Section: ② 我的出品
-Depends: mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64
-Version: 1.7.49
-Installed-Size: 1084
-Filename: debs/com.gusing.dockpager_1.7.49_iphoneos-arm64.deb
-Size: 201732
-MD5sum: 597971cc0b287f59cbc774bf24601819
-SHA1: 0f257d97a85ccc1b4687c15b205837103969d949
-SHA256: 54060febc4e5937aae5e28b52e9b71f649060acea3e83fe354407332da4e6d39
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
-
-Package: com.gusing.dockpager
-Name: Dock多页
-Description: Dock 多页，滑动翻页，可自定义 Dock 一页 4 / 5 / 6 个 App，可调图标大小。
-Maintainer: G-Using
-Author: G-Using
-Section: ② 我的出品
-Depends: mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64
-Version: 1.7.57
-Installed-Size: 1088
-Filename: debs/com.gusing.dockpager_1.7.57_iphoneos-arm64.deb
-Size: 208628
-MD5sum: 0d85cbfd2083af109475184383980dee
-SHA1: 25142f6ffd203bd9347a9a0b71ebb8206956e34a
-SHA256: 1b89021d4c2f9b095388435f13673d0a86841a9bad8e46be939602ffbdceb212
+Version: 1.9.3
+Installed-Size: 1220
+Filename: debs/com.gusing.dockpager_1.9.3_iphoneos-arm64.deb
+Size: 240824
+MD5sum: b757dc0b3ec1b27902477a4766bddf93
+SHA1: b4d6bcae92b245ffc7dee5c4dd935b12255328ca
+SHA256: a680d8ae5602669401dfe121ea8132af0f19bfaa3ad5ece027d5b3d34b5d7e30
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
