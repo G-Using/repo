@@ -96,6 +96,25 @@ SHA1: c49e46a313f7e8b9e29e9bd65a24d400a9818822
 SHA256: 6d08ea6f2280a067d57cee2f0853786dc8239001aa903eed826bb3d8052ef32a
 SileoDepiction: https://g-using.github.io/repo/depictions/com.minis.picsewcc/index.json
 
+Package: com.minis.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+ picsewcc://start — 开始录制
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: ③ 系统增强
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Installed-Size: 392
+Filename: debs/PicsewCC-rootless-1.3.0.deb
+Size: 53800
+MD5sum: 59df80b4fa26b5350df9ee82dde3264a
+SHA1: 3d6bbb0bcd8dbe1b491db1fccd1113a09ea1f851
+SHA256: ac382d0757307b4d9bfd69aa445e7ef351ccf5a0f675dbbc319f13fa34677e01
+SileoDepiction: https://g-using.github.io/repo/depictions/com.minis.picsewcc/index.json
+
 Package: cn.octoforce.squidextender
 Name: SquidExtender (RootHide Offline Recovery Test) (无根转换版)
 Description: Local device-bound license recovery for SquidExtender 3.7.4. No activation server required. Device validation pending.
