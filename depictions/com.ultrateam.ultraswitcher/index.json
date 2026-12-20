@@ -1,0 +1,106 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包 ID",
+          "text": "com.ultrateam.ultraswitcher"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "2.12"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适用架构",
+          "text": "iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "G-Using"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "完整依赖",
+          "text": "mobilesubstrate (>= 0.9.5000), ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "② 我的出品"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "978.3 KB"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "基于Ultra Switcher 改版 添加白名单模式和 ipad 风格显示 提升卡片响应速度。"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "安装与使用"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- 在 Sileo 里点「获取 → 确认」安装，装完即生效，不需要重启设备；如果界面没有任何变化，注销一次（respring）再看效果。\n- 适用架构：**iphoneos-arm64e（隐根 RootHide 专用）**。架构不匹配的包装不上，或者装上也不加载。\n- 不想要了直接在 Sileo 里卸载即可，不会留下设置项。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "软件源",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源名称",
+          "text": "光A`guang"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "源地址",
+          "text": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "访问软件源主页",
+          "action": "https://g-using.github.io/repo/"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        }
+      ]
+    }
+  ]
+}
