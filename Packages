@@ -8051,13 +8051,13 @@ Author: G-Using
 Section: ② 我的出品
 Depends: mobilesubstrate | ellekit, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.9.3
+Version: 1.9.5
 Installed-Size: 1220
-Filename: debs/com.gusing.dockpager_1.9.3_iphoneos-arm64.deb
-Size: 240824
-MD5sum: b757dc0b3ec1b27902477a4766bddf93
-SHA1: b4d6bcae92b245ffc7dee5c4dd935b12255328ca
-SHA256: a680d8ae5602669401dfe121ea8132af0f19bfaa3ad5ece027d5b3d34b5d7e30
+Filename: debs/com.gusing.dockpager_1.9.5_iphoneos-arm64.deb
+Size: 243176
+MD5sum: 3a6576f02ff19bec231df1af342d59bb
+SHA1: 66daaf1336a16e6808a76d1be6136a3128398070
+SHA256: f167c2bfb2cc96f0631fe972ee21327339beb4a9f2d14f872bba5e4ec69bbd5a
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
