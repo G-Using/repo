@@ -105,7 +105,7 @@ AUTO_REGISTRY = "_auto.json"
 #     "version": 1,
 #     "sections": [ {"id":"s1","label":"越狱必备"}, ... ],   // 顺序即显示顺序
 #     "packages": { "包ID": "s1", ... },                     // 每个包归哪个分组
-#     "banners":  [ {"file":"banners/b1.jpg","title":"...","package":"包ID"}, ... ]
+#     "banners":  [ {"file":"banners/b1.jpg"}, ... ]   // 只展示图片，无文字/无跳转
 #   }
 # 它一旦存在，就覆盖上面的 SECTION_OVERRIDES / SECTION_DISPLAY：
 # 分组名自动加 ①②③ 前缀（顺序由 sections 数组决定），banner 列表用来生成
@@ -901,14 +901,11 @@ def main():
             f = (b.get("file") or "").strip().lstrip("/")
             if not f:
                 continue
+            # 纯图片展示：不写 title（图上压介绍文字）、不写 package（点击跳包页）
             item = {
                 "url": REPO_BASE_URL + f,
-                "title": b.get("title") or REPO_NAME,
-                "package": b.get("package") or "",
                 "hideShadow": bool(b.get("hideShadow", False)),
             }
-            if not item["package"]:
-                item.pop("package")
             banners_json.append(item)
         featured = {
             "class": "FeaturedBannersView",
