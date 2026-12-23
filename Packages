@@ -640,28 +640,6 @@ SHA1: 393eac1e0312f08c69e2d28fed90a456c33bdd79
 SHA256: 7043f1a5ce92f4181fed096ff5b59c6ab8db73f0f3435a3f360252f431720a25
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.CCMusicPlayer/index.json
 
-Package: com.Axs.SwitchPro
-Version: 1.0.1
-Section: ⑦ 微信增强
-Priority: optional
-Architecture: iphoneos-arm64
-Replaces: SwitchPro
-Provides: SwitchPro
-Conflicts: SwitchPro
-Essential: no
-Maintainer: juzi
-Depends: mobilesubstrate
-Description: SwitchPro是一个微信插件，对功能开关进行美化的插件。安装插件需要导入文件才生效。目前提供了两款免费的，其余的找作者购买。
-Name: SwitchPro微信开关美化
-Author: juzi
-Icon: https://axs66.github.io/pro/icon/wechat.png
-Filename: debs/com.Axs.SwitchPro_1.0.1_iphoneos-arm64.deb
-Size: 859952
-MD5sum: dcc49d38c99be669643e2016c63d0fe9
-SHA1: 504e5eeb4c03dd4e22669df418218cc98b407d43
-SHA256: fde1a0c6217c93a36b45ba4bcf61904f8ad13d71657d2eb344099b5714c7fe71
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.SwitchPro/index.json
-
 Package: com.Axs.WCEhance
 Name: 微信增强
 Version: 2.0-1
@@ -765,25 +743,6 @@ MD5sum: 677778e349e5f8e6821716ab3a4b8f59
 SHA1: 711ed513aa9b0830749bcc225664d8e81e4d90d9
 SHA256: 84b3fb5a614b1f33b75b69454ff8737aa47fd74f04a99d607e4edc438fad8b7f
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.abcjailbreakbypass/index.json
-
-Package: com.Axs.accode
-Name: stheno 奥利奥分屏激活码生成器
-Description: 为奥利奥分屏生成激活码的插件，安装之后去Filza找到/usr/bin/vm_stat点击运行，并输入stheno+udid，回车即可获得16位激活码。在https://axs66.github.io/pro源里面先安装77.1.4.7版本，根据插件描述呼出页面输入激活码，激活成功后再安装77.1.4.8最终版本。
-Maintainer: Crassna
-Author: Crassna
-Section: ⑥ 分屏多任务
-Tag: role::hacker
-Depends: firmware (>= 16.1) | org.swift.libswift (>= 5.0)
-Architecture: iphoneos-arm64
-Version: 1.0
-Installed-Size: 204
-Icon: https://axs66.github.io/pro/icon/stheno.png
-Filename: debs/com.Axs.accode_1.0_iphoneos-arm64.deb
-Size: 19608
-MD5sum: 6d02f0b7a52539eb82c5b30e122645a6
-SHA1: 26ee87aa4e11aa9c2b99cf552b790fbe0cff6869
-SHA256: b2b428411a199c6706b1dfdaf2296d623491d263e00505d5bcd79b7a49c561a8
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.accode/index.json
 
 Package: com.Axs.actionbar
 Version: 1.1-2
@@ -1264,25 +1223,6 @@ MD5sum: c4f3e9b66c39fce43738be69ed786849
 SHA1: cd28ef82904753f91b1a1ab036550d7466bcfbf5
 SHA256: b5959da5e8e35398d9c4f14b605a4dabeab38a071cdfe75e9bc95432286f14ac
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.betteruiswitch/index.json
-
-Package: com.Axs.bigshot
-Version: 1.1
-Section: ⑫ 其他插件
-Maintainer: Axs
-Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Conflicts: com.jontelang.snapper, com.jontelang.bigshotsnapper3plugin
-Architecture: iphoneos-arm64
-Name: BigShot长截图
-Author: Axs
-Sponsor: Axs
-Description: 注意：此插件需要购买正版Snapper3。支持Snapper3调用，安装以后呼出Snapper3会有一个长截图按钮，已汉化提示。也支持通过控制中心添加BigShot模块使用。
-Icon: https://axs66.github.io/pro/icon/bigshot.png
-Filename: debs/com.Axs.bigshot_1.1_iphoneos-arm64.deb
-Size: 19260
-MD5sum: 4cd3562d4ef6fe55c6e0501d15a04807
-SHA1: 673ac9df93649901ccb96a6a4ed704aa03afe296
-SHA256: ef565e82fd0368aff47323576a3fd88fe6b23e30ee325b0061a9304c8b7d93a2
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.bigshot/index.json
 
 Package: com.Axs.bizhi
 Name: 壁纸vip
@@ -1919,25 +1859,6 @@ MD5sum: 4066399d72ee16700848b606989b1663
 SHA1: 91fc2007b9a18a60b8bf2dcc2c0b2fa209708f02
 SHA256: 7b85cb9ceb5c4eedc4a563a8852547a2cfa94f603e319357f8687aa32ff487e1
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.copylog/index.json
-
-Package: com.Axs.copyvault
-Name: CopyVault(激活码版)
-Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！
-Maintainer: SquidForce
-Author: SquidForce
-Section: ⑫ 其他插件
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Conflicts: com.squidforce.copyvault
-Architecture: iphoneos-arm64
-Version: 1.9.0-2
-Installed-Size: 6220
-Icon: https://axs66.github.io/pro/icon/copyvault.png
-Filename: debs/com.Axs.copyvault_1.9.0-2_iphoneos-arm64.deb
-Size: 1672600
-MD5sum: 541cf50aee25e6e0867792170a719b18
-SHA1: bd2e01ee9272f26a5aea5d1c25002b282811692d
-SHA256: 1dbbec7db1c0c5e2941318aef6146be23dcff82b852f2af0a9d6804db978589f
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.copyvault/index.json
 
 Package: com.Axs.cozybadges
 Version: 2.1
@@ -3083,25 +3004,6 @@ MD5sum: 38b09ecd4ea30a7a56d002015809152b
 SHA1: 0d16232b5d41253de8b4a8ed048c85e25e5608bb
 SHA256: 3edce312fb4a507df9d4d8e5e414ecd7186b64c19cded1e3bb06dd856de8a78a
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.keyboardai/index.json
-
-Package: com.Axs.keyboardhook
-Name: Keyboard 系统输入法自定义
-Version: 2.1-3+debug
-Section: ⑫ 其他插件
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Author: baiy
-Description: 关于系统输入法和微信输入法的一些自定义，包括：键盘背景自定义、预选词语自定义；付费插件，仅做个人备份。
-Conflicts: lym.keyboardhook
-Installed-Size: 524
-Depends: mobilesubstrate, firmware (>= 15.0)
-Icon: https://axs66.github.io/pro/icon/keyboardhook.png
-Filename: debs/com.Axs.keyboardhook_2.1-3+debug_iphoneos-arm64.deb
-Size: 48932
-MD5sum: d8ced407fabed82ac0c2cefb0226d029
-SHA1: d4f9a9251006f07fa1a54e6948cb93582053b4a0
-SHA256: 8b9e65bb8ade1641b249910070a228900cc42d87da22302f300b16e6ca9a07e4
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.keyboardhook/index.json
 
 Package: com.Axs.keyboardport
 Name: KeyboardPort
@@ -4726,25 +4628,6 @@ SHA1: a42d8bebdce34fe566c03a99312fa1b294195bdd
 SHA256: fcb3587b1a009b2442606c6e59d1cbf7adcab1d6df8c3099abdda9edd9d8d051
 SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.snapbackup/index.json
 
-Package: com.Axs.snapper3
-Name: Snapper 3
-Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Conflicts: com.susudear.stayshot, com.iosdump.shellx,com.axs.snapper4
-Description: 将截图钉在屏幕上，此为正版，仅做备份使用，内置透光图标。
-Maintainer: Jonathan Winger-lang
-Author: Jonathan Winger-lang
-Section: ⑫ 其他插件
-Architecture: iphoneos-arm64
-Version: 1.2.1
-Installed-Size: 4148
-Icon: https://axs66.github.io/pro/icon/snapper.png
-Filename: debs/com.Axs.snapper3_1.2.1_iphoneos-arm64.deb
-Size: 1218428
-MD5sum: 0aed9cec96f858e1d5637388275fb9c3
-SHA1: 86dfb3b559cdf872199bb75b15f5d599d260434b
-SHA256: 36c1a03c70f6e9ceedee55aec8f842f1e8bbf2a9d064332b9d77b6f93c8baf7c
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.snapper3/index.json
-
 Package: com.Axs.sneakycam
 Name: SneakyCam 隐私相机
 Description: SneakyCam 是一款支持熄屏状态时也可以拍照或录像的插件。 使用方法∶快速按两次音量上键开始录制视频，再次按两次停止录制，快速按两次音量下键拍摄照片。控制中心可以添加模块，控制本插件总开关的启用/关闭。
@@ -4854,25 +4737,6 @@ SHA1: 51ebacd078027a62ddb7e8d94fabd79a8373b050
 SHA256: 1aaf2b112206c4350d32705befd1e60b8157349f56e30d412590675eba1a8691
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.springanimations/index.json
 
-Package: com.Axs.squidextender
-Name: SquidExtender(激活码版)
-Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！
-Maintainer: SquidForce
-Author: SquidForce
-Section: ⑫ 其他插件
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
-Conflicts: com.squidforce.squidextender
-Architecture: iphoneos-arm64
-Version: 3.7.4-2
-Installed-Size: 9988
-Icon: https://axs66.github.io/pro/icon/squidextender.png
-Filename: debs/com.Axs.squidextender_3.7.4-2_iphoneos-arm64.deb
-Size: 2285372
-MD5sum: d3128885f3a8ec3827ea265b6f3c07a5
-SHA1: 1f4074b8a904c9849bf5ae185e3e8919f5861977
-SHA256: 208f9da2f9c8d1860abbb4f2033a819b5b31735ce9558b997a1d955a4a89031d
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.squidextender/index.json
-
 Package: com.Axs.squidforce
 Name: SquidForce VIP
 Description: 乌贼三件套(squidextender，squidgesturepro，copyvault）通杀插件，安装即可生效。
@@ -4890,25 +4754,6 @@ MD5sum: d86b30edb4f9713f80db2bd07579a355
 SHA1: a559b5d75dd888a82cfae42cdb9544aed1259bbc
 SHA256: ec35afee73e3c3dd02755140d6c0af9bdd560f8b1ee22553dcd0008cbbfdf7ac
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.squidforce/index.json
-
-Package: com.Axs.squidgesturepro
-Name: SquidGesturePro(激活码版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
-Description: Gestures，激活码用户或需要激活码的用户安装此包，非激活码用户不要装!
-Maintainer: SquidForce
-Author: SquidForce
-Section: ⑫ 其他插件
-Architecture: iphoneos-arm64
-Version: 2.7.6-2
-Installed-Size: 6620
-Icon: https://axs66.github.io/pro/icon/gesturepro.png
-Filename: debs/com.Axs.squidgesturepro_2.7.6-2_iphoneos-arm64.deb
-Size: 1769472
-MD5sum: 5a72f85244a42675d0e67abc5207b134
-SHA1: 9943cc3a57af138d48e54919fa71de2f9b507b7d
-SHA256: 8b03cf6286fe2fc09ba69fa61178103ae451bc79ec3e278e754234aba0005606
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.squidgesturepro/index.json
 
 Package: com.Axs.stageduo
 Name: Dynamic Stage上下分屏
@@ -6089,23 +5934,6 @@ SHA1: f88e508c98715131f9c150366a7e1e5c345ed9eb
 SHA256: 8b94e3b01a26cd2f840d71a1b70e6913c7e5c5143c67d9a44b4dc8caf5565e73
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.xxhook/index.json
 
-Package: com.Axs.yuanjiao
-Name: 全局圆角
-Version: 1.8.6-END
-Architecture: iphoneos-arm64
-Description: 功能介绍：1.圆角位置包括：全局头像旋转、聊天界面(图片、视频、引用、长按消息、文件、红包、音乐、小程序、公众号、聊天记录、定位、名片、收藏、对话时间、群置顶等等)、消息列表界面（左滑、右滑），相册、会话、朋友圈、视频号等各种界面的圆角。2.横幅通知：粒子动画，视频特效等。 3.付费插件 9.9 授权，添加微信 VCR66T 授权。
-Maintainer: Axs
-Author: Axs
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
-Section: ⑩ Axs 精选
-Icon: https://axs66.github.io/pro/icon/wechat.png
-Filename: debs/com.Axs.yuanjiao_1.8.6-END_iphoneos-arm64.deb
-Size: 643040
-MD5sum: 835e6688fa01e49e1bfe01b64e9c93f1
-SHA1: caf67db59c96ef1c9caa898e03d72957d6a96116
-SHA256: 7d2a97c2597f800322e572a47c991a6f38b1e34dd5591dd0c0ca451888d5b50a
-SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.yuanjiao/index.json
-
 Package: com.Axs.zaire
 Maintainer: Axs
 Name: Zaire
@@ -7198,28 +7026,6 @@ SHA1: b7fabdafe90324f4d7709b490967dd78fbbb599e
 SHA256: 0ec6b866e4aceeb88f22b796b07cebc3cdca6929bd7e5b914b2c041bbe6f4ac6
 SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.screenlocktime/index.json
 
-Package: com.axs.screenshellpro
-Name: ScreenShell Pro 录屏套壳
-Description: 专业的 iOS 全局水印&套壳『截屏.录屏』增强工具。付费插件，65缘。授权请联系微信：VCR66T
- * 1. 录屏套壳渲染极快。
- * 2. 渲染过程中手机不发烫。
- * 3. 插件不需要任何依赖。
- * 4. 本插件是目前市面上最好的录屏套壳渲染工具。
-Maintainer: Axs
-Author: Axs
-Section: ⑩ Axs 精选
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Icon: https://axs66.github.io/pro/icon/screenshellpro.png
-Architecture: iphoneos-arm64
-Version: 5.2.0-61
-Installed-Size: 540
-Filename: debs/com.axs.screenshellpro_5.2.0-61_iphoneos-arm64.deb
-Size: 67960
-MD5sum: 7645b774e177e88f6faaf0b2db544833
-SHA1: 8ed5c103a309136baaea7c008e1e458e65161580
-SHA256: 3d25f72857143c1ad3e48e9b43ff7bbba23cb6b9ea1ad46e90b1c7a1bf03b488
-SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.screenshellpro/index.json
-
 Package: com.axs.snapper3tag
 Name: Snapper3 Expand
 Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
@@ -7337,35 +7143,6 @@ MD5sum: 6fc1838edcbd027d0ce4a36837b00499
 SHA1: 5aa686a34d7e4e95f87e053c75ddc35bcdd1f84c
 SHA256: 9cb8e4c8c3c45bdb04fea0dd326584b08c3a0417cb9d4c4c517af144446718b4
 SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.sst/index.json
-
-Package: com.axs.switchicon
-Name: Switch Icon
-Description: 一个强大的全局 UISwitch 开关控件，让原生开关显示更有个性；付费插件65缘，需要请联系微信：VCR66T
- * 一、纯代码开关组
- * 1. 动态组：昼夜开关、血瞳开关、液态开关，支持流畅的过渡动画与动态视觉效果；
- * 2. 静态组：日月开关、水滴开关、立体开关、温度开关、星月开关，覆盖多种精致静态样式；
- * 3. 液态开关：复刻 iOS 26 风格，并支持开启状态颜色自定义；
- * 4. 日月开关：支持太阳、云朵、月亮、星星颜色自定义，一个开关也能千变万化。
- * 二、素材开关组
- * 1. 素材开关：在指定路径放置 on.png/off.png 开关素材；
- * 2. 支持创建多套，在插件面板自由切换。
- * 三、温馨提示
- * 1. 早买早享受，后续免费更新；
- * 2. 后续增加新样式，新用户可能面临涨价。
-Maintainer: Axs
-Author: Axs
-Section: ⑩ Axs 精选
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Icon: https://axs66.github.io/pro/icon/switchicon.png
-Architecture: iphoneos-arm64
-Version: 5.2.0-139
-Installed-Size: 836
-Filename: debs/com.axs.switchicon_5.2.0-139_iphoneos-arm64.deb
-Size: 131544
-MD5sum: 96120f148b9bc67197c05c5d34ccdaed
-SHA1: 025cc798b4955f906630e2c07d8e7fe47ba46884
-SHA256: 4bcee64faade1910a653bc8a8e8f8b66253b9643cdbee47ce51191e92cdb55a2
-SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.switchicon/index.json
 
 Package: com.axs.touchtrail
 Name: TouchTrail
