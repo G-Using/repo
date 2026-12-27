@@ -360,6 +360,7 @@
     "netskao.pullclearnc",
     "netskao.tinyccmodules",
     "oldabi",
+    "org.example.clippa.kbai.bridge",
     "org.swift.protobuf.swiftprotobuf",
     "preferenceloader",
     "re.frida.server",
