@@ -9092,6 +9092,42 @@ SHA1: c1c28829fd6e71c190a67c5ed013d32a19482c5a
 SHA256: 33a732561bd249e6fe0d893330a835ead795476ad6f64bea8eadaac75e923350
 SileoDepiction: https://g-using.github.io/repo/depictions/com.sini.noapplemobilerepair/index.json
 
+Author: Jonathan Winger-lang
+Architecture: iphoneos-arm64
+Description: 备份
+Maintainer: Jonathan Winger-lang
+Version: 2.7.0
+Depends: mobilesubstrate, firmware (>= 12.1)
+Name: Snapper 2
+Section: ⑫ 其他插件
+Conflicts: com.jontelang.snapper, com.jontelang.snapper2, com.jontelang.snapper2.packix
+Package: com.sini.snapper2
+icon: https://sini921.github.io/repo/sileodepiction/icon/sn3.png
+Filename: debs/com.sini.snapper2-2.7.0-rootless.deb
+Size: 586452
+MD5sum: d7e73c713d9e2381b6a978e82a1d98af
+SHA1: df68d623f057b0d0e6e8f07fe27dcbfdbc5c8745
+SHA256: 2ea338106b08d4860bc5255cd68845eb0e3369c3cfbf3b78d6b476e309d9c44c
+SileoDepiction: https://g-using.github.io/repo/depictions/com.sini.snapper2/index.json
+
+Author: Jonathan Winger-lang
+Architecture: iphoneos-arm64
+Description: 备份
+Maintainer: Jonathan Winger-lang
+Version: 2.7.0
+Depends: mobilesubstrate, firmware (>= 12.1)
+Name: Snapper 2
+Section: ⑫ 其他插件
+Conflicts: com.jontelang.snapper, com.jontelang.snapper2, com.jontelang.snapper2.packix
+Package: com.sini.snapper2
+icon: https://sini921.github.io/repo/sileodepiction/icon/sn3.png
+Filename: debs/com.sini.snapper2_2.7.0_iphoneos-arm64.deb
+Size: 586612
+MD5sum: 0636ab437001734b82159e2d1fb8c07a
+SHA1: f64f9432cce7632fe3fbf0e51a7e5fa34b1d2ce4
+SHA256: 83b12d74a1929c3ca085214620c247936aef76e765ef782a982dc4a3db1682c6
+SileoDepiction: https://g-using.github.io/repo/depictions/com.sini.snapper2/index.json
+
 Package: com.sini.storeswitcher2
 Version: 1.0.4
 Section: ⑫ 其他插件
@@ -9482,7 +9518,7 @@ Name: CopylogX
 Description: cool
 Maintainer: wkk
 Author: wkk
-Section: ⑫ 其他插件
+Section: ⑭ 破解插件
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.2-7
@@ -9499,7 +9535,7 @@ Name: DialGuardX
 Description: 电话短信拦截与录音。
 Maintainer: 🐶陈庆
 Author: 🐶陈庆
-Section: ⑫ 其他插件
+Section: ⑭ 破解插件
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
 Architecture: iphoneos-arm64
 Version: 1.0-8
@@ -9517,7 +9553,7 @@ Name: KunIconDance
 Description: 爱坤跳舞。触发方式：摇晃一下手机。
 Maintainer: 🐶陈庆
 Author: 🐶陈庆
-Section: ⑫ 其他插件
+Section: ⑭ 破解插件
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0-1
@@ -9535,7 +9571,7 @@ Name: LyricIslandX
 Description: 歌词上岛，精致细节。
 Maintainer: 🐶陈庆
 Author: 🐶陈庆
-Section: ⑫ 其他插件
+Section: ⑭ 破解插件
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Architecture: iphoneos-arm64
 Version: 1.0-4
@@ -9553,7 +9589,7 @@ Name: RecordEyeX
 Description: cool
 Maintainer: 🐶陈庆
 Author: 🐶陈庆
-Section: ⑫ 其他插件
+Section: ⑭ 破解插件
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.1-0
@@ -9588,7 +9624,7 @@ Name: WeChatGlassBridge
 Description: cool
 Maintainer: 🐶陈庆
 Author: 🐶陈庆
-Section: ⑤ 微信增强
+Section: ⑭ 破解插件
 Depends: firmware (>= 15.0), mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0-4
@@ -10103,6 +10139,25 @@ Architecture: iphoneos-arm64
 Version: 2.1.5
 Installed-Size: 10464
 Filename: debs/小红薯2.1.5无根.deb
+Size: 4152926
+MD5sum: c31a60e1677923fab757ac6a6638dd7f
+SHA1: b83e6cbf4d56da207259b70c3abf861f59ce52de
+SHA256: c7c8bfc6966cb31e2cf36d9e7852c5fdabad1946f165792cf588fa285e669ca7
+SileoDepiction: https://g-using.github.io/repo/depictions/xhs.x/index.json
+
+Package: xhs.x
+Conflicts: com.xx.xhshook
+Replaces: com.xx.xhshook
+Name: 小红薯
+Description: 自用
+Maintainer: 𝙓
+Author: 𝙓
+Section: ⑫ 其他插件
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 2.1.5
+Installed-Size: 10464
+Filename: debs/小红薯_2.1.5_无根.deb
 Size: 4152926
 MD5sum: c31a60e1677923fab757ac6a6638dd7f
 SHA1: b83e6cbf4d56da207259b70c3abf861f59ce52de
