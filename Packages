@@ -7986,23 +7986,6 @@ SHA256: 7e204ef28aaaf511db331847212f4a11630f7a439876dc093e51345b60d35eba
 Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.ivglassplayer/index.json
 
-Package: com.gusing.tgsaveanywhere.rootful
-Name: telegram视频下载 (rootful)
-Description: 支持telegram视频保存到文件或者相册，支持禁止保存的频道，仅测试12.9.3版本，仅在ios16.5测试有效，无效请删除！
-Maintainer: G-Using
-Author: G-Using
-Section: ⑩ 我的出品
-Architecture: iphoneos-arm
-Version: 0.2.6
-Installed-Size: 360
-Filename: debs/com.gusing.tgsaveanywhere.rootful_0.2.6_iphoneos-arm.deb
-Size: 56636
-MD5sum: e188dbcf160e5f29f4c7dc96a121a5df
-SHA1: 786f03005347feb3b569d0b322cd240943c52887
-SHA256: 58d98cd393ad07220b5e84ae2f294a3801b4f6a8601ebb26ff56ce965afdc3d6
-Icon: https://g-using.github.io/repo/icons/com.gusing.tgsaveanywhere.rootful.png
-SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.tgsaveanywhere.rootful/index.json
-
 Package: com.gusing.tgsaveanywhere
 Name: telegram视频下载 (rootless, iOS15+)
 Description: 支持telegram视频保存到文件或者相册，支持禁止保存的频道，仅测试12.9.3版本，仅在ios16.5测试有效，无效请删除！
