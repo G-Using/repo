@@ -1,5 +1,6 @@
 {
   "packages": [
+    "ai.akemi.appsyncunified",
     "co.dynastic.ios.lib.flora",
     "com.0xkuj.safarix",
     "com.25mao.BubbleBox",
