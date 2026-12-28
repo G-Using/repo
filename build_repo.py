@@ -112,6 +112,12 @@ AUTO_REGISTRY = "_auto.json"
 # sileo-featured.json。没这个文件时仍按老逻辑跑，行为不变。
 MANAGER_FILE = "_manager.json"
 
+# 索引层自定义信息（由「源管理器.app」写入）：按包覆盖 Name / Author / Description / Icon。
+# 结构：{ "version": 1, "packages": { "<Package>": { "name": "...", "author": "...",
+#         "description": "...", "icon": "icons/<id>.custom.png", "iconVersion": 123 } } }
+# 只改索引和本地介绍页，deb 本体与校验和都不动。
+OVERRIDES_FILE = "_overrides.json"
+
 def _circled(n):
     # ①..⑳，超出 20 个退回 "21 " 这种两位数字前缀（码点同样小于汉字）
     if 1 <= n <= 20:
@@ -142,6 +148,54 @@ if MGR:
     MGR_BANNERS = MGR.get("banners") or []
     print(f"[manager] {MANAGER_FILE}: {len(MGR_SECTION_NAME)} 个分组 / "
           f"{len(MGR_PKG_SECTION)} 个包已分配 / {len(MGR_BANNERS)} 张 banner")
+
+
+def _load_overrides():
+    path = os.path.join(REPO_ROOT, OVERRIDES_FILE)
+    if not os.path.isfile(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            d = json.load(f)
+        pk = d.get("packages") if isinstance(d, dict) else None
+        return pk if isinstance(pk, dict) else {}
+    except Exception as e:
+        print("[覆盖] %s 解析失败，忽略: %s" % (OVERRIDES_FILE, e))
+        return {}
+
+
+OVERRIDES = _load_overrides()
+if OVERRIDES:
+    print("[覆盖] %s: %d 个包有自定义名称/作者/介绍/图标" % (OVERRIDES_FILE, len(OVERRIDES)))
+
+
+def _override(pkg_id):
+    ov = OVERRIDES.get(pkg_id) or {}
+    return ov if isinstance(ov, dict) else {}
+
+
+def _set_field(fields, order, key, value):
+    """大小写不敏感地替换一个 control 字段，保留规范字段名。"""
+    for k in [k for k in list(fields) if k.lower() == key.lower() and k != key]:
+        fields.pop(k, None)
+        while k in order:
+            order.remove(k)
+    fields[key] = value
+    if key not in order:
+        order.append(key)
+
+
+def _apply_override_fields(fields, order, ov):
+    name = (ov.get("name") or "").strip()
+    if name:
+        _set_field(fields, order, "Name", name)
+    author = (ov.get("author") or "").strip()
+    if author:
+        _set_field(fields, order, "Author", author)
+        _set_field(fields, order, "Maintainer", author)
+    desc = (ov.get("description") or "").strip()
+    if desc:
+        _set_field(fields, order, "Description", desc)
 
 # =======================================================
 
@@ -607,7 +661,9 @@ def _usage_md(fields, name):
 
 
 def _pkg_content(pkg_id, fields):
-    cur = CURATED_DESC.get(pkg_id) or {}
+    ov = _override(pkg_id)
+    # 自定义了详情介绍就完全按它来写，不再被 descriptions.json 里的人工旧文案盖掉
+    cur = {} if (ov.get("description") or "").strip() else (CURATED_DESC.get(pkg_id) or {})
     desc = (fields.get("Description") or "").strip()
     auto_intro, auto_feats = _auto_content(desc, fields.get("Name"))
     intro = (cur.get("intro") or "").strip() or auto_intro
@@ -756,10 +812,19 @@ def main():
         # 按包图标：icons/<Package>.png 存在就写进这条 stanza 的 Icon: 字段。
         # Sileo / Zebra 会用它在包列表和详情页显示图标。
         pkg_id = fields.get("Package", "").strip()
+        ov = _override(pkg_id)
+        if ov:
+            _apply_override_fields(fields, order, ov)
         if REPO_ICONS_DIR and pkg_id:
             icon_path = os.path.join(REPO_ROOT, REPO_ICONS_DIR, pkg_id + ".png")
             rewritten = None
-            if os.path.isfile(icon_path):
+            ov_icon = (ov.get("icon") or "").strip().lstrip("/")
+            if ov_icon:
+                # 自定义图标优先；带 ?v= 版本号，避免 Sileo 缓存旧图标
+                rewritten = REPO_BASE_URL + ov_icon
+                if ov.get("iconVersion"):
+                    rewritten += "?v=%s" % ov["iconVersion"]
+            elif os.path.isfile(icon_path):
                 rewritten = REPO_BASE_URL + REPO_ICONS_DIR + "/" + pkg_id + ".png"
             elif pkg_id in ICON_REWRITES:
                 # 搬来的包自带外链图标（指向别人的源），改写成本源已缓存的副本。
@@ -833,6 +898,8 @@ def main():
                 # 补齐「插件信息 / 软件源」两块：加了自定义 depiction 之后 Sileo 就不再
                 # 自动画那张详情表了，这里手动补上，保证每个插件页都够详细。
                 ensure_detail_block(depo_path, fields)
+                # 套用自定义作者 / 自定义简介（手工 / 本地化介绍页不会自动重建）
+                apply_depiction_override(depo_path, pkg_id, fields, ov)
                 for k in [k for k in fields if k.lower() in ("depiction", "sileodepiction")]:
                     fields.pop(k)
                     if k in order:
@@ -1121,6 +1188,78 @@ def strip_dup_source_link(path):
         print("      [详情] 写入失败:", path, e)
         return False
     print("      [详情] 去掉重复的源主页入口:", os.path.basename(os.path.dirname(path)))
+    return True
+
+
+def _depiction_views(doc):
+    tabs = doc.get("tabs")
+    if isinstance(tabs, list) and tabs and isinstance(tabs[0], dict) and isinstance(tabs[0].get("views"), list):
+        return tabs[0]["views"]
+    if isinstance(doc.get("views"), list):
+        return doc["views"]
+    return None
+
+
+def apply_depiction_override(path, pkg_id, fields, ov):
+    """把自定义作者 / 简介同步到已有介绍页（幂等）。
+
+    自动生成的介绍页在 ensure_depiction 里已经按覆盖后的字段重建；这里主要照顾
+    手工写的 / 从上游本地化来的介绍页：
+      - 插件信息表里的「作者」改成自定义作者，「维护者」行去掉（已统一写入 Author）；
+      - 第一段独立 Markdown 简介（详情介绍）替换成自定义文案。
+    """
+    if not isinstance(ov, dict) or not ov:
+        return False
+    author = (ov.get("author") or "").strip()
+    desc = (ov.get("description") or "").strip()
+    if not author and not desc:
+        return False
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            doc = json.load(f)
+    except Exception as e:
+        print("      [自定义] 读取介绍页失败，跳过:", path, e)
+        return False
+    views = _depiction_views(doc)
+    if views is None:
+        return False
+    changed = False
+    if author:
+        kept = []
+        for v in views:
+            if isinstance(v, dict) and v.get("class") == "DepictionTableTextView":
+                title = str(v.get("title") or "")
+                if title == "作者":
+                    if v.get("text") != author:
+                        v["text"] = author
+                        changed = True
+                    kept.append(v)
+                    continue
+                if title == "维护者":
+                    changed = True
+                    continue
+            kept.append(v)
+        if changed:
+            views[:] = kept
+    if desc and pkg_id not in _load_auto_registry():
+        for v in views:
+            if isinstance(v, dict) and v.get("class") == "DepictionMarkdownView":
+                md = str(v.get("markdown") or "")
+                if md.strip():
+                    if md.strip() != desc:
+                        v["markdown"] = desc
+                        changed = True
+                    break
+    if not changed:
+        return False
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print("      [自定义] 写入介绍页失败:", path, e)
+        return False
+    print("      [自定义] 已更新介绍页:", pkg_id)
     return True
 
 
