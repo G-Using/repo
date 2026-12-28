@@ -44,7 +44,7 @@ Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Maintainer: TIGI Software
 Author: TIGI Software
-Section: ⑤ 应用与工具
+Section: ⑥ 应用与工具
 Architecture: iphoneos-arm64e
 Version: 5.0.1-3
 Installed-Size: 28616
@@ -75,7 +75,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.mlgm.filzapatch/in
 
 Package: MisakaHelper
 Version: 2.1-0-END
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Priority: optional
 Architecture: iphoneos-arm64
 Replaces: MisakaHelper
@@ -102,7 +102,7 @@ Description: picsew长截图录屏cc模块，点击模块即可开始，第一�
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Maintainer: Ntonia
 Author: Ntonia
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
 Architecture: iphoneos-arm64e
 Version: 1.3.0+roothide.1
@@ -121,7 +121,7 @@ Description: picsew长截图录屏cc模块，点击模块即可开始，第一�
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Maintainer: Ntonia
 Author: Ntonia
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
 Architecture: iphoneos-arm64
 Version: 1.3.0
@@ -174,7 +174,7 @@ Name: 任务多样化卡片
 Description: 基于Ultra Switcher 改版 添加白名单模式和 ipad 风格显示 提升卡片响应速度
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate (>= 0.9.5000), ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
 Conflicts: com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
 Replaces: com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
@@ -194,7 +194,7 @@ Name: 任务多样化卡片
 Description: 基于Ultra Switcher 改版 添加白名单模式和 ipad 风格显示 提升卡片响应速度
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate (>= 0.9.5000), ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
 Conflicts: com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
 Replaces: com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
@@ -215,7 +215,7 @@ Version: 1.8-1
 Description: WCPulse
 Maintainer: huami
 Author: huami
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Filename: debs/WCPulse_1.8-1-arm64.deb
@@ -231,7 +231,7 @@ Version: 1.8-1
 Description: WCPulse
 Maintainer: huami
 Author: huami
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
 Filename: debs/WCPulse_1.8-1-arm64e.deb
@@ -267,7 +267,7 @@ Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
 Package: ai.akemi.appsyncunified
 Name: AppSync Unified
 Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
 Architecture: iphoneos-arm64e
 Version: 116.0
@@ -363,7 +363,7 @@ Name: SafariX
 Author: 0xkuj
 Maintainer: Axs
 Description: 此插件为iPhone自带浏览器增强插件，功能非常的多，强烈建议用safari的用户下载！
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Icon: https://axs666.github.io/pro/icon/safari.png
 Filename: debs/com.0xkuj.safarix_1.9.9.1_iphoneos-arm64.deb
 Size: 315028
@@ -376,7 +376,7 @@ Package: com.25mao.BubbleBox
 Name: 气泡盒子
 Version: 1.0-7
 Description: 微信气泡插件
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Author: Mao
@@ -394,7 +394,7 @@ Package: com.25mao.doutu.rootless
 Name: 斗图助手
 Version: 3.1-8
 Description: 微信斗图助手
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0)
 Priority: optional
 Author: Mao
@@ -430,7 +430,7 @@ Package: com.25mao.miyou.rootless
 Name: 微信助手
 Version: 3.9-5
 Description: 微信助手-Rootless版
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0)
 Priority: optional
 Architecture: iphoneos-arm64
@@ -449,7 +449,7 @@ Name: AMLyrics苹果音乐歌词
 Description: 该插件可以让系统自带的AppleMusic歌词进行优化，配合活字印刷术效果更棒。
 Maintainer: Lessica <82flex@gmail.com>
 Author: Lessica <82flex@gmail.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -523,7 +523,7 @@ Description:
  * Control Center module five-column layout
 Maintainer: Lessica
 Author: Lessica
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.2
@@ -631,7 +631,7 @@ Name: 3DAppVersionSpoofer
 Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs
 Maintainer: 0xkuj
 Author: 0xkuj
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: com.opa334.altlist
 Architecture: iphoneos-arm64
 Version: 2.1.1
@@ -682,7 +682,7 @@ SHA256: b9237a8836b74f67affccab091b6394984302d40c0fcad7683b7eac52b673e2d
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.BebopKeys/index.json
 
 Package: com.Axs.CCMusicPlayer
-Section: ① 控制中心
+Section: ③ 控制中心
 Installed-Size: 628
 Maintainer: Axs
 Architecture: iphoneos-arm64
@@ -703,7 +703,7 @@ Package: com.Axs.WCEhance
 Name: 微信增强
 Version: 2.0-1
 Description: 微信增强,用于优化一些反人类设计和增强功能。
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Author: Lxcloud
@@ -721,7 +721,7 @@ Package: com.Axs.WCElite
 Name: WCElite 微信优化
 Version: 1.3-7
 Description: 微信优化，基于WechatEnhance 1.1-9开源版优化。
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Author: 热心网友＆雪糕
@@ -738,7 +738,7 @@ Package: com.Axs.WCRefine
 Name: WCRefine 破解版
 Version: 2.1-5
 Description: 微信优化的重制版，基于微信8.0.64+版本制作。
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 14.0), mobilesubstrate
 Author: 傻网友
 Maintainer: Axs
@@ -756,7 +756,7 @@ Name: WCToolGesture输入框内嵌
 Description: 微信输入框内嵌按键，右边朋友圈命名: clock_regular，左边视频通话命名: icons_filled_large_image
 Maintainer: Axs
 Author: A
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -774,7 +774,7 @@ Name: 微信通话录音
 Description: 独立的微信通话录音机
 Maintainer: 花生米
 Author: 花生米
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.1-3
@@ -827,7 +827,7 @@ Author: 🅷🆆
 Description: AdGuard解锁会员。AdGuard 是 Safari 的超高效广告拦截器。它不仅可以删除烦人的 广告，还可以通过高级跟踪保护保护您的隐私。
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 1756
@@ -841,7 +841,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.adguard/index.
 
 Package: com.Axs.afc2d
 Version: 1.2.1
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: cy+cpu.arm64, mobilesubstrate, firmware (>= 11.0)
 Conflicts: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2, com.cannathea.afc2d-arm64
@@ -913,7 +913,7 @@ Maintainer: Axs
 Name: AIM Pro
 Description: iOS 16 Style Time & Date Lockscreen。iOS16样式的时间和日期锁屏。
 Author: alimaulana
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common (>= 2.0), com.spark.libsparkcolourpicker
 Conflicts: com.laughingquoll.watermelon, com.laughingquoll.watermelon.beta, moe.absolucy.lucient, moe.absolucy.lucient.trial, org.coolstar.ventana-modern, xyz.royalapps.jellyfish, hi.my.name.is.ubik.kalm, love.litten.diary, com.eliofegh.tulipe, com.ali.aim, com.icraze.nexus
 Architecture: iphoneos-arm64
@@ -932,7 +932,7 @@ Name: AlwaysDark
 Depends: mobilesubstrate, preferenceloader, com.spark.libsparkapplist
 Description: 运行特定的应用程序始终处于黑暗/光模式
 Author: KingPuffdaddi
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.2.3
 Icon: https://axs66.github.io/pro/icon/alwaysdark.png
@@ -948,7 +948,7 @@ Maintainer: Axs
 Name: OSAnalytics
 Description: Enables various enhancements within stock iOS crashlogs，在库存iOS CrashLogs中启用各种增强功能。
 Author: daniel & PoomSmart
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, firmware (>= 13.0)
 Architecture: iphoneos-arm64
 Version: 0.0.4
@@ -1073,7 +1073,7 @@ Author: 🅷🆆
 Description: APTV解锁永久SVIP
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 1448
@@ -1087,7 +1087,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.aptv/index.jso
 
 Package: com.Axs.aria
 Version: 0.9.8~RC
-Section: ① 控制中心
+Section: ③ 控制中心
 Maintainer: Axs
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
@@ -1159,7 +1159,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.autolockscreen
 
 Package: com.Axs.autoscroll
 Version: 1.0.5
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
@@ -1178,7 +1178,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.autoscroll/ind
 
 Package: com.Axs.backgrounderaction15
 Version: 0.1.0
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: mobilesubstrate, com.opa334.ccsupport
 Architecture: iphoneos-arm64
@@ -1197,7 +1197,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.backgrounderac
 
 Package: com.Axs.backgroundretainer
 Version: 0.0.1-7
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.dopamine.swapforcer
@@ -1221,7 +1221,7 @@ Name: Badge灵动角标
 Version: 0.0.1
 Description: 让你的APP角标变的灵动起来，就是会动，非常不错的小插件，无设置项，注销即可生效！喜欢的小伙伴们可以入手了。
 Author: Phuc Do <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/badge.png
 Maintainer: Axs <qiaozhani000@163.com>
@@ -1253,7 +1253,7 @@ Package: com.Axs.bettercc
 Maintainer: Axs
 Name: BetterCC 自定义控制中心
 Version: 0.0.55
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Depends: mobilesubstrate, firmware (>= 14), ws.hbang.common (>= 1.17), com.opa334.ccsupport
 Author: Miguelaka95
@@ -1288,7 +1288,7 @@ Name: 壁纸vip
 Description: 壁纸(5.0.3版本)解锁会员
 Maintainer: Axs
 Author: fries
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.0-6
@@ -1306,7 +1306,7 @@ Name: 注入黑名单 (injectBlackList)
 Description: 将应用进程注入黑名单以屏蔽越狱检测，配合Choicy禁止注入。并不是所有应用都可以使用，需要自行测试！
 Maintainer: Axs
 Author: A
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.0.5
@@ -1343,7 +1343,7 @@ Name: BlurryBadges角标颜色自适应
 Version: 1.5.3
 Description: 角标颜色自适应，APP是什么颜色，通知角标就是什么颜色！
 Author: PoomSmart <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
 Conflicts: org.thebigboss.blurrybadges, com.spicat.blurrybadges
 Maintainer: Axs <qiaozhani000@163.com>
@@ -1416,7 +1416,7 @@ Version: 1.6.5
 Description: 广告加速、通用去广告、游戏增强去广、触摸轨迹、本地验证内购解锁，三指双击唤醒功能菜单，双指双击隐藏菜单!
 Maintainer: iosrxwy
 Author: iosrxwy
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/bzhelper.png
@@ -1434,7 +1434,7 @@ Name: CAHighFPS-120刷新率
 Description: 这是一款非常不错的免费锁120Hz刷新率的插件，适用于iPhone13Pro以上机型。让CoreAnimation应用使用最高可用帧率。帧率和颜色可以自定义。
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0), com.opa334.altlist (>= 1.0.4), ws.hbang.alderis (>= 1.1)
 Installed-Size: 360
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Author: PoomSmart
 Icon: https://axs66.github.io/pro/icon/cahighfps.png
@@ -1450,7 +1450,7 @@ Name: CalculatorHistory 苹果计算器历史记录
 Description: Calculator gains history!记录苹果自带计算器历史计算过程！
 Maintainer: Axs
 Author: fiore
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.2
@@ -1464,7 +1464,7 @@ SHA256: f90c8d4575bfb2b82e21f4cfa8a42600c68fd1de199d12104cbded91ed4701ad
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.calculatorhistory/index.json
 
 Package: com.Axs.cc18
-Section: ① 控制中心
+Section: ③ 控制中心
 Installed-Size: 376
 Maintainer: Axs
 Architecture: iphoneos-arm64
@@ -1488,7 +1488,7 @@ Description:
  * Round CC modules replication, like in iOS 18
 Maintainer: Axs
 Author: dvntm
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate (>= 0.9.5000), firmware (< 18.0)
 Architecture: iphoneos-arm64
 Version: 0.0.3
@@ -1507,7 +1507,7 @@ Name: CCAudioPlay控制中心播放器
 Description: 播放器美化 不支IOS15
 Maintainer: Axs
 Author: thefool
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.0.1-94+debug
@@ -1526,7 +1526,7 @@ Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Description: Quickly clean up all red badge on desktop via Control Center, Support iOS15+。快速通过控制中心清理桌面上的所有红色徽章，支持ios15+
 Maintainer: Axs
 Author: Netskao
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Version: 1.2-6
 Installed-Size: 224
@@ -1561,7 +1561,7 @@ Maintainer: Axs
 Version: 1.1.1
 Depends: mobilesubstrate, firmware (>= 14.0), ws.hbang.alderis
 Name: CCBorder控制中心发光
-Section: ① 控制中心
+Section: ③ 控制中心
 Conflicts: com.fiore.ccborder, alias20.coolcc, com.dao.coolcc, com.hk.coolcc, com.4nni3.coolcc
 Sponsor: Axs
 Installed-Size: 404
@@ -1579,7 +1579,7 @@ Name: 控制中心发光
 Description: 控制中心发光
 Maintainer: Simon
 Author: Simon
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 2.0.3
@@ -1598,7 +1598,7 @@ Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Description: Quickly enable or disable Wake on Lift from Control Center, Support iOS15+。快速启用或禁用从控制中心的升降机上的唤醒，支持ios15+
 Maintainer: Axs
 Author: Netskao
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Version: 1.1-1
 Installed-Size: 172
@@ -1616,7 +1616,7 @@ Depends: mobilesubstrate, firmware (>= 13.0)
 Description: 为控制中心的音乐模块添加动画
 Maintainer: simon
 Author: simon
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Version: 2.4
 Installed-Size: 564
@@ -1633,7 +1633,7 @@ Name: CCUIPlayer 控制中心音频背景
 Description: 控制中心音频窗口背景插件
 Maintainer: Axs
 Author: 🐶
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.7
@@ -1651,7 +1651,7 @@ Name: 控制中心天气
 Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
 Maintainer: Axs
 Author: simon
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate, firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 1.0.4
@@ -1666,7 +1666,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.ccweathermodul
 
 Package: com.Axs.cellbadge
 Name: CellBadge 系统设置前缀图标
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Priority: optional
 Depends: mobilesubstrate, preferenceloader
 Maintainer: Axs
@@ -1688,7 +1688,7 @@ Maintainer: Axs
 Name: CenterSwitcherLabels 标题居中
 Description: Centers the label and app icon in the iOS app switcher for a cleaner look.将标签和应用程序图标置于iOS App Switcher中，以使外观更干净。
 Author: Korboy
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -1706,7 +1706,7 @@ Name: ChatCapture
 Description: 群聊/私聊 多选消息(长)截图插件，默认生效，多选消息后点击「更多」→ 截图 / 截图(打码)；齿轮图标进入设置。
 Maintainer: HM
 Author: HM
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0-7
@@ -1743,7 +1743,7 @@ Depends: mobilesubstrate, ws.hbang.alderis
 Description: 底部横条动态颜色，基于开源代码重新编译，修复支持iOS15+无根越狱
 Maintainer: Afnan Ahmad & SINI
 Author: Afnan Ahmad & SINI
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.0-2
 Installed-Size: 480
@@ -1797,7 +1797,7 @@ Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: Customize the height of the bottom of the X-keyboard, the height of the bottom of the earth, etc.自定义X键盘底部的高度，地球底部的高度等。可以解决1.3.7版Svp分屏开启后，地球或者语音按不动的问题。
 Maintainer: Axs
 Author: Netskao
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.1-9
 Installed-Size: 1044
@@ -1853,7 +1853,7 @@ Depends: firmware (>= 14.0), mobilesubstrate
 Description: 全局日月开关，控制中心中的（音量和亮度）水平滑块，键盘设置等三个功能。
 Maintainer: Axs
 Author: A
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 520
@@ -1887,7 +1887,7 @@ Name: 控制中心模块
 Description: 用于部分自用控制中心模块2x1布局以及素材替换，半越狱不再卑微。
 Maintainer: Axs
 Author: Simon
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 2.1
@@ -1907,7 +1907,7 @@ Architecture: iphoneos-arm64
 Description: Clipboard history manager for iOS!
 Maintainer: Axs
 Author: TomT000
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Conflicts: com.0xkuj.copylogfix16
 Version: 1.7.1
 Installed-Size: 2240
@@ -1921,7 +1921,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.copylog/index.
 
 Package: com.Axs.cozybadges
 Version: 2.1
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: firmware (>= 13.0), mobilesubstrate, org.thebigboss.libcolorpicker (>= 1.6.7)
 Architecture: iphoneos-arm64
@@ -1979,7 +1979,7 @@ Name: 微信联系人通知声音自定义
 Description: 自定义微信联系人通知声音（似乎对mp3文件不太友好）。使用方式：在对话框中，长按对方头像即可。
 Maintainer: be-huge
 Author: be-huge
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -2016,7 +2016,7 @@ Name: DenyPhotoAlbums相册增强
 Version: 1.2.1
 Description: 系统照片增强，隐藏多个自定义选项
 Author: CydiaGeek <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, firmware (>= 10.0), preferenceloader
 Maintainer: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/denyphotoalbums.png
@@ -2069,7 +2069,7 @@ Description: 强制取消系统弹窗，如授权弹窗、app签名到期弹窗�
 Depends: mobilesubstrate, preferenceloader
 Maintainer: Axs
 Architecture: iphoneos-arm64
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Version: 1.0.0
 Installed-Size: 620
 Icon: https://axs66.github.io/pro/icon/dismissalert.png
@@ -2124,7 +2124,7 @@ Author: liuf
 Description: 动态圆角动态装饰图!
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 204
@@ -2306,7 +2306,7 @@ Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 壁纸插件，将你喜欢的视频设置成桌面或者锁屏壁纸，需要安装onesettings收纳插件，在本源里面搜索onesettings安装即可。
 Maintainer: Axs
 Author: Traurige & Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/eneko.png
 Architecture: iphoneos-arm64
 Version: 1.5.1
@@ -2356,7 +2356,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.ersatz/index.j
 
 Package: com.Axs.events
 Version: 1.0
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Architecture: iphoneos-arm64
 Installed-Size: 1828
@@ -2374,7 +2374,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.events/index.j
 
 Package: com.Axs.ezswipe
 Version: 1.1.1
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
@@ -2395,7 +2395,7 @@ Package: com.Axs.faka
 Name: 自动发卡
 Version: 1.2-5
 Description: 微信自动发卡1.2-5，本地发卡，api发卡...
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Author: xuegao
@@ -2432,7 +2432,7 @@ Name: 隐藏文件App底栏
 Description: 隐藏文件App底部功能选项卡
 Maintainer: dvntm
 Author: dvntm
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -2487,7 +2487,7 @@ Name: Filza滑动多选
 Description: Filza 支持滑动多选文件，告别逐个点击
 Depends: mobilesubstrate (>= 0.9.5000)
 Installed-Size: 184
-Section: ⑤ 应用与工具
+Section: ⑥ 应用与工具
 Maintainer: Axs
 Author: korboy
 Icon: https://axs66.github.io/pro/icon/filza.png
@@ -2504,7 +2504,7 @@ Author: 🅷🆆
 Description: 疯狂背单词 解锁vip
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 1708
@@ -2546,7 +2546,7 @@ Description: 温馨提示:
  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
 Maintainer: Axs
 Author: be-huge
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 1.6.0-6
@@ -2582,7 +2582,7 @@ Name: FreePIP窗口模式
 Description: 任意调整画中画大小和位置，长按画中画窗口切换模式！
 Maintainer: Axs
 Author: Soh Satoh & SINI
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.0.5
@@ -2603,7 +2603,7 @@ Description: 这款插件的作用是:工具栏图标映射
  * 命名规则：与FV设置界面arc工具栏排序界面的名字为准。如：锁屏.png、截图.png、录屏.png
 Maintainer: icon
 Author: icon
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -2622,7 +2622,7 @@ Author: baiy
 Description: 微信图标点击动画动效，模拟果冻弹性反馈！
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 5.2.0
 Installed-Size: 204
@@ -2675,7 +2675,7 @@ Depends: mobilesubstrate, firmware (>= 15.0)
 Description: 功能强大的iOS位置工具
 Maintainer: Axs
 Author: pxx917144686
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 0.3
 Installed-Size: 1308
@@ -2693,7 +2693,7 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Description: Shake the phone once on the desktop, and the app will start a gravity-sensing dance; shake the phone again to return to normal. Only supports iOS 15.0-16.6.1 systems
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/gravitation.png
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -2711,7 +2711,7 @@ Author: 白衣
 Description: 给Wechat套上一层玻璃质感的图标。
 Depends: mobilesubstrate
 Maintainer: baiy
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 8.8.8
 Installed-Size: 436
@@ -2798,7 +2798,7 @@ Name: HideKBSettings
 Package: com.Axs.hidekbsettings
 Pre-Depends: firmware (>= 11.0)
 Depends: mobilesubstrate, preferenceloader
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Author: A
 Description: 隐藏键盘切换中的"键盘设置"选项
 Architecture: iphoneos-arm64
@@ -2851,7 +2851,7 @@ Name: HorizontalSliders控制中心水平滑动
 Description: 使控制中心的亮度和音量滑块水平滑动。
 Maintainer: Axs
 Author: Nightwind
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -2868,7 +2868,7 @@ Package: com.Axs.ibisPaintX
 Name: 爱笔思画X 解锁VIP
 Version: 0.1-1
 Description: 爱笔思画解锁会员
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Depends: firmware (>= 5.0), mobilesubstrate
 Author: iosrxwy
 Architecture: iphoneos-arm64
@@ -2908,7 +2908,7 @@ Description:
  * 6.对于需要多个-d -j参数的话 直接写多个-d -j参数即可。
 Maintainer: Axs
 Author: Netskao
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 1.5-2
@@ -2962,7 +2962,7 @@ Architecture: iphoneos-arm64
 Name: iOSSecuritySuite屏蔽越狱检测
 Description: 绕过 iOSSecuritySuite 越狱检测
 Depends: mobilesubstrate
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Author: waruhachi
 Icon: https://axs66.github.io/pro/icon/iossecuritysuite.png
@@ -2993,7 +2993,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.jikan/index.js
 
 Package: com.Axs.jptext
 Version: 1.0
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Author: A
 Description: 
  更改键盘文字。
@@ -3034,7 +3034,7 @@ Name: KBApp
 Version: 1.5
 Description: You can arrange apps on the dock of keyboard｜KBApp 是一款在键盘底部添加快捷按钮或者App的插件
 Author: Dcsyhi
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Maintainer: Dcsyhi
 Icon: https://axs66.github.io/pro/icon/kbapp.png
@@ -3053,7 +3053,7 @@ Author: zqbb
 Maintainer: zqbb
 Conflicts: com.zqbb.hello.keyboard.ai
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy,com.axs.compatibility
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Version: 6.6.6-3
 Installed-Size: 10995
 Icon: https://axs66.github.io/pro/icon/keyboardai.png
@@ -3084,7 +3084,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.keyboardport/i
 
 Package: com.Axs.keyboards
 Priority: optional
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Installed-Size: 168
 Maintainer: Axs
 Architecture: iphoneos-arm64
@@ -3125,7 +3125,7 @@ Name: 口算出题助手vip
 Description: 苹果商店搜索“口算出题助手”下载，然后安装这个插件即可解锁vip。尽在2.5.9版本测试。
 Maintainer: Axs
 Author: fries
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.0-7
@@ -3144,7 +3144,7 @@ Name: 快斗
 Version: 0.1-1
 Description: 微信插件* 发送文字自动转换为表情* 需要同时安装微信助手和微信插件管理
 Author: Mao <qiaozhani000@163.com>
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Maintainer: Axs <qiaozhani000@163.com>
@@ -3162,7 +3162,7 @@ Architecture: iphoneos-arm64
 Description: KuroCat桌宠（只注入 com.tencent.xin 微信）。内置 12 只 canvas 绘制猫猫（小黑猫/布偶猫/大橘猫/三花猫/奶牛猫/暹罗猫/灰猫/白猫/德文猫/美短猫/狸花猫/大肥鱼），打字跟手敲键盘、猛滑握鼠标、闲置彩蛋、密码防偷窥、多猫交接、锁定位置（拖不动·不游走）、隐藏猫猫（摇一摇恢复）、仅聊天界面显示、黑白设置面板；wcplugins 插件归纳开关。
 Maintainer: 怂皮花蛋
 Author: 怂皮花蛋
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.Axs.kuropet_1.14.11_iphoneos-arm64.deb
@@ -3181,7 +3181,7 @@ Depends: mobilesubstrate, preferenceloader, com.spark.libsparkcolourpicker (>= 1
 Author: Spark
 Name: Laetus键盘自定义
 Architecture: iphoneos-arm64
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Icon: https://axs66.github.io/pro/icon/laetus.png
 Filename: debs/com.Axs.laetus_3.5.1_iphoneos-arm64.deb
 Size: 835228
@@ -3191,7 +3191,7 @@ SHA256: 76d6762ddc2b79a9f9cc17aa1419a27445a5b718f6113046f7573d9224cdd44e
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.laetus/index.json
 
 Package: com.Axs.latchkey
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Installed-Size: 13476
 Maintainer: Maxwell Dausch
 Architecture: iphoneos-arm64
@@ -3452,7 +3452,7 @@ Depends: mobilesubstrate
 Author: Axs
 Name: 锁屏优化
 Architecture: iphoneos-arm64
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Icon: https://axs66.github.io/pro/icon/lockscreen.png
 Filename: debs/com.Axs.lockscreen_1.1_iphoneos-arm64.deb
 Size: 3428
@@ -3502,7 +3502,7 @@ Description: Set memorystatus to avoid being killed by the system
 Maintainer: zqbb
 Author: zqbb
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl,com.axs.compatibility
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Version: 3.9.0-6
 Installed-Size: 11450
 Icon: https://axs66.github.io/pro/icon/memorystatus.png
@@ -3515,7 +3515,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.memorystatus/i
 
 Package: com.Axs.mikotohelper
 Version: 1.3.6-10
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Priority: optional
 Architecture: iphoneos-arm64
 Replaces: mikotohelper
@@ -3540,7 +3540,7 @@ Name: MilkyWay 分屏插件
 Description: Windowed multitasking for iOS 17-18 and 26. A modern rewrite of MilkyWay2 by akusio.
 Maintainer: Reborn
 Author: Reborn
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 5.2.0-1
@@ -3577,7 +3577,7 @@ Depends: mobilesubstrate
 Description: 锁屏时候，音乐播放器缩小，很美观。无设置。
 Maintainer: Mr.Zhang
 Author: Mr.Zhang
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Conflicts: com.skypain.minilsp
@@ -3615,7 +3615,7 @@ Maintainer: Axs
 Author: Carck
 Version: 0.1-1+debug
 Installed-Size: 76
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.Axs.misaka_0.1-1+debug_iphoneos-arm64.deb
 Size: 5532
@@ -3629,7 +3629,7 @@ Name: 微信语音跑马灯
 Description: mokeygg
 Maintainer: mokey
 Author: mokey
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.0-148
@@ -3649,7 +3649,7 @@ Conflicts: net.tateu.moorebarx13, net.tateu.moorebarx16
 Description: 新晋状态栏插件，可将通知图标悬于状态栏，自定义状态栏控制中心样式，显示系统开关状态等
 Maintainer: tateu
 Author: tateu
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.0.0~beta1.0.5
 Installed-Size: 968
@@ -3667,7 +3667,7 @@ Name: MoveNotification16
 Depends: mobilesubstrate, preferenceloader
 Description: iOS16上的移动通知。
 Author: JunesiPhone
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.0
 Icon: https://axs66.github.io/pro/icon/movenotification16.png
@@ -3682,7 +3682,7 @@ Package: com.Axs.msgfilt.rootless
 Description: 消息屏蔽助手
 Version: 1.0-7
 Priority: optional
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: Axs
 Depends: firmware (>= 5.0)
 Architecture: iphoneos-arm64
@@ -3757,7 +3757,7 @@ Name: iOS18 音乐播放器
 Author: liuf
 Description: 控制中心音乐播放器仿ios18样式!
 Maintainer: Axs
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 168
@@ -3883,7 +3883,7 @@ Name: OCD5
 Version: 5.4.1.1
 Description: 根据App图标颜色来自适应App名称和角标的颜色，5系列更多新功能，有类似dotto+插件的圆点/空心效果，精简无用文件，替换插件图标。
 Author: b4db1r3
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: com.mrgcgamer.libgcuniversal, preferenceloader, ws.hbang.common, ws.hbang.alderis
 Conflicts: com.noisyflake.cozybadges, com.dao.ocd, com.yourepo.b4db1r3r3p0.ocd, com.b4db1r3.ocd, com.dao.ocd5lite
 Maintainer: b4db1r3 <nfive060@gmail.com>
@@ -3901,7 +3901,7 @@ Name: PanCake
 Version: 2.3
 Description: 所有应用程序在屏幕中间往左或者往右滑，可以返回上一步操作。
 Homepage: https://axs66.github.io/pro
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.opa334.altlist, firmware (>= 11.0)
 Author: AnthoPak
 Maintainer: AnthoPak
@@ -3919,7 +3919,7 @@ Name: Passby智能化面容
 Version: 1.9.1
 Description: Bypass passcode in many ways临时绕过人脸，WiFi自动解锁。
 Author: M哥 <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 9.0), mobilesubstrate (>= 0.9.5000), preferenceloader
 Icon: https://axs66.github.io/pro/icon/passby.png
 Maintainer: Axs <qiaozhani000@163.com>
@@ -3954,7 +3954,7 @@ Name: Picsew长截图 vip
 Version: 1.0.0
 Description: App Store搜索Picsew，一款非常好用的长截图软件！本插件已默认解除Pro权限，如果无效请删除重下软件，测试版本号为3.11.4！无任何广告弹窗！
 Author: x <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/picsew.png
 Maintainer: axs <qiaozhani000@163.com>
@@ -3967,7 +3967,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.picsewvip/inde
 
 Package: com.Axs.picturemodule
 Maintainer: Axs
-Section: ① 控制中心
+Section: ③ 控制中心
 Architecture: iphoneos-arm64
 Version: 1.2
 Depends: firmware (>= 12.0), mobilesubstrate, com.opa334.ccsupport, oldabi
@@ -3988,7 +3988,7 @@ Maintainer: Axs
 Name: PlampyCC 自定义背景图
 Description: 控制中心UI美化，自定义背景图
 Author: A
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate, preferenceloader, ws.hbang.common
 Architecture: iphoneos-arm64
 Version: 1.0.2
@@ -4008,7 +4008,7 @@ Name: PlampyUIPro
 Architecture: iphoneos-arm64
 Author: Phuc Do
 Maintainer: Phuc Do
-Section: ① 控制中心
+Section: ③ 控制中心
 Icon: https://axs66.github.io/pro/icon/plamyuipro.png
 Filename: debs/com.Axs.plamyuipro_1.0_iphoneos-arm64.deb
 Size: 727924
@@ -4079,7 +4079,7 @@ Depends: mobilesubstrate, preferenceloader, ws.hbang.common, ws.hbang.alderis, f
 Architecture: iphoneos-arm64
 Description: Prokeys是iPhone的触觉RGB键盘，Prokeys是iOS键盘的本应有的。您可以从字面上感觉到每一个击键，可以自定义键盘和键盘的外观，并且可以添加美丽的动画，以便您输入的每个字母都带有充满活力的颜色。为了使其变得更好，您可以对每个功能进行微调，以便您的键盘非常适合您！
 Author: Justin Proulx
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Version: 1.1.2
 Icon: https://axs66.github.io/pro/icon/prokeys.png
 Filename: debs/com.Axs.prokeys_1.1.2_iphoneos-arm64.deb
@@ -4095,7 +4095,7 @@ Author: 🅷🆆
 Description: 解锁VIP
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 1836
@@ -4156,7 +4156,7 @@ Description: Pullover-X窗口调度版
  3、优化副窗口弹出方式：长按收藏栏图标自动弹窗，副窗口与主卡运行不同 App。
  4、快捷操作：主卡双击收藏栏转全屏；长按 App 跳转副窗口；副窗口底部两角拖拽缩放；顶部多功能键快捷切换场景。
  5、本次插件开发暂告一段落。插件完全免费开放使用，如遇 BUG 或体验瑕疵，还请大家多多包涵。
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro
 Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro
@@ -4232,7 +4232,7 @@ Name: 扫描全能王vip
 Description: 扫描全能王(6.92.0版本)解锁会员
 Maintainer: Axs
 Author: fries
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.0-8
@@ -4327,7 +4327,7 @@ Name: 锁屏录屏
 Version: 1.1.0
 Description: 使手机在锁屏状态也可以继续录屏。
 Author: Muirey03 & lclrc <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/recordanywhere.png
 Maintainer: Muirey03 & lclrc <qiaozhani000@163.com>
@@ -4362,7 +4362,7 @@ Name: RecordPause录像暂停
 Version: 2.0.5
 Description: Pause/resume video recording.模仿iOS18功能，在开启相机录视频的时候左下角增加一个暂停键，非常的好用，从此以后录视频也可以暂停啦。
 Author: PoomSmart <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, firmware (>= 13.0), firmware (<< 18.0)
 Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
 Icon: https://axs66.github.io/pro/icon/camera.png
@@ -4433,7 +4433,7 @@ Maintainer: Axs
 Name: Satella
 Description: Modern in-app purchase cracker
 Author: Paisseon
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 13.0), preferenceloader, com.opa334.altlist
 Architecture: iphoneos-arm64
 Version: 1.9.0
@@ -4451,7 +4451,7 @@ Name: ScreenCore
 Description: 这是王云龙抄袭的分屏
 Maintainer: 王云龙
 Author: 王云龙
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
 Architecture: iphoneos-arm64
 Version: 1.0.6-1
@@ -4470,7 +4470,7 @@ Name: Sentinel越狱守护
 Version: 1.3.2
 Description: Stop losing your jailbreak when your battery dies!当关机重启后，不再失去越狱环境，大家自行测试，无效就卸载！
 Author: MegaDev
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate,ws.hbang.common,preferenceloader,com.opa334.ccsupport
 Maintainer: Axs
 Icon: https://axs66.github.io/pro/icon/sentinel.png
@@ -4506,7 +4506,7 @@ Depends: mobilesubstrate, preferenceloader
 Description: 将好看的小部件带到设置首页！
 Maintainer: shepgoba
 Author: shepgoba
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.2.3
 Installed-Size: 512
@@ -4635,7 +4635,7 @@ Depends: mobilesubstrate
 Description: 缩小键盘与底部的间隙，无设置项，安装注销生效。
 Maintainer: iCraze
 Author: iCraze
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.1
 Installed-Size: 152
@@ -4710,7 +4710,7 @@ Name: Souvenir锁屏自定义
 Description: Lockscreen customization tweak!
 Maintainer: Elio Feghali
 Author: Elio Feghali
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.14
@@ -4742,7 +4742,7 @@ SHA256: 1156ac65fd0643c66432a0dde1aaf6eccdc8f73a3e509d6c859f885a65473315
 SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.spectrums/index.json
 
 Package: com.Axs.split-view-pro-helper
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Installed-Size: 13792
 Maintainer: sunshinesong
 Architecture: iphoneos-arm64
@@ -4768,7 +4768,7 @@ Version: 1.4.1
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader, com.opa334.altlist
 Name: SVP分屏独立版
 Architecture: iphoneos-arm64
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Installed-Size: 5624
 Package: com.Axs.split-view-pro
 Icon: https://axs66.github.io/pro/icon/svp.png
@@ -4785,7 +4785,7 @@ Name: SpringAnimations桌面动画
 Version: 1.1.1
 Description: 桌面动画，原图标太丑，换了个图标以及汉化
 Author: CydiaGeek
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, firmware (>= 11.0), preferenceloader
 Icon: https://axs66.github.io/pro/icon/springanimations.png
 Maintainer: Axs
@@ -4801,7 +4801,7 @@ Name: SquidForce VIP
 Description: 乌贼三件套(squidextender，squidgesturepro，copyvault）通杀插件，安装即可生效。
 Maintainer: BVN
 Author: BVN
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Depends: firmware (>= 15.0), mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0.1-1
@@ -4820,7 +4820,7 @@ Architecture: iphoneos-arm64
 Description: Stage Manager Reimagined for iPhone
 Maintainer: Axs
 Author: tomt000
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, preferenceloader
 Version: 1.2
 Installed-Size: 4900
@@ -4856,7 +4856,7 @@ Depends: mobilesubstrate
 Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安装
 Maintainer: Axs
 Author: uz.ra
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 172
@@ -4873,7 +4873,7 @@ Name: Stheno
 Description: Medusa,Jump Whenever。
 Maintainer: Crassna
 Author: Crassna
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
 Architecture: iphoneos-arm64
 Version: 77.1.4.8
@@ -4911,7 +4911,7 @@ Conflicts: net.tateu.strongerfi
 Architecture: iphoneos-arm64
 Description: 自动切换到最强的WiFi网络.
 Author: tateu
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Version: 1.0.1
 Icon: https://axs66.github.io/pro/icon/strongerfi12.png
 Filename: debs/com.Axs.strongerfi12_1.0.1_iphoneos-arm64.deb
@@ -4926,7 +4926,7 @@ Name: SwapForcer后台留存
 Description: 强制启用并稳定运行iOS 16的Swap机制,提高应用留存率。
 Maintainer: Dopamine User
 Author: colorBlack
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Prefix: /var/jb
 Architecture: iphoneos-arm64
@@ -4943,7 +4943,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.swapforcer/ind
 Package: com.Axs.swipeextender
 Version: 1.6.1~2
 Architecture: iphoneos-arm64
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: MiRO
 Author: MiRO
 Installed-Size: 614
@@ -5054,7 +5054,7 @@ Name: TapticBoard键盘震动
 Version: 1.2
 Description: Taptic keyboard without any lag!原生键盘添加震动反馈。
 Author: P2KDev <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate,firmware (>= 13.0)
 Icon: https://axs66.github.io/pro/icon/tapticboard.png
 Maintainer: Axs <qiaozhani000@163.com>
@@ -5112,7 +5112,7 @@ Depends: mobilesubstrate
 Description: 微信主题美化插件 - ThemeLab
 Maintainer: duo
 Author: duo
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 1.7.0-2
 Installed-Size: 6868
@@ -5130,7 +5130,7 @@ Author: A
 Description: 温控
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 0.0.3-1
 Installed-Size: 168
@@ -5149,7 +5149,7 @@ Maintainer: Axs
 Installed-Size: 123
 Depends: mobilesubstrate (>= 0.9.5000)
 Author: gblw
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Name: 净化复活（微Q音）
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/wechat.png
@@ -5166,7 +5166,7 @@ Name: Togglow 控制中心发光
 Version: 1.0.8
 Description: Make the control center your own !控制中心美化，发光
 Author: smokin1337 <qiaozhani000@163.com>
-Section: ① 控制中心
+Section: ③ 控制中心
 Depends: mobilesubstrate, org.thebigboss.libcolorpicker,oldabi
 Icon: https://axs66.github.io/pro/icon/togglow.png
 Maintainer: Axs <qiaozhani000@163.com>
@@ -5197,7 +5197,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.touchvis/index
 Package: com.Axs.touxiang
 Name: 微信头像圆角
 Description: 微信头像自定义调整，圆角，边框及颜色等
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: touxiang
 Author: A
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -5217,7 +5217,7 @@ Name: TrollDecryptJB
 Description: Decrypt Appstore App that require higher iOS，only ios15-16
 Maintainer: Axs
 Author: 34306
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), lldb
 Architecture: iphoneos-arm64
 Version: 1.3.1-1
@@ -5236,7 +5236,7 @@ Depends: firmware (>= 11.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), g
 Description: Control flashlight LEDs with eases.
 Maintainer: PoomSmart
 Author: PoomSmart
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Architecture: iphoneos-arm64
 Version: 1.8.1
 Installed-Size: 224
@@ -5276,7 +5276,7 @@ Name: TrollPad 后台窗口
 Version: 1.3
 Description: Troll SpringBoard into thinking it's running on iPadOS.仿iPad后台样式，iPad的dock栏，也可以分屏，插件已汉化，安装注销生效！拖动后台分屏！
 Author: khanhduytran0
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), plistbuddy
 Maintainer: Axs
 Icon: https://axs66.github.io/pro/icon/trollpad.png
@@ -5324,7 +5324,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.turdusmerula/i
 
 Package: com.Axs.twistnturn
 Version: 1.3
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: Axs
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist
 Architecture: iphoneos-arm64
@@ -5365,7 +5365,7 @@ Name: 随机小姐姐
 Version: 0.1-2
 Description: 随机小姐姐插件，听起来很牛批，其实就是在微信聊天界面发送小姐姐视频。需要安装老猫的微信助手插件，在聊天工具栏添加，越狱安装仅支持官方或官替。
 Author: Mao
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Maintainer: Axs
@@ -5416,7 +5416,7 @@ Name: 音量管理器
 Description: 音量管理，就是这么简单。包含功能：混响、多元化音量。
 Maintainer: Axs
 Author: A
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 1.0.3
@@ -5506,7 +5506,7 @@ Name: WeChatOrbit
 Description: WeChatOrbit
 Maintainer: ylr
 Author: ylr
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 15.0)
 Architecture: iphoneos-arm64
 Version: 3.0-2
@@ -5524,7 +5524,7 @@ Name: 悬浮按钮分屏
 Description: 悬浮按钮分屏
 Maintainer: Axs
 Author: ylr
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate,firmware (>= 15.0)
 Architecture: iphoneos-arm64
 Version: 2.0-1
@@ -5545,7 +5545,7 @@ Description:
  *   呼出方式：长按任意顶部导航栏。
 Maintainer: Axs
 Author: ylr
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.5.5
@@ -5563,7 +5563,7 @@ Name: WCTextColor
 Description: 微信输入框圆角，预选字改色。
 Maintainer: Axs
 Author: Axs
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.5
@@ -5582,7 +5582,7 @@ Depends: mobilesubstrate
 Description: 独立语音包管理插件，路径：Library/Preferences/WCVoice/自定义文件夹
 Maintainer: Meo
 Author: Meo
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 340
@@ -5599,7 +5599,7 @@ Name: WeChatPopVC返回手势
 Description: 微信全局右滑手势，弥补官方只能屏幕侧边返回上一页局限性，提高用户体验。
 Maintainer: Axs
 Author: be-huge
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 0.0.5
@@ -5617,7 +5617,7 @@ Name: 微信消息直达
 Description: 弥补微信通知不足，支持点击微信消息通知横幅，跳转到对应的窗口。
 Maintainer: be-huge
 Author: be-huge
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 0.0.5
@@ -5634,7 +5634,7 @@ Package: com.Axs.wechat
 Name: WeChat
 Version: 1.1.5
 Description: 微信插件
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Architecture: iphoneos-arm64
@@ -5652,7 +5652,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.Axs.wechat/index.j
 Package: com.Axs.wechatinputbox
 Name: WeChatInputBox
 Description: 一个功能简单的微信插件，提供修改输入框粗细和颜色功能。
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: Axs
 Author: Axs
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -5673,7 +5673,7 @@ Depends: firmware (>= 15.0), firmware (<< 17.0), mobilesubstrate
 Description: Display Notification Avatars for WeChat App using iOS15+ APIs
 Maintainer: Axs
 Author: Netskao
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 1.3-1
 Installed-Size: 1228
@@ -5693,7 +5693,7 @@ Description: 点歌封面自定义，结合源里面的抖音音频url插件，�
 Maintainer: Axs
 Author: A
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.Axs.wechatsong_2.5.6_iphoneos-arm64.deb
 Size: 71424
@@ -5744,7 +5744,7 @@ Name: 微信输入法_Google配色
 Description: 微信输入法 Google 风格毛玻璃键盘配色，适配深色、浅色模式；测试输入法版本 3.5.0。
 Maintainer: colorblack
 Author: colorblack
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.1.4
@@ -5768,7 +5768,7 @@ Homepage: https://alist.138686.xyz
 Sponsor: thebigboss.org
 Maintainer: Axs
 Author: CydiaGeek
-Section: ① 控制中心
+Section: ③ 控制中心
 Tag: purpose::extension
 Installed-Size: 388
 dev: lucaluca86
@@ -5786,7 +5786,7 @@ Author: ylr
 Description: Wifi万能钥匙去开屏、首页、用户页以及列表页等烦人广告！
 Depends: mobilesubstrate,firmware (>= 14.0)
 Maintainer: ylr
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Architecture: iphoneos-arm64
 Version: 1.5.5
 Installed-Size: 168
@@ -5803,7 +5803,7 @@ Name: 语音转文字免跳转
 Description: 中文输入法语音转文字免跳转插件。无设置选项，安装并注销后立即生效。支持的输入法：微信、百度、搜狗、讯飞
 Maintainer: Lessica
 Author: Lessica
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.1
@@ -5823,7 +5823,7 @@ Architecture: iphoneos-arm64
 Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
 Maintainer: jumping
 Author: jumping
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 14.0)
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.Axs.wxcallmute_1.0.47_iphoneos-arm64.deb
@@ -5855,7 +5855,7 @@ Package: com.Axs.wxurlexpand
 Description: 扩展微信URLScheme接口，方便从外部调用
 Version: 0.2-0
 Priority: optional
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: Axs
 Depends: firmware (>= 5.0)
 Architecture: iphoneos-arm64
@@ -5893,7 +5893,7 @@ Author: 🅷🆆
 Description: 相册助手解锁VIP
 Depends: mobilesubstrate
 Maintainer: Axs
-Section: ⑦ 破解解锁
+Section: ⑧ 破解解锁
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 1208
@@ -5962,7 +5962,7 @@ Name: XOS
 Description: An awesome MobileSubstrate tweak!!
 Maintainer: XOS
 Author: XOS
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.5.1
@@ -5980,7 +5980,7 @@ Name: xxhook
 Description: 此插件不能单独使用，是可以让某插件正常运行的一款插件，你可以理解为依赖。
 Maintainer: xx
 Author: xx
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.4
@@ -5998,7 +5998,7 @@ Maintainer: Axs
 Name: Zaire
 Description: 在存储页面中显示已安装应用的数量
 Author: Luki
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 0.9.0
@@ -6017,7 +6017,7 @@ Architecture: iphoneos-arm64
 Description: ZDY 自定义工具 v1.3.1
 Maintainer: Custom
 Author: Custom
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate | ellekit
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.Axs.zdy_1.3.1_iphoneos-arm64.deb
@@ -6068,7 +6068,7 @@ Name: 折叠栏动画
 Description: 折叠栏动画，无设置下，安装生效
 Maintainer: Axs
 Author: mokey
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0.0-196
@@ -6089,7 +6089,7 @@ Description: 主题兑换
 Maintainer: Axs
 Author: A
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Filename: debs/com.Axs.zhutiduihuan_3.4_iphoneos-arm64.deb
 Size: 57508
@@ -6104,7 +6104,7 @@ Name: 注销不锁屏
 Version: 0.0.3
 Description: 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
 Author: Brend0n <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/settings.png
 Maintainer: Brend0n <qiaozhani000@163.com>
@@ -6120,7 +6120,7 @@ Name: 键盘DIY颜色
 Description: 让你的键盘更加花里胡哨！
 Maintainer: Doki
 Author: Doki
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
 Architecture: iphoneos-arm64
 Version: 1.1
@@ -6139,7 +6139,7 @@ Depends: mobilesubstrate, firmware (>= 14.0)
 Description: 微信输入法自定义
 Author: Doki
 Maintainer: Doki
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 1.8
 Installed-Size: 416
@@ -6160,7 +6160,7 @@ Description: 系统音量 HUD 与控制中心展开滑条圆角
  面向 iOS 15 - 16，Rootless 构建。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.4.15
@@ -6178,7 +6178,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.g-using.volumeglas
 
 Package: com.HBWechatHelper.ailun
 Version: 2.1.7
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Maintainer: HuangBai <QQ:1343309363@qq.com>
 Depends: mobilesubstrate
@@ -6217,7 +6217,7 @@ Architecture: iphoneos-arm64
 Description: 抢红包,推送小助手,伪装计算器,备注用户头像,虚拟视频，全局长按导航栏快捷功能,等;修复转账金额移动复原，添加文字修改,语音包,一键已读,多端登录设备隐藏、新增朋友圈转发、修改聊天时间以及修改部分bug。
 Maintainer: appku
 Author: appku
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Version: 1.6-3
 Icon: https://axs66.github.io/pro/icon/wechat.png
@@ -6237,7 +6237,7 @@ Description: 爱回收助手：点击悬浮球只开面板、长按悬浮球或�
  * 4.数据仅保存在本机沙盒，不上传任何内容
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/ahsfilter.png
 Architecture: iphoneos-arm64
@@ -6255,7 +6255,7 @@ Name: Animate
 Description: 为 iOS 15 及以上系统带来 iOS 27 风格的应用切换和通知中心动画，支持自定义动画效果、速度与强度。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Icon: https://axs66.github.io/pro/icon/animate.png
 Architecture: iphoneos-arm64
@@ -6271,7 +6271,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.animate/index.
 Package: com.axs.appdata
 Name: AppData
 Description: 从主屏幕查看和管理应用数据，持续扩展附加功能中，目前包含：应用静音、120Hz、真后台、CPU、FPS等。
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Author: Axs
 Maintainer: Axs
@@ -6292,7 +6292,7 @@ Depends: mobilesubstrate
 Description: 这是一款应用程序降级工具，桌面app版。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/appdowngrade.png
 Architecture: iphoneos-arm64
 Version: 5.2.0-19
@@ -6310,7 +6310,7 @@ Depends: mobilesubstrate, preferenceloader
 Description: iOS 14-17 进程守护与性能优化工具，支持针对每个进程独立设置活跃/非活跃内存限制、Jetsam 优先级、CPU Nice 调度优先级，并可剥离系统托管标记阻止内核自动覆盖配置。内置后台守护进程实时监控进程状态，支持有根/无根/隐藏越狱三种环境。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/appguard.png
 Architecture: iphoneos-arm64
 Version: 5.2.0-6
@@ -6328,7 +6328,7 @@ Depends: mobilesubstrate, preferenceloader
 Description: App跳转拦截重定向选择器
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/appselect.png
 Architecture: iphoneos-arm64
 Version: 5.2.0-12
@@ -6343,7 +6343,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.appselect/inde
 Package: com.axs.awemepro
 Name: AwemePro
 Description: 一个简单的抖音自用插件，仅在37.9.0版本编译，无效请卸载!
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Priority: optional
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
@@ -6369,7 +6369,7 @@ Description: Priority Hub for iOS 16 - 将锁屏通知按应用智能分组。
  * 5.自定义间距、对齐方式、位置
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
 Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi
 Icon: https://axs66.github.io/pro/icon/axon.png
@@ -6389,7 +6389,7 @@ Depends: mobilesubstrate, preferenceloader
 Description: 全局加载系统字体,直接插件面板导入字体,设置后部分用户需注销2次生效,省去烦人的挂载操作。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/a-font.png
 Architecture: iphoneos-arm64
 Version: 5.2.0-30
@@ -6406,7 +6406,7 @@ Name: AxsWidget
 Description: 这是一款锁屏小组件移动位置的插件。
 Maintainer: Axs <qiaozhini000@163.com>
 Author: Axs <qiaozhini000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/axswidget.png
 Architecture: iphoneos-arm64
@@ -6429,7 +6429,7 @@ Description: 一个简单的锁屏时钟插件，支持在设置面板导入或�
  * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
 Icon: https://axs66.github.io/pro/icon/bigtime.png
@@ -6453,7 +6453,7 @@ Description: 一个简单的锁屏时钟插件，支持在设置面板导入或�
  * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
 Icon: https://axs66.github.io/pro/icon/bigtime.png
@@ -6477,7 +6477,7 @@ Description: 一个简单的锁屏时钟插件，支持在设置面板导入或�
  * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
 Icon: https://axs66.github.io/pro/icon/bigtime.png
@@ -6499,7 +6499,7 @@ Description: 让 iOS 15+ 的桌面文件夹按经典 macOS 风格原位展开。
  * 3. 支持导入图片、GIF、静音视频作为文件夹面板背景
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader, firmware(>=15.0)
 Icon: https://axs66.github.io/pro/icon/ClassicFolders3.png
 Architecture: iphoneos-arm64
@@ -6517,7 +6517,7 @@ Name: AxsClean
 Description: 这是一款系统快速清理缓存工具，如果遇见清理失败的请去https://axs66.github.io/pro 越狱源长按“获取”选择V5.2.0-12版本安装，执行清理一次之后，再更新新版本。
 Maintainer: Axs & kanuo
 Author: Axs & kanuo
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 15.0)
 Icon: https://axs66.github.io/pro/icon/clean.png
 Architecture: iphoneos-arm64
@@ -6544,7 +6544,7 @@ Description: 剪贴板管理器，支持自动保存文本和图片记录。
  9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/clipboard.png
 Architecture: iphoneos-arm64
@@ -6600,7 +6600,7 @@ Description: 一个强大的 iOS 温控管理插件，接管系统温控决策�
  * 2. 提供系统调试 HUD 与 120fps 系统录屏支持，实际效果受设备和系统限制。
 Maintainer: Axs<qiaozhani000@163.com>
 Author: Axs<qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
 Icon: https://axs66.github.io/pro/icon/cpufree.png
 Architecture: iphoneos-arm64
@@ -6618,7 +6618,7 @@ Name: DebPush
 Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 15.0), dpkg
 Icon: https://axs66.github.io/pro/icon/debpush.png
 Architecture: iphoneos-arm64
@@ -6636,7 +6636,7 @@ Name: 桌面小猫
 Description: 把 macOS 那只 3D 桌面小猫搬到 iOS：SpringBoard 透明浮层，只吃猫身上那一小块触摸，敲键盘它会跟着按爪子。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Icon: https://axs66.github.io/pro/icon/deskcat.png
 Architecture: iphoneos-arm64
@@ -6660,7 +6660,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
  * 6. 兼容电话助手
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Architecture: iphoneos-arm64
@@ -6683,7 +6683,7 @@ Description: 同时按住音量上下键，在当前 App 内一键唤出 FLEX �
  * 5.锁屏状态是否唤出可自行开关
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/flex.png
 Architecture: iphoneos-arm64
@@ -6699,7 +6699,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.axs.flex/index.jso
 Package: com.axs.floatingtag
 Name: WeChatFloatingTag
 Description: 挂在搜索框右边的悬浮标签插件
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: Axs
 Author: Axs
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.4)
@@ -6719,7 +6719,7 @@ Name: FPS悬浮显示
 Description: 一个简单的FPS悬浮自用插件
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, firmware (>= 13.0)
 Architecture: iphoneos-arm64
 Version: 5.2.0-8
@@ -6737,7 +6737,7 @@ Name: GlassKeys
 Description: 适用于iOS 16和17的可调节iOS 27灵感的原生键盘外观。
 Maintainer: Axs <qiaozhini000@163.com>
 Author: Axs <qiaozhini000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/glasskeys27.png
 Architecture: iphoneos-arm64
@@ -6755,7 +6755,7 @@ Name: ImmortalizerJailed真后台
 Description: A tweak that keeps apps alive，这个插件的作用可以让你的app即使在后台，也能无限期地运行在前台！无需越狱或TrollStore，您只需将插件注入您想要使用的 IPA 即可。会有一个可以拖动的浮动按钮，你可以点击它来切换 Immortalizer 的状态。
 Maintainer: Axs
 Author: A
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Architecture: iphoneos-arm64
@@ -6776,7 +6776,7 @@ Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快�
  * 支持查看完整原文、复制任意字段、分享导出、删除单条与清空
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: preferenceloader
 Icon: https://axs66.github.io/pro/icon/ips.png
 Architecture: iphoneos-arm64
@@ -6797,7 +6797,7 @@ Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快�
  * 支持查看完整原文、复制任意字段、分享导出、删除单条与清空
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: preferenceloader
 Icon: https://axs66.github.io/pro/icon/ips.png
 Architecture: iphoneos-arm64e
@@ -6819,7 +6819,7 @@ Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头�
  * 支持系统键盘、百度输入法、微信输入法及其他输入法(自测)，可分别开启或关闭。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Architecture: iphoneos-arm64
@@ -6842,7 +6842,7 @@ Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方�
  * 5. 剪贴板需要安装 Clipboard 插件，才能调出面板
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.axs.colorfulkeyboard
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
@@ -6866,7 +6866,7 @@ Description: lockplayer锁屏播放器，功能介绍：
  *  5.进度条：支持拖动定位，松手后自动更新播放进度
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/lockplayer.png
 Architecture: iphoneos-arm64
@@ -6891,7 +6891,7 @@ Description: 这是一个简单的音乐悬浮球插件，支持手势快捷控�
  * 7. 双击：隐藏悬浮球，隐藏之后需要重启音乐app才会再次出现。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 14.0)
 Icon: https://axs66.github.io/pro/icon/mediafloater.png
 Architecture: iphoneos-arm64
@@ -6912,7 +6912,7 @@ Description: 功能介绍：悬浮窗文件管理与存档操作
  3. 操作指南：点击悬浮图标打开功能菜单,长按会隐藏,三指双击可恢复显示
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
 Icon: https://axs66.github.io/pro/icon/minifilza.png
 Architecture: iphoneos-arm64
@@ -6970,7 +6970,7 @@ Description: 一个简单的微信插件。功能介绍：
  11.4 底栏背景：隐藏图标文字、特效等。
  11.5 时间背景、SVG图标随机颜色。
  * 12.其他功能：输入法隐藏Logo、图片边缘点击关闭、图片信息扩展、微信去广告、绕过越狱检测、自动登录、朋友圈消息尾巴、动态背景。
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Priority: optional
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
@@ -6992,7 +6992,7 @@ Description: 为锁屏通知与横幅通知添加玻璃质感样式
  可独立控制锁屏通知和横幅通知，并提供模糊样式、强度、透明度、边缘亮度与边缘粗细调节。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/notificationglass.png
 Architecture: iphoneos-arm64
@@ -7014,7 +7014,7 @@ Description: 灵动通知，功能介绍:
  * 4.支持点击岛上消息跳转app。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/notifyisland.png
 Architecture: iphoneos-arm64
@@ -7032,7 +7032,7 @@ Name: AxsRam
 Description: Threshold-based RAM monitoring and controlled volatile-memory reclaim
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/ram.png
 Architecture: iphoneos-arm64
@@ -7072,7 +7072,7 @@ Description: 为原生锁屏时间添加五色渐变，沿用系统字体。
  * 支持兼容BigTime插件。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/screenlocktime.png
 Architecture: iphoneos-arm64
@@ -7130,7 +7130,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
  * 开启后，长按音量减键约0.2秒即可调出Snapper3冻结模式，适合无手势（不开启悬浮球/手势）的用户，用物理按键直接使用本插件全部标注功能。
 Maintainer: Axs <qiaozhini000@163.com>
 Author: Axs <qiaozhini000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Architecture: iphoneos-arm64
@@ -7165,7 +7165,7 @@ Description: 这是一款截图工具。
  * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
 Maintainer: Axs <qiaozhini000@163.com>
 Author: Axs <qiaozhini000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
 Icon: https://axs66.github.io/pro/icon/snapper.png
@@ -7190,7 +7190,7 @@ Description: 系统界面精简
  * 设置：隐藏设置 App 列表分割线
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/sst.png
 Architecture: iphoneos-arm64
@@ -7211,7 +7211,7 @@ Description: 全局触摸轨迹显示插件：在屏幕任意位置触摸时，�
  * 3.支持三种触点样式（颜色/图片/表情）。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/touchtrail.png
 Architecture: iphoneos-arm64
@@ -7237,7 +7237,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，支�
  * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
@@ -7264,7 +7264,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，支�
  * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
@@ -7303,7 +7303,7 @@ Package: com.axs.wcplugins.rootless
 Name: 微信插件管理
 Version: 0.1-7
 Description: 微信插件管理
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0), mobilesubstrate
 Priority: optional
 Author: Mao
@@ -7331,7 +7331,7 @@ Description: 一个简单的微信插件。功能介绍：
  *      7.2自动登录：多设备登录自动确认。
  *      7.3广告屏蔽：屏蔽朋友圈、小程序等广告。
  *      7.4动态背景：开启后聊天界面呈现效果。
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: Axs
 Author: Axs
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -7351,7 +7351,7 @@ Name: Axs
 Description: 一款自用的微信插件，功能很简单:全局cell列表圆角+背景颜色+左右边距+聊天页面长按头像弹窗功能。
 Maintainer: Axs
 Author: Axs
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 5.2.0-100
@@ -7369,7 +7369,7 @@ Name: ZljFilter
 Description: 找靓机搜索筛选助手（手机 / 平板 / Mac 电脑三分类）：长按悬浮球（或点面板「开始爬取」）把当前列表翻到底抓全数据，悬浮球上实时显示已抓条数；抓完自动列出全部，再按机型/内存(存储)/电池/系统版本/成色筛选；支持单条复制链接、单条打开详情页与一键复制全部链接。与「转转筛选」同一套内核，差异只在目标 App 与抓取判定。
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/zljfilter.png
 Architecture: iphoneos-arm64
@@ -7390,7 +7390,7 @@ Description: 转转筛选助手
  * 3.支持单条复制链接、单条打开详情页与一键复制全部链接
 Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Depends: mobilesubstrate (>= 0.9.5000)
 Icon: https://axs66.github.io/pro/icon/zzfilter.png
 Architecture: iphoneos-arm64
@@ -7517,7 +7517,7 @@ Name: TieGesture手势插件
 Description: 手势插件，一切从简即可。
 Maintainer: be-huge
 Author: be-huge
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -7589,7 +7589,7 @@ Name: OpenMask 适配鱿鱼手势
 Description: 将启动 fv 浮窗的接口转发给 open 越狱版。以实现某些手势的联动。
 Maintainer: charlie
 Author: charlie
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -7625,7 +7625,7 @@ Name: TrollOpen 分屏
 Description: TrollOpen 的越狱版本，支持 ios16 及以上，免费公开版，无后续更新，不需要反馈 bug。QQ 群：1094778353，后续付费更新联系群主或群管理。小黑子闭嘴吧，看看什么是最强分屏！
 Maintainer: Charlie Leung
 Author: Charlie Leung
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
 Architecture: iphoneos-arm64
 Version: 1.3.7
@@ -7700,7 +7700,7 @@ Package: com.curtin.pkc.rootless
 Name: PKC
 Version: 0.9-8
 Description: AI对话、AI聊天分析、AI朋友圈分析、AI图像生成、AI视频生成、群管理Pro、标签Pro、显示群友真名字、群管标识、艾特提醒、动态群昵称、自定义API(图、文本、视频)、消息统计、加密对话、Bark消息推送、定时问候、JD自动签到、好友分析、会话分析、每天60s新闻快报、防撤回、退群监控、步数定时修改、朋友圈特别关注、自动更新微信状态、长头像、消息二次确认、拍一拍二次确认、艾特列表置顶群管理、按群员查找列表置顶群管理、群性别统计、关键词自动回复、转账自动收款、收款自动回复、批量退群、批量修改群昵称、自动通过好友请求、自动互删好友、id加好友、匿名艾特等 【提示: 本项目旨在学习 iOS 逆向的一点实践，不可使用于商业和个人其他意图。若使用不当，均由个人承担。如有侵权，请联系本人删除。】
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 5.0)
 Priority: optional
 Architecture: iphoneos-arm64
@@ -7790,7 +7790,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.developlab.clickvi
 
 Package: com.dumpapp.wechat-rootless
 Version: 2.4.1
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: DumpApp
 Depends: mobilesubstrate, firmware (>= 12.0)
 Architecture: iphoneos-arm64
@@ -7811,7 +7811,7 @@ Name: EdgeSiri
 Description: 模仿iOS18唤醒Siri边框效果，无设置项。安装即生效-----EdgeSiri是一款为 iOS设计的越狱插件，它能够在 Siri 激活时在屏幕周围显示彩色边框。这个边框不仅增加了视觉吸引力，还能在 Siri 被使用时提供更加直观的反馈。
 Maintainer: tangerine
 Author: tangerine
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 3.1.1-9
@@ -7845,7 +7845,7 @@ SHA256: cdd510b177ee6e13b9e37931d82c20f3d55ba821d871cb0f88f24100fe2e04aa
 SileoDepiction: https://g-using.github.io/repo/depictions/com.ethxnn88.visibleisland/index.json
 
 Package: com.exile90.icleanerpro
-Section: ⑤ 应用与工具
+Section: ⑥ 应用与工具
 Maintainer: Ivano Bilenchi
 Architecture: iphoneos-arm64
 Version: 7.10.0
@@ -7869,7 +7869,7 @@ Name: mango芒果分屏
 Description: 分屏，微信小液，真液态玻璃，视频壁纸等一些实用功能。
 Maintainer: go
 Author: go
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0-Beta7-1
@@ -7904,7 +7904,7 @@ Name: Dock多页
 Description: Dock 多页，滑动翻页；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate | ellekit, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.9.5
@@ -7924,7 +7924,7 @@ Architecture: iphoneos-arm64e
 Description: Dock 多页，滑动翻页；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate | ellekit, preferenceloader
 Filename: debs/com.gusing.dockpager_1.9.5_iphoneos-arm64e.deb
 Size: 242878
@@ -7939,7 +7939,7 @@ Name: Dock多页
 Description: Dock 多页，滑动翻页支持首尾相接无限循环（滑过最后一页直接接回第一页）；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate | ellekit, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.9.6
@@ -7959,7 +7959,7 @@ Architecture: iphoneos-arm64e
 Description: Dock 多页，滑动翻页支持首尾相接无限循环（滑过最后一页直接接回第一页）；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: mobilesubstrate | ellekit, preferenceloader
 Filename: debs/com.gusing.dockpager_1.9.6_iphoneos-arm64e.deb
 Size: 248178
@@ -7974,7 +7974,7 @@ Name: 相册文件视频进度条 (arm64e)
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: firmware (>= 14.0)
 Architecture: iphoneos-arm64e
 Version: 0.9.0
@@ -7994,7 +7994,7 @@ Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: firmware (>= 14.0)
 Architecture: iphoneos-arm64
 Version: 0.9.0
@@ -8012,7 +8012,7 @@ Name: telegram视频下载 (rootless, iOS15+)
 Description: 支持telegram视频保存到文件或者相册，支持禁止保存的频道，仅测试12.9.3版本，仅在ios16.5测试有效，无效请删除！
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Architecture: iphoneos-arm64
 Version: 0.2.6
 Installed-Size: 360
@@ -8031,7 +8031,7 @@ Architecture: iphoneos-arm64
 Description: 超级控制中心模块集合！
 Maintainer: 妖刀
 Author: 妖刀
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Version: 2.0.6
 Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration
 Icon: https://axs66.github.io/pro/icon/CCSettings.png
@@ -8064,7 +8064,7 @@ Name: WCPluginsOrder微信插件排序
 Description: An awesome MobileSubstrate tweak!
 Maintainer: huami
 Author: huami
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.0-2
@@ -8212,7 +8212,7 @@ Name: BoringSSLCertFix
 Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
 Maintainer: iCraze
 Author: iCraze
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate, firmware (>= 12.0)
 Architecture: iphoneos-arm64
 Version: 1.2
@@ -8229,7 +8229,7 @@ Name: MobileBackupFix
 Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
 Maintainer: iCraze
 Author: iCraze
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -8246,7 +8246,7 @@ Maintainer: Axs
 Name: Panda Beauty Assistant(熊猫美颜助手)
 Package: com.iface360.pandabeautyloader
 Depends: mobilesubstrate, preferenceloader
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Installed-Size: 48820
 Version: 1.2.0
 Architecture: iphoneos-arm64
@@ -8586,7 +8586,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.nan.givemedeb/inde
 Package: com.netskao.dumpdecrypter
 Name: DumpDecrypter
 Description: Decrypt iOS Apps and Plugins, Supports iOS15+, Only Tested iOS16.1
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 15.0), mobilesubstrate
 Author: Netskao
 Maintainer: Nets
@@ -8695,7 +8695,7 @@ Package: com.netskao.pulloverpro
 Name: PullOver Pro
 Description: A better way to multitask! Fix support for iOS15+
 Conflicts: com.c1d3r.pulloverpro
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Author: c1d3r
 Maintainer: Nets
@@ -8752,7 +8752,7 @@ Depends: mobilesubstrate, firmware (>= 13.0)
 Description: WeChat UISwitch Loader
 Maintainer: Nets
 Author: Netskao
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 1.1-4
 Installed-Size: 320
@@ -8769,7 +8769,7 @@ Name: App Lecard 分屏插件
 Description: Jailbrea!
 Maintainer: Crassna
 Author: Crassna
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
 Architecture: iphoneos-arm64
 Version: 3.3.3-END
@@ -8860,7 +8860,7 @@ Name: TrollStore Helper
 Description: Helper utility to install and manage TrollStore!
 Maintainer: opa334
 Author: opa334
-Section: ⑤ 应用与工具
+Section: ⑥ 应用与工具
 Architecture: iphoneos-arm64
 Version: 2.1
 Installed-Size: 4400
@@ -8894,7 +8894,7 @@ Architecture: iphoneos-arm64
 Description: 抢红包,推送小助手,伪装计算器,备注用户头像,虚拟视频，全局长按导航栏快捷功能,等;修复转账金额移动复原，添加文字修改,语音包,一键已读,多端登录设备隐藏新增朋友圈转发、修改聊天时间等。
 Maintainer: 平凡
 Author: 平凡
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Version: 2.2-8
 Icon: https://axs66.github.io/pro/icon/wechat.png
@@ -8910,7 +8910,7 @@ Name: HarlemShake桌面图标舞动
 Description: 老插件重生版，完全免费，摇晃手机，播放音乐，图标跟随舞动，为 iPhone 带来新鲜活泼的活力。
 Maintainer: Axs
 Author: pkgFiles
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: dev.theos.orion14, firmware (>= 14.0)
 Icon: https://axs66.github.io/pro/icon/harlemshakereborn.png
 Architecture: iphoneos-arm64
@@ -9297,7 +9297,7 @@ Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
 Description: Dock for SnowBoard
 Maintainer: Spark
 Author: Spark
-Section: ⑨ 主题美化
+Section: ⑩ 主题美化
 Architecture: iphoneos-arm64
 Version: 1.1.3~Beta4-rootless
 Installed-Size: 440
@@ -9315,7 +9315,7 @@ Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
 Description: Icon Effects for SnowBoard
 Maintainer: Spark
 Author: Spark
-Section: ⑨ 主题美化
+Section: ⑩ 主题美化
 Architecture: iphoneos-arm64
 Version: 1.2.2-Beta2-rootless
 Installed-Size: 412
@@ -9333,7 +9333,7 @@ Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
 Description: Icon masks for SnowBoard
 Maintainer: Spark
 Author: Spark
-Section: ⑨ 主题美化
+Section: ⑩ 主题美化
 Architecture: iphoneos-arm64
 Version: 1.2.2-Beta2-rootless
 Installed-Size: 340
@@ -9354,7 +9354,7 @@ Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
 Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
 Maintainer: Spark
 Author: Spark & Dennis D. Bednarz
-Section: ⑨ 主题美化
+Section: ⑩ 主题美化
 Architecture: iphoneos-arm64
 Version: 1.5.37-Beta4-rootless
 Installed-Size: 3268
@@ -9374,7 +9374,7 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
 Conflicts: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
 Replaces: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
 Provides: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
-Section: ⑨ 主题美化
+Section: ⑩ 主题美化
 Maintainer: Spark
 Author: Spark
 Description: SnowBoard 2.0.6 全汉化集成版
@@ -9429,7 +9429,7 @@ Name: split-view-pro
 Description: 分屏，不必太复杂，一切从简即可。
 Maintainer: sunshinesong
 Author: sunshinesong
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
 TS: sp-sss
 Architecture: iphoneos-arm64
@@ -9449,7 +9449,7 @@ Version: 3.0.8
 Description: 微信主题盒子
 Maintainer: Axs
 Author: Mao
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Icon: https://axs66.github.io/pro/icon/wechat.png
@@ -9520,7 +9520,7 @@ Name: WeChatEnhance微信增强
 Description: 一个简单的微信插件，无需关注公众号。
 Maintainer: Axs
 Author: A
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.6-5
@@ -9644,7 +9644,7 @@ Name: WeChatGlassBridge
 Description: cool
 Maintainer: 🐶陈庆
 Author: 🐶陈庆
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Depends: firmware (>= 15.0), mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0-4
@@ -9697,7 +9697,7 @@ Package: dev.px86.encore-lite
 Name: Encore Lite
 Version: 0.5.6
 Architecture: iphoneos-arm64e
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Author: px86
 Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
@@ -9761,7 +9761,7 @@ Maintainer: Dcsyhi <dcsyhi1998@gmail.com>
 Version: 1.6.2
 Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
 Name: Zetsu
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Tag: compatible_min::ios15.0
 Installed-Size: 12005
 Package: jp.dcsyhi.zetsu
@@ -9784,7 +9784,7 @@ Description:
  * 这个插件不好删除,sileo删不掉的话要去Filza根目录里搜vnode,搜到的文件全部删除,然后去多巴胺里重启用户空间即可!
  * 仅支持iOS15-16系统Dopamine2越狱。
 Author: XsF1re
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 15.0), firmware (<< 17.0), com.opa334.ccsupport, libkrw0-dopamine (>= 2.0)
 Icon: https://axs66.github.io/pro/icon/vnodebypass.png
 Maintainer: Axs
@@ -9887,7 +9887,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/netskao.tinyccmodules/
 
 Package: netskao.wcpureextension
 Version: 4.2-6
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Maintainer: Nets
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: netskao.wechatpurification-rootless
@@ -9912,7 +9912,7 @@ Depends: mobilesubstrate, firmware (>= 12.0)
 Description: 微信净化，还原聊天本质，干净的微信给你，仅支持8.0.29及以上版本，设置位于微信-设置
 Maintainer: Netskao
 Author: Netskao
-Section: ④ 微信增强
+Section: ⑤ 微信增强
 Architecture: iphoneos-arm64
 Version: 4.2-6-END
 Installed-Size: 16708
@@ -9949,7 +9949,7 @@ Maintainer: Axs
 Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示等功能。
 Architecture: iphoneos-arm64
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Section: ⑥ Axs 精选
+Section: ⑦ Axs 精选
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Filename: debs/org.coolstar.sileo_5.2.0-18_iphoneos-arm64.deb
 Size: 2779680
@@ -9964,7 +9964,7 @@ Name: VoiceChanger XS通话变声器
 Version: 2.4-136
 Description: 一款非常好玩的变声器插件，只能用于系统电话。
 Author: limneos <qiaozhani000@163.com>
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: com.axs.limneoscrack-rootless, preferenceloader
 Conflicts: com.hackyouriphone.limneosos, com.pulandres.audiorecorderxs, com.pulandres.callbarxs, com.repo.xarold.com.audiorecorderxs, com.pulandres.bioprotectxs, net.pulandres.nfcwriterx, com.repo.xarold.com.nfcwriterx, com.pulandres.limneosos, com.repo.xarold.com.limneosos
 Maintainer: Axs <qiaozhani000@163.com>
@@ -10093,7 +10093,7 @@ Maintainer: Axs
 Name: ColorfulWallpaperX
 Description: Dynamic wallpaper with colorful effects.
 Author: Lessica
-Section: ⑧ 系统增强
+Section: ⑨ 系统增强
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 4.6
@@ -10114,7 +10114,7 @@ Replaces: ws.hbang.newterm, ws.hbang.newterm2
 Description: Powerful terminal app for iOS 直接在手机上操作Shell命令 iOS终端
 Maintainer: HASHBANG Productions <support@hbang.ws>
 Author: HASHBANG Productions <support@hbang.ws>
-Section: ⑤ 应用与工具
+Section: ⑥ 应用与工具
 Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
 Support: https://hashbang.productions/support/
 Tag: compatible_min::ios14.0
@@ -10135,7 +10135,7 @@ Description: 注重设计与用户体验的优雅产品。
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
 Maintainer: lzsxcl
 Author: lzsxcl
-Section: ③ 分屏多任务
+Section: ④ 分屏多任务
 Icon: https://axs66.github.io/pro/icon/o2pro.png
 Version: 18.9.18-1
 Installed-Size: 32248
@@ -10225,7 +10225,7 @@ Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标 + 当前时长/总时长（拖动时显示在进度条正上方），中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: firmware (>= 15.0), ellekit
 Architecture: iphoneos-arm64
 Version: 0.10.3
@@ -10259,7 +10259,7 @@ Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标 + 当前时长/总时长（拖动时显示在进度条正上方），中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ① 我的出品
 Depends: firmware (>= 15.0), ellekit
 Architecture: iphoneos-arm64e
 Version: 0.10.3
