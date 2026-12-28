@@ -662,14 +662,19 @@ def _usage_md(fields, name):
 
 def _pkg_content(pkg_id, fields):
     ov = _override(pkg_id)
+    ov_desc = (ov.get("description") or "").strip()
     # 自定义了详情介绍就完全按它来写，不再被 descriptions.json 里的人工旧文案盖掉
-    cur = {} if (ov.get("description") or "").strip() else (CURATED_DESC.get(pkg_id) or {})
+    cur = {} if ov_desc else (CURATED_DESC.get(pkg_id) or {})
     desc = (fields.get("Description") or "").strip()
-    auto_intro, auto_feats = _auto_content(desc, fields.get("Name"))
-    intro = (cur.get("intro") or "").strip() or auto_intro
-    feats = cur.get("features")
-    if feats is None:
-        feats = auto_feats
+    if ov_desc:
+        # 自定义介绍原样展示，不按标点拆成简介+功能点，免得改写字句
+        intro, feats = ov_desc, []
+    else:
+        auto_intro, auto_feats = _auto_content(desc, fields.get("Name"))
+        intro = (cur.get("intro") or "").strip() or auto_intro
+        feats = cur.get("features")
+        if feats is None:
+            feats = auto_feats
     sections = [[str(t), str(md)] for t, md in (cur.get("sections") or [])]
     has_usage = any(any(w in t for w in ("使用", "安装", "设置")) for t, _ in sections)
     if not has_usage:
