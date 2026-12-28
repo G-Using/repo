@@ -8207,6 +8207,23 @@ SHA1: 0522b0661f151bc003128060fffa50eba62f0540
 SHA256: fdcd334abece5c2f059f9516b08a471e8f67c7c96c52ad4704fb0c65779ea9cb
 SileoDepiction: https://g-using.github.io/repo/depictions/com.huayuarc.sneakycam/index.json
 
+Package: com.icraze.boringsslcertfix
+Name: BoringSSLCertFix
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Maintainer: iCraze
+Author: iCraze
+Section: ⑧ 系统增强
+Depends: mobilesubstrate, firmware (>= 12.0)
+Architecture: iphoneos-arm64
+Version: 1.2
+Installed-Size: 136
+Filename: debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64.deb
+Size: 3078
+MD5sum: f32c0cb5bf0ab547672a206fd335e818
+SHA1: d0015870d21f087f20717691ab4739bdf4e8c080
+SHA256: a475c513c6e95e4f5d024eeebcc78fab4371d32d215a7fa098b42190a2e04dee
+SileoDepiction: https://g-using.github.io/repo/depictions/com.icraze.boringsslcertfix/index.json
+
 Package: com.icraze.mobilebackupfix
 Name: MobileBackupFix
 Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
