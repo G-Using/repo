@@ -9286,6 +9286,28 @@ SHA1: dfba2ac4089aae4e473724e138d8897c5d9a5fb8
 SHA256: 63364e3f87f059dfbf457f3396ec6d2a45939571f3ec4ddeb7fcddd678012a22
 SileoDepiction: https://g-using.github.io/repo/depictions/com.spark.snowboard/index.json
 
+Package: com.spark.snowboard
+Name: SnowBoard
+Version: 2.0.6
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Conflicts: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Replaces: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Provides: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Section: ⑨ 主题美化
+Maintainer: Spark
+Author: Spark
+Description: SnowBoard 2.0.6 全汉化集成版
+ 集成 SnowBoard 主题引擎、设置应用与全部 14 个扩展，
+ 基于 sparkdev.me 官方 2.0.6 安装包制作，界面已完整汉化。
+Installed-Size: 14639
+Filename: debs/com.spark.snowboard_2.0.6_zh_iphoneos-arm.deb
+Size: 4124910
+MD5sum: 08d2f8829c171c929c9e0fb207c9f01f
+SHA1: 428766caf1f86b176779e51c28f2e855550c4cba
+SHA256: e81c95a25423932b5f34f568809cd01e0cecf326301c6bb282e6de1493bed366
+SileoDepiction: https://g-using.github.io/repo/depictions/com.spark.snowboard/index.json
+
 Package: com.sunshinesong.dynamic-notifier
 Name: dynamic-notifier灵动岛
 Description: 灵动消息，就是这么简单。仅仅支持iOS16+ (14pro,14pro max)。不支持伪装的灵动岛，源里面该作者另外一款支持伪装灵动岛。
