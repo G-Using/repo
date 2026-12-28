@@ -8207,6 +8207,23 @@ SHA1: 0522b0661f151bc003128060fffa50eba62f0540
 SHA256: fdcd334abece5c2f059f9516b08a471e8f67c7c96c52ad4704fb0c65779ea9cb
 SileoDepiction: https://g-using.github.io/repo/depictions/com.huayuarc.sneakycam/index.json
 
+Package: com.icraze.mobilebackupfix
+Name: MobileBackupFix
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Maintainer: iCraze
+Author: iCraze
+Section: ⑧ 系统增强
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 3710
+MD5sum: b8f789544800f9e9674074e9749ae244
+SHA1: 3f3f7b1c1c093bc41cbe9257e9ba4989a14c628f
+SHA256: 64160be24fa7b417458035eb3563625370df86245c45132afab029bdd082a275
+SileoDepiction: https://g-using.github.io/repo/depictions/com.icraze.mobilebackupfix/index.json
+
 Author: FinalStreamer
 Maintainer: Axs
 Name: Panda Beauty Assistant(熊猫美颜助手)
