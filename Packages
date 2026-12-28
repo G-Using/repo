@@ -9659,6 +9659,29 @@ SHA1: 5081b9493cf9419f2e336f3322b422e71fefa2e0
 SHA256: 74096bebe60cb3dadc42f3ceb710238a8870bd6e01d219638af82f36c0b8f1bc
 SileoDepiction: https://g-using.github.io/repo/depictions/com.yechen.ccplayer/index.json
 
+Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.5.6
+Architecture: iphoneos-arm64e
+Section: ⑧ 系统增强
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Installed-Size: 44034
+Filename: debs/dev.px86.encore-lite_0.5.6_iphoneos-arm64e.deb
+Size: 4995872
+MD5sum: 1c46f2b05b611b43a29f37f2e9927167
+SHA1: 0d0cc0f4236b2c15837cf0d93b9be9300c6bd59d
+SHA256: 86c8e13a7de216901a5fde907f61eae6ac465a948a1d66bd9516fe73528e7937
+SileoDepiction: https://g-using.github.io/repo/depictions/dev.px86.encore-lite/index.json
+
 Package: eg.anubistweaks.translux
 Name: TransLux 翻译
 Description: iOS高级翻译集成，支持OCR（调试BUILD，增强日志记录）。在所有应用程序的文本选择菜单中添加翻译按钮。包括Snapper 3集成，用于图像OCR和翻译。支持谷歌、百度、ModernMT、微软翻译引擎和有道、Yandex OCR引擎。具有可定制的UI、应用程序白名单。🔥由Axs源汉化🔥
