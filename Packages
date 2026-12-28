@@ -23,7 +23,7 @@ Name: Clippa KbAI Bridge
 Description: 适配键盘侠功能拓展接入Clippa  后方图标为佐助Ai 图标
 Maintainer: G-Using
 Author: G-Using
-Section: ⑩ 我的出品
+Section: ⑮ 截图增强
 Depends: mobilesubstrate, firmware (>= 15.0), com.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 0.0.9
@@ -8421,6 +8421,28 @@ MD5sum: 070f73fdfa8d66a02afc2ac6ed9ad086
 SHA1: b9e142a29a53eadf08015b7e803c12a88eab4cb8
 SHA256: 0f64989cf067df257b0786f41cd645a1423d609c775608f3509a7d164b259571
 SileoDepiction: https://g-using.github.io/repo/depictions/com.lenglengyu.shortvideodl-rootless/index.json
+
+Package: com.mlgm.clippa
+Conflicts: com.qy.mlgm.clippa
+Replaces: com.qy.mlgm.clippa
+Name: Clippa
+Description: 截图与悬浮贴图工具。清野二改
+Section: ⑮ 截图增强
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Priority: optional
+Author: mlgm
+Maintainer: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Architecture: iphoneos-arm64e
+Version: 4.9.1.1
+Installed-Size: 7820
+Pre-Depends: rootless-compat (>= 0.9)
+Filename: debs/com.mlgm.clippa_4.9.1.1_iphoneos-arm64e (1).deb
+Size: 2476852
+MD5sum: 20aeae23a4d59ed27babe46d5b33920a
+SHA1: 51d563e807d899ffff11717c2f5605a1dc565d8c
+SHA256: be863b7dacc34acdac1b0c6a34e3178042abffb795d7ae83884e9c31fcfd4528
+SileoDepiction: https://g-using.github.io/repo/depictions/com.mlgm.clippa/index.json
 
 Package: com.mrgcgamer.libgcuniversal
 Name: LibGcUniversal
