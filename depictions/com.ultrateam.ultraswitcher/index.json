@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "2.12"
+          "text": "2.14"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,7 +45,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "978.3 KB"
+          "text": "986.0 KB"
         },
         {
           "class": "DepictionSpacerView",
