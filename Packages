@@ -9638,7 +9638,7 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.yechen.ccplayer/in
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.5.6
+Version: 0.5.7
 Architecture: iphoneos-arm64e
 Section: ⑨ 系统增强
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -9652,11 +9652,11 @@ Description: Run App Store apps that need a newer iOS, up to iOS 18.
  install or update, and opening the app before that says so. Not every app
  works.
 Installed-Size: 44034
-Filename: debs/dev.px86.encore-lite_0.5.6_iphoneos-arm64e.deb
-Size: 4995872
-MD5sum: 1c46f2b05b611b43a29f37f2e9927167
-SHA1: 0d0cc0f4236b2c15837cf0d93b9be9300c6bd59d
-SHA256: 86c8e13a7de216901a5fde907f61eae6ac465a948a1d66bd9516fe73528e7937
+Filename: debs/dev.px86.encore-lite_0.5.7_iphoneos-arm64e.deb
+Size: 4995888
+MD5sum: e242c3f76479a86a3cdb7cf003525d85
+SHA1: 78b1d3276230d84f2bac6404e89d345c83274e30
+SHA256: caa31efbfde26841c1701b7c600744af60d6cad93542374a80fc933e499d4816
 SileoDepiction: https://g-using.github.io/repo/depictions/dev.px86.encore-lite/index.json
 
 Package: eg.anubistweaks.translux
