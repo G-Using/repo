@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "2.14"
+          "text": "2.20"
         },
         {
           "class": "DepictionTableTextView",
@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "完整依赖",
-          "text": "mobilesubstrate (>= 0.9.5000), ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)"
+          "text": "mobilesubstrate (>= 0.9.5000), ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,7 +45,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "986.0 KB"
+          "text": "993.2 KB"
         },
         {
           "class": "DepictionSpacerView",

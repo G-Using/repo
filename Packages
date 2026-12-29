@@ -189,6 +189,26 @@ SHA1: 60f35225ef52cc7fd3a5de50d3a88e5385d26be8
 SHA256: 80dedcb2d09263059cd56dd2384db2f4e54acdcab55e73c9875e4d00e65cb1ea
 SileoDepiction: https://g-using.github.io/repo/depictions/com.ultrateam.ultraswitcher/index.json
 
+Package: com.ultrateam.ultraswitcher
+Name: 任务多样化卡片
+Description: 基于Ultra Switcher 改版 添加白名单模式和 ipad 风格显示 提升卡片响应速度
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate (>= 0.9.5000), ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Architecture: iphoneos-arm64e
+Version: 2.20
+Installed-Size: 2080
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Filename: debs/UltraSwitcher_2.20_隐根深层卡片点击修复版.deb
+Size: 1017024
+MD5sum: 5dc8689fcf53ce974435807131c9a17a
+SHA1: ddeadb8d18cde40f423e947f7880b8cbf03ae3d5
+SHA256: af727ca2e1c79b212c0da01b96b311c980ebcdd23d156f0828581ec0bc478b0e
+SileoDepiction: https://g-using.github.io/repo/depictions/com.ultrateam.ultraswitcher/index.json
+
 Package: com.huami.WCPulse
 Name: WCPulse
 Version: 1.8-1
