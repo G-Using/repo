@@ -9659,25 +9659,25 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.yechen.ccplayer/in
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.5.7
+Version: 0.6.0
 Architecture: iphoneos-arm64e
 Section: ⑩ 系统增强
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Author: px86
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
-Description: Run App Store apps that need a newer iOS, up to iOS 18.
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 44034
-Filename: debs/dev.px86.encore-lite_0.5.7_iphoneos-arm64e.deb
-Size: 4995888
-MD5sum: e242c3f76479a86a3cdb7cf003525d85
-SHA1: 78b1d3276230d84f2bac6404e89d345c83274e30
-SHA256: caa31efbfde26841c1701b7c600744af60d6cad93542374a80fc933e499d4816
+Installed-Size: 75249
+Filename: debs/dev.px86.encore-lite_0.6.0_iphoneos-arm64e.deb
+Size: 9750120
+MD5sum: 4a98acf6f9df2b16843f7018ee4febbf
+SHA1: a1d549d230e0424d4e4fad297da3a3379c63369e
+SHA256: 84cb0b3001bac381469efb8beb26bba194799ffaf9bb7b02fc48b70936f8a48b
 SileoDepiction: https://g-using.github.io/repo/depictions/dev.px86.encore-lite/index.json
 
 Package: eg.anubistweaks.translux
