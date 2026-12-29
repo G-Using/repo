@@ -196,6 +196,10 @@ def _apply_override_fields(fields, order, ov):
     desc = (ov.get("description") or "").strip()
     if desc:
         _set_field(fields, order, "Description", desc)
+    # 自定义显示版本号：只改索引里的 Version 字段，deb 文件本体与校验和不动
+    version = (ov.get("version") or "").strip()
+    if version:
+        _set_field(fields, order, "Version", version)
 
 # =======================================================
 
@@ -1206,18 +1210,20 @@ def _depiction_views(doc):
 
 
 def apply_depiction_override(path, pkg_id, fields, ov):
-    """把自定义作者 / 简介同步到已有介绍页（幂等）。
+    """把自定义作者 / 版本 / 简介同步到已有介绍页（幂等）。
 
     自动生成的介绍页在 ensure_depiction 里已经按覆盖后的字段重建；这里主要照顾
     手工写的 / 从上游本地化来的介绍页：
       - 插件信息表里的「作者」改成自定义作者，「维护者」行去掉（已统一写入 Author）；
+      - 插件信息表里的「版本」改成自定义版本号；
       - 第一段独立 Markdown 简介（详情介绍）替换成自定义文案。
     """
     if not isinstance(ov, dict) or not ov:
         return False
     author = (ov.get("author") or "").strip()
+    version = (ov.get("version") or "").strip()
     desc = (ov.get("description") or "").strip()
-    if not author and not desc:
+    if not author and not desc and not version:
         return False
     try:
         with open(path, "r", encoding="utf-8") as f:
@@ -1229,23 +1235,28 @@ def apply_depiction_override(path, pkg_id, fields, ov):
     if views is None:
         return False
     changed = False
-    if author:
+    if author or version:
         kept = []
         for v in views:
             if isinstance(v, dict) and v.get("class") == "DepictionTableTextView":
                 title = str(v.get("title") or "")
-                if title == "作者":
+                if title == "作者" and author:
                     if v.get("text") != author:
                         v["text"] = author
                         changed = True
                     kept.append(v)
                     continue
-                if title == "维护者":
+                if title == "维护者" and author:
                     changed = True
                     continue
+                if title == "版本" and version:
+                    if v.get("text") != version:
+                        v["text"] = version
+                        changed = True
+                    kept.append(v)
+                    continue
             kept.append(v)
-        if changed:
-            views[:] = kept
+        views[:] = kept
     if desc and pkg_id not in _load_auto_registry():
         for v in views:
             if isinstance(v, dict) and v.get("class") == "DepictionMarkdownView":
