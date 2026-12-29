@@ -9547,6 +9547,27 @@ SHA1: 91f44731a072ce6422f867fcb25fa1d648f4c7e1
 SHA256: fe280813eb4604abae89e8dd49ce9a6b524ff0fe9e395e3572b5755700ac3692
 SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.lyricislandx/index.json
 
+Author: Nightwind
+Architecture: iphoneos-arm64e
+Description: 插件归类，已汉化。
+Maintainer: wkk
+Version: 2.2
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), com.mrgcgamer.libgcuniversal, preferenceloader
+Name: OneSettings
+Section: ① 光
+Conflicts: com.shepgoba.settingswidgets, com.creaturecoding.shuffle
+Sponsor: wkk
+Installed-Size: 1084
+Package: com.wkk.onesettings
+icon: https://sini921.github.io/repo/sileodepiction/icon/onesett.png
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.wkk.onesettings_2.2_iphoneos-arm64e.deb
+Size: 296438
+MD5sum: 0c49c0a2c94c336f5a90b1485cdac948
+SHA1: 24a6ae8218763a079450d83ed70214a1b4929c1e
+SHA256: fb426a1bad42ae032bdc9e5b1e0a1402b27bd6bf999ab7ba3bf1d5553b0dd124
+SileoDepiction: https://g-using.github.io/repo/depictions/com.wkk.onesettings/index.json
+
 Package: com.wkk.recordeyex
 Name: RecordEyeX
 Description: cool
