@@ -8461,25 +8461,25 @@ SHA256: 0f64989cf067df257b0786f41cd645a1423d609c775608f3509a7d164b259571
 SileoDepiction: https://g-using.github.io/repo/depictions/com.lenglengyu.shortvideodl-rootless/index.json
 
 Package: com.mlgm.clippa
-Conflicts: com.qy.mlgm.clippa
-Replaces: com.qy.mlgm.clippa
+Conflicts: com.mlgm.clippa.shells, com.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa.shells, com.mlgm.clippa.longengine, com.ntonia.scrollshotcc
 Name: Clippa
 Description: 截图与悬浮贴图工具。清野二改
 Section: ⑮ 截图增强
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Priority: optional
 Author: mlgm
 Maintainer: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 Architecture: iphoneos-arm64e
-Version: 4.9.1.1
-Installed-Size: 7820
+Version: 4.9.1.2
+Installed-Size: 46352
 Pre-Depends: rootless-compat (>= 0.9)
-Filename: debs/com.mlgm.clippa_4.9.1.1_iphoneos-arm64e (1).deb
-Size: 2476852
-MD5sum: 20aeae23a4d59ed27babe46d5b33920a
-SHA1: 51d563e807d899ffff11717c2f5605a1dc565d8c
-SHA256: be863b7dacc34acdac1b0c6a34e3178042abffb795d7ae83884e9c31fcfd4528
+Filename: debs/com.mlgm.clippa_4.9.1.2_iphoneos-arm64e.deb
+Size: 37175164
+MD5sum: 4ee7910fd23fcc87d8b53460934eca32
+SHA1: 43457b2207b60927f9d0ffd603eb35df8921ec30
+SHA256: 210d9ca19d18e657ebb64b3d370199134b7c0a4d846c59d73f1689ad7a302865
 SileoDepiction: https://g-using.github.io/repo/depictions/com.mlgm.clippa/index.json
 
 Package: com.mrgcgamer.libgcuniversal

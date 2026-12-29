@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "4.9.1.1"
+          "text": "4.9.1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "完整依赖",
-          "text": "firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)"
+          "text": "firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,7 +45,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "2.4 MB"
+          "text": "35.5 MB"
         },
         {
           "class": "DepictionSpacerView",
