@@ -7949,26 +7949,6 @@ SHA256: c3e878a5e83acc75230285932760ba1301170a930c3fbf48ca84ef21bc3b9055
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
-Package: com.gusing.ivglassplayer.arm64e
-Name: 相册文件视频进度条 (arm64e)
-Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
-Maintainer: G-Using
-Author: G-Using
-Section: ① 我的出品
-Depends: firmware (>= 14.0)
-Architecture: iphoneos-arm64e
-Version: 0.9.0
-Conflicts: com.gusing.ivglassplayer
-Replaces: com.gusing.ivglassplayer
-Installed-Size: 139
-Filename: debs/com.gusing.ivglassplayer.arm64e_0.9.0_iphoneos-arm64e.deb
-Size: 43104
-MD5sum: 2110da29ec5b0f9aee92c3b32cf70baf
-SHA1: 7cc74e296a3c541949c5cec999dce421978fec84
-SHA256: fb9284f82476f3213e4b3d6f0a0fe41a50068b6d15fae54c8a197f5e17d847e0
-Icon: https://g-using.github.io/repo/icons/com.gusing.ivglassplayer.arm64e.png
-SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.ivglassplayer.arm64e/index.json
-
 Package: com.gusing.ivglassplayer
 Name: 相册文件视频进度条
 Description: 透明风格视频控制层。底部一条透明细进度线 + 播放/静音图标，中央深色半透明圆形按钮组（后退15秒 / 暂停 / 前进15秒），用于「照片」与「文件」App 的全屏视频播放。
