@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.0.9"
+          "text": "0.0.10"
         },
         {
           "class": "DepictionTableTextView",
@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "完整依赖",
-          "text": "mobilesubstrate, firmware (>= 15.0), com.mlgm.clippa"
+          "text": "mobilesubstrate, firmware (>= 15.0), com.mlgm.clippa | com.qy.mlgm.clippa"
         },
         {
           "class": "DepictionTableTextView",

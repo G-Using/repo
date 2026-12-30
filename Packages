@@ -36,24 +36,6 @@ SHA256: 95426958d9516eed2191c3143a906a2fce5b07852ad9917111d9612b2bdb5f79
 Icon: https://g-using.github.io/repo/icons/org.example.clippa.kbai.bridge.png
 SileoDepiction: https://g-using.github.io/repo/depictions/org.example.clippa.kbai.bridge/index.json
 
-Package: org.example.clippa.kbai.bridge
-Name: Clippa KbAI Bridge
-Description: 适配键盘侠功能拓展接入Clippa  后方图标为佐助Ai 图标
-Maintainer: G-Using
-Author: G-Using
-Section: ⑯ 截图增强
-Depends: mobilesubstrate, firmware (>= 15.0), com.mlgm.clippa
-Architecture: iphoneos-arm64e
-Version: 0.0.9
-Installed-Size: 1023
-Filename: debs/ClippaKbAIBridge-RootHide-0.0.9.deb
-Size: 226206
-MD5sum: 1534a884ab2fcd58278b0510bd202d18
-SHA1: 7fe48051084a8f570c10e73d66654a6278af280d
-SHA256: 242547e5db35c09b524b15dc76a8a4fec0dd4309e06cefb1d14997b5cde4bf89
-Icon: https://g-using.github.io/repo/icons/org.example.clippa.kbai.bridge.png
-SileoDepiction: https://g-using.github.io/repo/depictions/org.example.clippa.kbai.bridge/index.json
-
 Package: com.tigisoftware.filza64bit
 Name: Filza File Manager 64-bit
 Depends: firmware (>= 15.0), com.mlgm.filzapatch (>= 1.0.2)
