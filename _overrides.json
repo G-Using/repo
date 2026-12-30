@@ -1,0 +1,13 @@
+{
+  "packages" : {
+    "org.example.clippa.kbai.bridge" : {
+      "description" : "适配键盘侠功能拓展接入Clippa   适配清野二改Clippa    后方图标为佐助Ai 图标  键盘侠功能：取字=看图取字   问答=你问我答      解答=看图解答     互译=中英互译",
+      "origAuthor" : "G-Using",
+      "origDescription" : "适配键盘侠功能拓展接入Clippa  后方图标为佐助Ai 图标",
+      "origIcon" : "https://g-using.github.io/repo/icons/org.example.clippa.kbai.bridge.png",
+      "origName" : "Clippa KbAI Bridge",
+      "origVersion" : "0.0.10"
+    }
+  },
+  "version" : 1
+}
