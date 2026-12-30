@@ -57,7 +57,7 @@
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
-          "markdown": "适配键盘侠功能拓展接入Clippa  后方图标为佐助Ai 图标。"
+          "markdown": "适配键盘侠功能拓展接入Clippa   适配清野二改Clippa    后方图标为佐助Ai 图标  键盘侠功能：取字=看图取字   问答=你问我答      解答=看图解答     互译=中英互译"
         },
         {
           "class": "DepictionHeaderView",
