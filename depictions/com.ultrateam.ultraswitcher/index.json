@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "2.20"
+          "text": "2.21"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,7 +45,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "993.2 KB"
+          "text": "1008.2 KB"
         },
         {
           "class": "DepictionSpacerView",
@@ -57,7 +57,7 @@
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
-          "markdown": "基于Ultra Switcher 改版 添加白名单模式和 ipad 风格显示 提升卡片响应速度。"
+          "markdown": "基于Ultra Switcher 改版 添加白名单模式和 ipad 风格显示 提升卡片响应速度    提升打开插件面板速度"
         },
         {
           "class": "DepictionHeaderView",
