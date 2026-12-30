@@ -24,6 +24,24 @@ Description: 适配键盘侠功能拓展接入Clippa  后方图标为佐助Ai �
 Maintainer: G-Using
 Author: G-Using
 Section: ⑯ 截图增强
+Depends: mobilesubstrate, firmware (>= 15.0), com.mlgm.clippa | com.qy.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 0.0.10
+Installed-Size: 1023
+Filename: debs/ClippaKbAIBridge-RootHide-0.0.10.deb
+Size: 226214
+MD5sum: 3d70722554e7ae6422798504d448c563
+SHA1: 60369e99b3f0c6ff1f4ead79444c8a20592c54b1
+SHA256: 95426958d9516eed2191c3143a906a2fce5b07852ad9917111d9612b2bdb5f79
+Icon: https://g-using.github.io/repo/icons/org.example.clippa.kbai.bridge.png
+SileoDepiction: https://g-using.github.io/repo/depictions/org.example.clippa.kbai.bridge/index.json
+
+Package: org.example.clippa.kbai.bridge
+Name: Clippa KbAI Bridge
+Description: 适配键盘侠功能拓展接入Clippa  后方图标为佐助Ai 图标
+Maintainer: G-Using
+Author: G-Using
+Section: ⑯ 截图增强
 Depends: mobilesubstrate, firmware (>= 15.0), com.mlgm.clippa
 Architecture: iphoneos-arm64e
 Version: 0.0.9
