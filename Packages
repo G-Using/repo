@@ -36,6 +36,24 @@ SHA256: 95426958d9516eed2191c3143a906a2fce5b07852ad9917111d9612b2bdb5f79
 Icon: https://g-using.github.io/repo/icons/org.example.clippa.kbai.bridge.png
 SileoDepiction: https://g-using.github.io/repo/depictions/org.example.clippa.kbai.bridge/index.json
 
+Package: com.gusing.dockpager
+Name: Dock多页
+Description: Dock 多页，支持循环翻页、每页 4 / 5 / 6 项和图标大小调整。在设置面板管理 App 与文件夹并调整顺序；关闭 Dock 内直接拖动。保留布局备份与文件夹恢复。
+Maintainer: G-Using
+Author: G-Using
+Section: ② 我的出品
+Depends: mobilesubstrate | ellekit, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.9.11
+Installed-Size: 924
+Filename: debs/DockPager-1.9.11-RootHide.deb
+Size: 175660
+MD5sum: b5c9a1b6ed8bfb21f2642610bb9ce8e7
+SHA1: d77573b9fa89a55b889884abd78ee6e08bb87ff3
+SHA256: a5e4a82914b7eee7b43b7fde8e77c99a2740af5c119fcbb73e7ef7e2b35770f1
+Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
+SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
+
 Package: com.tigisoftware.filza64bit
 Name: Filza File Manager 64-bit
 Depends: firmware (>= 15.0), com.mlgm.filzapatch (>= 1.0.2)
@@ -7939,23 +7957,6 @@ SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/i
 
 Package: com.gusing.dockpager
 Name: Dock多页
-Version: 1.9.5
-Architecture: iphoneos-arm64e
-Description: Dock 多页，滑动翻页；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
-Maintainer: G-Using
-Author: G-Using
-Section: ② 我的出品
-Depends: mobilesubstrate | ellekit, preferenceloader
-Filename: debs/com.gusing.dockpager_1.9.5_iphoneos-arm64e.deb
-Size: 242878
-MD5sum: 9f40ae86ef6f6ea70b006513a2c08220
-SHA1: cb01dc6589c94583d9f3a70e68a8c8dfe18c748a
-SHA256: a1cd752c57ba089a04566f18b55ac90de3b3f43810b21ca31715688c0b36f918
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
-
-Package: com.gusing.dockpager
-Name: Dock多页
 Description: Dock 多页，滑动翻页支持首尾相接无限循环（滑过最后一页直接接回第一页）；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
 Maintainer: G-Using
 Author: G-Using
@@ -7969,23 +7970,6 @@ Size: 248370
 MD5sum: 383adc46256d626fdf48ca85062bcd60
 SHA1: 1027fe839a02037e6a9df8c842623c4cf573014e
 SHA256: c7279724e379f6807595d2724b1c520ea01e13f7249351f9dd9dc2ec18b9c718
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
-
-Package: com.gusing.dockpager
-Name: Dock多页
-Version: 1.9.6
-Architecture: iphoneos-arm64e
-Description: Dock 多页，滑动翻页支持首尾相接无限循环（滑过最后一页直接接回第一页）；在设置面板里勾选管理底栏 App 与文件夹、拖动调整底栏顺序，Dock 内不能手动拖动排序但可把图标拖到桌面移出底栏（从桌面拖 App 进底栏仍可用），可自定义每页 4 / 5 / 6 个与图标大小。
-Maintainer: G-Using
-Author: G-Using
-Section: ② 我的出品
-Depends: mobilesubstrate | ellekit, preferenceloader
-Filename: debs/com.gusing.dockpager_1.9.6_iphoneos-arm64e.deb
-Size: 248178
-MD5sum: b2c200a7d23cb372b0bc6ced356951c4
-SHA1: 6d5d593d952bf44b48fb53bcd6277bd5cf61514b
-SHA256: c3e878a5e83acc75230285932760ba1301170a930c3fbf48ca84ef21bc3b9055
 Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
 SileoDepiction: https://g-using.github.io/repo/depictions/com.gusing.dockpager/index.json
 
