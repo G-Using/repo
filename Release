@@ -7,16 +7,16 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Icon: https://g-using.github.io/repo/icon.png
 Description: A`guang 自用的 tweak / 插件源
-Date: Thu, 31 Dec 2026 15:14:55 GMT
+Date: Thu, 31 Dec 2026 15:15:47 GMT
 MD5Sum:
- b58ddd938a115e5c1129332739be27e8 431488 Packages
- 4e25c03499d6de7c215953276581a13a 135886 Packages.gz
- 4bcdacefedef30aeab14cf38e2501a4b 100318 Packages.bz2
+ b27033d57575d2d202ae4d8f9f369a1c 430412 Packages
+ 8fcdd236cdb28aed286aea4c2c3fafb4 135470 Packages.gz
+ 318fba5afabd3927c97e8b9971ab1382 100063 Packages.bz2
 SHA1:
- 233b288f41587b069b53aeda6d2897cda62adcc2 431488 Packages
- dd691ea80b136c634d0fd4da8c50f7b6f49dc2a6 135886 Packages.gz
- 9f546d943abcc9506d56549eebf0c49d667d1fa1 100318 Packages.bz2
+ a437edc90e95df5b428ce361830de3474ffc2d85 430412 Packages
+ f94218424eb276cf59ce7ceb7cd0fde8da5125ea 135470 Packages.gz
+ 398c464d896cdf8531a1197b1d926d70b04d411c 100063 Packages.bz2
 SHA256:
- a60834099c80554321843343278b1740ed8f9b2b6cc2c651038856bc97e26f03 431488 Packages
- 17a97ab7c4100beb880c16a9444717a580de06559cec1a4c91f133517ad4bed1 135886 Packages.gz
- 1c86f0147e136d494c39254b0206081bf46c22d09f14eec8378eebd6043f5c18 100318 Packages.bz2
+ 07bedeeda985802099035fb78dd55fb4df8ee89428eda0ad454f68567f0065d1 430412 Packages
+ f4c92d963c660eea3e3cad03f26286e198996cb936b49a8b28974a1430fcacf0 135470 Packages.gz
+ a7f1b0ae7cb05c31183fe8721a69c9dfb43c7458e02332b7d75eff839bbec769 100063 Packages.bz2
