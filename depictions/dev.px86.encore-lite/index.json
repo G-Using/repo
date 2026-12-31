@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.6.5"
+          "text": "0.6.8"
         },
         {
           "class": "DepictionTableTextView",
@@ -45,12 +45,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "分类",
-          "text": "⑩ 系统增强"
+          "text": "① 光"
         },
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "9.5 MB"
+          "text": "9.8 MB"
         },
         {
           "class": "DepictionSpacerView",
