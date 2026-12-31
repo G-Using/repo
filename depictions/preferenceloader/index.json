@@ -20,7 +20,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "2.2.8"
+          "text": "2.4.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -30,17 +30,17 @@
         {
           "class": "DepictionTableTextView",
           "title": "作者",
-          "text": "Dhinak G <dhinak@dhinak.net>"
+          "text": "Dustin Howett <dustin@howett.net>"
         },
         {
           "class": "DepictionTableTextView",
           "title": "维护者",
-          "text": "ProcursusTeam <support@procurs.us>"
+          "text": "Skitty"
         },
         {
           "class": "DepictionTableTextView",
           "title": "完整依赖",
-          "text": "mobilesubstrate"
+          "text": "mobilesubstrate, firmware (>= 15.0)"
         },
         {
           "class": "DepictionTableTextView",
@@ -50,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "15.4 KB"
+          "text": "46.3 KB"
         },
         {
           "class": "DepictionSpacerView",

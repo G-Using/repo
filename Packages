@@ -9999,20 +9999,22 @@ SHA256: 07b7ad5c34eb2e0e4eac8c7964763061c97573fe58a57d4f04e5edb1d593ce48
 SileoDepiction: https://g-using.github.io/repo/depictions/org.swift.protobuf.swiftprotobuf/index.json
 
 Package: preferenceloader
-Description: load preferences in style
-Maintainer: ProcursusTeam <support@procurs.us>
-Author: Dhinak G <dhinak@dhinak.net>
 Name: PreferenceLoader
-Depends: mobilesubstrate
+Description: A MobileSubstrate-based utility that allows developers to add entries to the Settings application
+Maintainer: Skitty
+Author: Dustin Howett <dustin@howett.net>
 Section: ③ 越狱必备
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
 Architecture: iphoneos-arm64e
-Version: 2.2.8
-Installed-Size: 340
-Filename: debs/preferenceloader_2.2.8_iphoneos-arm64e.deb
-Size: 15816
-MD5sum: 621ec4c3191efae712a22fcd72233690
-SHA1: e691ab207e6a9af4a432af3e53432d83e94d72a7
-SHA256: 3c9cbbd49afea965457d8be48245df1c798270042482b6281476e0534163a4eb
+Version: 2.4.1
+Installed-Size: 452
+Filename: debs/preferenceloader_2.4.1_iphoneos-arm64e.deb
+Size: 47364
+MD5sum: b1bc2c8d3c6fb1dc4c7a777b330db7ec
+SHA1: 1ba6931457601c5405db79ac647335b1fffcce03
+SHA256: 13b7cc8dddecee94d5a50425a556934c94bfa1aada7952754677158f0d0c6af4
 SileoDepiction: https://g-using.github.io/repo/depictions/preferenceloader/index.json
 
 Package: re.frida.server
